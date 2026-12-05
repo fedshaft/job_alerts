@@ -12,7 +12,7 @@ concurrency: job-alerts       # never two runs at once (they'd fight over seen.j
 
 jobs:
   check:
-    runs-on: ubuntu-latest
+    runs-on: self-hosted  # Workday 429s every request from GitHub-hosted runner IPs
     timeout-minutes: 15  # room for 429 retries
     steps:
       - uses: actions/checkout@v7   # verified: latest release v7.0.1 (Jul 2026)
