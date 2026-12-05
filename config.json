@@ -20,7 +20,6 @@
   "companies": {
     "greenhouse": [
       "6sense",
-      "abnormalsecurity",
       "adyen",
       "affirm",
       "agoda",
@@ -120,7 +119,6 @@
       "stripe",
       "sumologic",
       "tenstorrent",
-      "thoughtworks",
       "tide",
       "toast",
       "togetherai",
@@ -172,6 +170,7 @@
       "zeta"
     ],
     "ashby": [
+      "abnormal.ai",
       "airwallex",
       "anyscale",
       "aspora",
@@ -181,7 +180,6 @@
       "clickhouse",
       "cohere",
       "composio",
-      "cursor",
       "cyberhaven",
       "ddn",
       "elevenlabs",
@@ -209,6 +207,7 @@
       "supabase",
       "tekion",
       "temporal",
+      "thoughtworks",
       "uipath",
       "uptimeai",
       "vultr",
@@ -3466,6 +3465,11 @@
           "name": "Sprinto",
           "id": "Sprinto",
           "fund": "Accel"
+        },
+        {
+          "name": "MarqVision",
+          "id": "marqvision",
+          "fund": "Peak XV"
         }
       ],
       "keka": [
@@ -3539,11 +3543,6 @@
         {
           "name": "Appier",
           "id": "appier",
-          "fund": "Peak XV"
-        },
-        {
-          "name": "MarqVision",
-          "id": "marqvision",
           "fund": "Peak XV"
         },
         {
@@ -5162,10 +5161,10 @@
         "status": "no ATS link on site"
       },
       "Peak XV:marqvision": {
-        "date": "2026-11-09",
+        "date": "2026-12-05",
         "name": "MarqVision",
         "website": "https://www.marqvision.com/",
-        "ats": "greenhouse",
+        "ats": "lever",
         "slug": "marqvision",
         "evidence": "https://www.marqvision.com/",
         "status": "added"
