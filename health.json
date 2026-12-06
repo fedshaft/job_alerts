@@ -2,589 +2,589 @@
  "boards": {
   "amazon:amazon": {
    "errors": [],
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Amazon",
    "zeros": []
   },
   "ashby:Anima": {
    "errors": [],
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Anima",
    "zeros": []
   },
   "ashby:Blacksmith": {
    "errors": [],
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Blacksmith",
    "zeros": []
   },
   "ashby:ClassDojo": {
    "errors": [],
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "ClassDojo",
    "zeros": []
   },
   "ashby:Deepgram": {
    "errors": [],
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Deepgram",
    "zeros": []
   },
   "ashby:Distyl": {
    "errors": [],
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Distyl",
    "zeros": []
   },
   "ashby:Haast": {
    "errors": [],
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Haast",
    "zeros": []
   },
   "ashby:Hyperbound": {
    "errors": [],
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Hyperbound",
    "zeros": []
   },
   "ashby:Influxdata": {
    "errors": [],
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "InfluxData",
    "zeros": []
   },
   "ashby:Junction": {
    "errors": [],
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Junction",
    "zeros": []
   },
   "ashby:LeanTech": {
    "errors": [],
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Lean Technologies",
    "zeros": []
   },
   "ashby:Nango": {
    "errors": [],
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Nango",
    "zeros": []
   },
   "ashby:Rhythms": {
    "errors": [],
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Rhythms",
    "zeros": []
   },
   "ashby:abnormal.ai": {
    "errors": [],
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "abnormal.ai",
    "zeros": []
   },
   "ashby:airwallex": {
    "errors": [],
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "airwallex",
    "zeros": []
   },
   "ashby:aleph": {
    "errors": [],
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Aleph",
    "zeros": []
   },
   "ashby:anyscale": {
    "errors": [],
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "anyscale",
    "zeros": []
   },
   "ashby:apollo-graphql": {
    "errors": [],
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Apollo",
    "zeros": []
   },
   "ashby:arketa": {
    "errors": [],
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Arketa",
    "zeros": []
   },
   "ashby:aspora": {
    "errors": [],
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "aspora",
    "zeros": []
   },
   "ashby:atlan": {
    "errors": [],
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "atlan",
    "zeros": []
   },
   "ashby:atlys": {
    "errors": [],
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Atlys",
    "zeros": []
   },
   "ashby:authzed": {
    "errors": [],
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "authzed",
    "zeros": []
   },
   "ashby:biorender-inc": {
    "errors": [],
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "BioRender",
    "zeros": []
   },
   "ashby:bolna": {
    "errors": [],
    "last_error": "TimeoutError: The read operation timed out",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Bolna AI",
    "zeros": []
   },
   "ashby:bureau": {
    "errors": [],
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "bureau",
    "zeros": []
   },
   "ashby:cardboard": {
    "errors": [],
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Cardboard",
    "zeros": []
   },
   "ashby:cerebras": {
    "errors": [],
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "cerebras",
    "zeros": []
   },
   "ashby:claim-health": {
    "errors": [],
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Claimhealth",
    "zeros": []
   },
   "ashby:clickhouse": {
    "errors": [],
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "clickhouse",
    "zeros": []
   },
   "ashby:clouted": {
    "errors": [],
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Clouted",
    "zeros": []
   },
   "ashby:cohere": {
    "errors": [],
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "cohere",
    "zeros": []
   },
   "ashby:composio": {
    "errors": [],
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "composio",
    "zeros": []
   },
   "ashby:cyberhaven": {
    "errors": [],
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "cyberhaven",
    "zeros": []
   },
   "ashby:datafold": {
    "errors": [],
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Datafold",
    "zeros": []
   },
   "ashby:ddn": {
    "errors": [],
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "ddn",
    "zeros": []
   },
   "ashby:double": {
    "errors": [],
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Double",
    "zeros": []
   },
   "ashby:eightsleep": {
    "errors": [],
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Eight Sleep",
    "zeros": []
   },
   "ashby:elevenlabs": {
    "errors": [],
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "elevenlabs",
    "zeros": []
   },
   "ashby:ema": {
    "errors": [],
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "ema",
    "zeros": []
   },
   "ashby:enode": {
    "errors": [],
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Enode",
    "zeros": []
   },
   "ashby:every-io": {
    "errors": [],
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Every",
    "zeros": []
   },
   "ashby:firstwork": {
    "errors": [],
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "FirstWork",
    "zeros": []
   },
   "ashby:freshpaint": {
    "errors": [],
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Freshpaint",
    "zeros": []
   },
   "ashby:g2": {
    "errors": [],
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "g2",
    "zeros": []
   },
   "ashby:golinks": {
    "errors": [],
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "GoLinks",
    "zeros": []
   },
   "ashby:greatquestion": {
    "errors": [],
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Great Question",
    "zeros": []
   },
   "ashby:harperinsure": {
    "errors": [],
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Harper",
    "zeros": []
   },
   "ashby:harvey": {
    "errors": [],
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "harvey",
    "zeros": []
   },
   "ashby:headout": {
    "errors": [],
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "headout",
    "zeros": []
   },
   "ashby:helion": {
    "errors": [],
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Helion",
    "zeros": []
   },
   "ashby:higgsfieldai": {
    "errors": [],
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Higgsfield",
    "zeros": []
   },
   "ashby:hive.co": {
    "errors": [],
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Hive",
    "zeros": []
   },
   "ashby:invert": {
    "errors": [],
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Invert",
    "zeros": []
   },
   "ashby:jiga": {
    "errors": [],
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Jiga",
    "zeros": []
   },
   "ashby:kodex": {
    "errors": [],
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Kodex",
    "zeros": []
   },
   "ashby:kong": {
    "errors": [],
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "kong",
    "zeros": []
   },
   "ashby:level-ai": {
    "errors": [],
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "level-ai",
    "zeros": []
   },
   "ashby:linear": {
    "errors": [],
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "linear",
    "zeros": []
   },
   "ashby:luminai": {
    "errors": [],
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Luminai",
    "zeros": []
   },
   "ashby:mem0": {
    "errors": [],
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Mem0",
    "zeros": []
   },
   "ashby:notion": {
    "errors": [],
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "notion",
    "zeros": []
   },
   "ashby:openai": {
    "errors": [],
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "openai",
    "zeros": []
   },
   "ashby:perplexity": {
    "errors": [],
    "last_error": "TimeoutError: The read operation timed out",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "perplexity",
    "zeros": []
   },
   "ashby:plane": {
    "errors": [],
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "plane",
    "zeros": []
   },
   "ashby:popl": {
    "errors": [],
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Popl",
    "zeros": []
   },
   "ashby:posthog": {
    "errors": [],
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "posthog",
    "zeros": []
   },
   "ashby:pramaana-labs": {
    "errors": [],
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Pramaana Labs",
    "zeros": []
   },
   "ashby:primer.io": {
    "errors": [],
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Primer",
    "zeros": []
   },
   "ashby:rallyuxr": {
    "errors": [],
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Rally",
    "zeros": []
   },
   "ashby:reacher": {
    "errors": [],
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Reacher",
    "zeros": []
   },
   "ashby:ready": {
    "errors": [],
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Ready",
    "zeros": []
   },
   "ashby:redis": {
    "errors": [],
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "redis",
    "zeros": []
   },
   "ashby:replit": {
    "errors": [],
    "last_error": "TimeoutError: The read operation timed out",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "replit",
    "zeros": []
   },
   "ashby:revenuecat": {
    "errors": [],
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "RevenueCat",
    "zeros": []
   },
   "ashby:rollstack": {
    "errors": [],
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Rollstack",
    "zeros": []
   },
   "ashby:sarvam": {
    "errors": [],
    "last_error": "TimeoutError: The read operation timed out",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "sarvam",
    "zeros": []
   },
   "ashby:sentry": {
    "errors": [],
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "sentry",
    "zeros": []
   },
   "ashby:shift": {
    "errors": [],
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Shift",
    "zeros": []
   },
   "ashby:signoz": {
    "errors": [],
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "signoz",
    "zeros": []
   },
   "ashby:snowflake": {
    "errors": [],
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "snowflake",
    "zeros": []
   },
   "ashby:snyk": {
    "errors": [],
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "snyk",
    "zeros": []
   },
   "ashby:solvd": {
    "errors": [],
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "solvd",
    "zeros": []
   },
   "ashby:spotdraft": {
    "errors": [],
    "last_error": "TimeoutError: The read operation timed out",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "spotdraft",
    "zeros": []
   },
   "ashby:spruceid": {
    "errors": [],
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "SpruceID",
    "zeros": []
   },
   "ashby:supabase": {
    "errors": [],
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "supabase",
    "zeros": []
   },
   "ashby:tekion": {
    "errors": [],
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "tekion",
    "zeros": []
   },
   "ashby:temporal": {
    "errors": [],
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "temporal",
    "zeros": []
   },
   "ashby:thoughtworks": {
    "errors": [],
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "thoughtworks",
    "zeros": []
   },
   "ashby:trailhq": {
    "errors": [],
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Trail",
    "zeros": []
   },
   "ashby:uipath": {
    "errors": [],
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "uipath",
    "zeros": []
   },
   "ashby:uptimeai": {
    "errors": [],
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "uptimeai",
    "zeros": []
   },
   "ashby:vapi": {
    "errors": [],
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Vapi",
    "zeros": []
   },
   "ashby:vultr": {
    "errors": [],
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "vultr",
    "zeros": []
   },
   "ashby:weave": {
    "errors": [],
    "last_error": "TimeoutError: The read operation timed out",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "weave",
    "zeros": []
   },
   "ashby:wispr-flow": {
    "errors": [],
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Wispr Flow",
    "zeros": []
   },
   "ashby:zapier": {
    "errors": [],
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "zapier",
    "zeros": []
   },
@@ -600,21 +600,21 @@
     "2026-12-06T12:36+05:30"
    ],
    "last_error": "HTTPError: HTTP Error 500: Internal Server Error",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "M2P Fintech",
    "zeros": []
   },
   "darwinbox_json:upstox": {
    "errors": [],
    "last_error": "TimeoutError: The read operation timed out",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Upstox",
    "zeros": []
   },
   "eightfold:hsbc": {
    "errors": [],
    "last_error": "HTTPError: HTTP Error 429: TOO MANY REQUESTS",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "HSBC",
    "zeros": []
   },
@@ -623,37 +623,37 @@
     "2026-12-05T21:36+05:30"
    ],
    "last_error": "HTTPError: HTTP Error 429: TOO MANY REQUESTS",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Netflix",
    "zeros": []
   },
   "freshteam:ninjacart": {
    "errors": [],
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Ninjacart",
    "zeros": []
   },
   "freshteam:zolve": {
    "errors": [],
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Zolve",
    "zeros": []
   },
   "gem:promptql": {
    "errors": [],
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "PromptQL (Hasura)",
    "zeros": []
   },
   "gem:rootly": {
    "errors": [],
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Rootly",
    "zeros": []
   },
   "goldman:goldmansachs": {
    "errors": [],
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Goldman Sachs",
    "zeros": []
   },
@@ -662,7 +662,7 @@
     "2026-12-05T17:01+05:30"
    ],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "6sense",
    "zeros": []
   },
@@ -671,7 +671,7 @@
     "2026-12-05T17:01+05:30"
    ],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "adyen",
    "zeros": []
   },
@@ -680,7 +680,7 @@
     "2026-12-05T17:01+05:30"
    ],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "affirm",
    "zeros": []
   },
@@ -689,7 +689,7 @@
     "2026-12-05T17:01+05:30"
    ],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "agoda",
    "zeros": []
   },
@@ -698,7 +698,7 @@
     "2026-12-05T17:01+05:30"
    ],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "airbnb",
    "zeros": []
   },
@@ -707,7 +707,7 @@
     "2026-12-05T17:01+05:30"
    ],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Alpaca",
    "zeros": []
   },
@@ -716,7 +716,7 @@
     "2026-12-05T17:01+05:30"
    ],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "anthropic",
    "zeros": []
   },
@@ -725,7 +725,7 @@
     "2026-12-05T17:01+05:30"
    ],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "appian",
    "zeros": []
   },
@@ -734,7 +734,7 @@
     "2026-12-05T17:01+05:30"
    ],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Appier",
    "zeros": []
   },
@@ -743,7 +743,7 @@
     "2026-12-05T17:01+05:30"
    ],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "appsflyer",
    "zeros": []
   },
@@ -752,7 +752,7 @@
     "2026-12-05T17:01+05:30"
    ],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "aqr",
    "zeros": []
   },
@@ -761,7 +761,7 @@
     "2026-12-05T17:01+05:30"
    ],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "arcesiumllc",
    "zeros": []
   },
@@ -770,7 +770,7 @@
     "2026-12-05T17:01+05:30"
    ],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "AssemblyAI",
    "zeros": []
   },
@@ -779,7 +779,7 @@
     "2026-12-05T17:01+05:30"
    ],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "asteralabs",
    "zeros": []
   },
@@ -788,7 +788,7 @@
     "2026-12-05T17:01+05:30"
    ],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "aviatrix",
    "zeros": []
   },
@@ -797,7 +797,7 @@
     "2026-12-05T17:01+05:30"
    ],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "binance",
    "zeros": []
   },
@@ -806,7 +806,7 @@
     "2026-12-05T17:01+05:30"
    ],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "bitwarden",
    "zeros": []
   },
@@ -815,7 +815,7 @@
     "2026-12-05T17:01+05:30"
    ],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "celigo",
    "zeros": []
   },
@@ -824,7 +824,7 @@
     "2026-12-05T17:01+05:30"
    ],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "celonis",
    "zeros": []
   },
@@ -833,7 +833,7 @@
     "2026-12-05T17:01+05:30"
    ],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "chainguard",
    "zeros": []
   },
@@ -842,7 +842,7 @@
     "2026-12-05T17:01+05:30"
    ],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "cloudsek",
    "zeros": []
   },
@@ -851,7 +851,7 @@
     "2026-12-05T17:01+05:30"
    ],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "cockroachlabs",
    "zeros": []
   },
@@ -860,7 +860,7 @@
     "2026-12-05T17:01+05:30"
    ],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "coinbase",
    "zeros": []
   },
@@ -869,7 +869,7 @@
     "2026-12-05T17:01+05:30"
    ],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "commerceiq",
    "zeros": []
   },
@@ -878,7 +878,7 @@
     "2026-12-05T17:01+05:30"
    ],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "commvault",
    "zeros": []
   },
@@ -887,7 +887,7 @@
     "2026-12-05T17:01+05:30"
    ],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "contentstack",
    "zeros": []
   },
@@ -896,7 +896,7 @@
     "2026-12-05T17:01+05:30"
    ],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "couchbaseinc",
    "zeros": []
   },
@@ -905,7 +905,7 @@
     "2026-12-05T17:01+05:30"
    ],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "coupang",
    "zeros": []
   },
@@ -914,7 +914,7 @@
     "2026-12-05T17:01+05:30"
    ],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "coursera",
    "zeros": []
   },
@@ -923,7 +923,7 @@
     "2026-12-05T17:01+05:30"
    ],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "databricks",
    "zeros": []
   },
@@ -932,7 +932,7 @@
     "2026-12-05T17:01+05:30"
    ],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "datadog",
    "zeros": []
   },
@@ -941,7 +941,7 @@
     "2026-12-05T17:01+05:30"
    ],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "devrev",
    "zeros": []
   },
@@ -950,7 +950,7 @@
     "2026-12-05T17:01+05:30"
    ],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "druva",
    "zeros": []
   },
@@ -959,7 +959,7 @@
     "2026-12-05T17:01+05:30"
    ],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "elastic",
    "zeros": []
   },
@@ -968,7 +968,7 @@
     "2026-12-05T17:01+05:30"
    ],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "endorlabs",
    "zeros": []
   },
@@ -977,7 +977,7 @@
     "2026-12-05T17:01+05:30"
    ],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "enterpret",
    "zeros": []
   },
@@ -986,7 +986,7 @@
     "2026-12-05T17:01+05:30"
    ],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "equalexperts",
    "zeros": []
   },
@@ -995,7 +995,7 @@
     "2026-12-05T17:01+05:30"
    ],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Falconx",
    "zeros": []
   },
@@ -1004,7 +1004,7 @@
     "2026-12-05T17:01+05:30"
    ],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "fastly",
    "zeros": []
   },
@@ -1013,7 +1013,7 @@
     "2026-12-05T17:01+05:30"
    ],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "figma",
    "zeros": []
   },
@@ -1022,7 +1022,7 @@
     "2026-12-05T17:01+05:30"
    ],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "five9",
    "zeros": []
   },
@@ -1031,7 +1031,7 @@
     "2026-12-05T17:01+05:30"
    ],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "fivetran",
    "zeros": []
   },
@@ -1040,7 +1040,7 @@
     "2026-12-05T17:01+05:30"
    ],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "flexport",
    "zeros": []
   },
@@ -1049,7 +1049,7 @@
     "2026-12-05T17:01+05:30"
    ],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "fourkites",
    "zeros": []
   },
@@ -1058,7 +1058,7 @@
     "2026-12-05T17:01+05:30"
    ],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "gitlab",
    "zeros": []
   },
@@ -1067,7 +1067,7 @@
     "2026-12-05T17:01+05:30"
    ],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "GiveCampus",
    "zeros": []
   },
@@ -1076,7 +1076,7 @@
     "2026-12-05T17:01+05:30"
    ],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "glance",
    "zeros": []
   },
@@ -1085,7 +1085,7 @@
     "2026-12-05T17:01+05:30"
    ],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "grafanalabs",
    "zeros": []
   },
@@ -1094,7 +1094,7 @@
     "2026-12-05T17:01+05:30"
    ],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "graphcore",
    "zeros": []
   },
@@ -1103,7 +1103,7 @@
     "2026-12-05T17:01+05:30"
    ],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "gravitonresearchcapital",
    "zeros": []
   },
@@ -1112,7 +1112,7 @@
     "2026-12-05T17:01+05:30"
    ],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "groww",
    "zeros": []
   },
@@ -1121,7 +1121,7 @@
     "2026-12-05T17:01+05:30"
    ],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "hackerrank",
    "zeros": []
   },
@@ -1130,7 +1130,7 @@
     "2026-12-05T17:01+05:30"
    ],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "harnessinc",
    "zeros": []
   },
@@ -1139,7 +1139,7 @@
     "2026-12-05T17:01+05:30"
    ],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "highradius",
    "zeros": []
   },
@@ -1148,7 +1148,7 @@
     "2026-12-05T17:01+05:30"
    ],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Human Interest",
    "zeros": []
   },
@@ -1157,7 +1157,7 @@
     "2026-12-05T17:01+05:30"
    ],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "imc",
    "zeros": []
   },
@@ -1166,7 +1166,7 @@
     "2026-12-05T17:01+05:30"
    ],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "inmobi",
    "zeros": []
   },
@@ -1175,7 +1175,7 @@
     "2026-12-05T17:01+05:30"
    ],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "intercom",
    "zeros": []
   },
@@ -1184,7 +1184,7 @@
     "2026-12-05T17:01+05:30"
    ],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "jfrog",
    "zeros": []
   },
@@ -1193,7 +1193,7 @@
     "2026-12-05T17:01+05:30"
    ],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "jumptrading",
    "zeros": []
   },
@@ -1202,7 +1202,7 @@
     "2026-12-05T17:01+05:30"
    ],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "karat",
    "zeros": []
   },
@@ -1211,7 +1211,7 @@
     "2026-12-05T17:01+05:30"
    ],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "launchdarkly",
    "zeros": []
   },
@@ -1220,7 +1220,7 @@
     "2026-12-05T17:01+05:30"
    ],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "logicmonitor",
    "zeros": []
   },
@@ -1229,7 +1229,7 @@
     "2026-12-05T17:01+05:30"
    ],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "mixpanel",
    "zeros": []
   },
@@ -1238,7 +1238,7 @@
     "2026-12-05T17:01+05:30"
    ],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Modern Health",
    "zeros": []
   },
@@ -1247,7 +1247,7 @@
     "2026-12-05T17:01+05:30"
    ],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "moloco",
    "zeros": []
   },
@@ -1256,7 +1256,7 @@
     "2026-12-05T17:01+05:30"
    ],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "mongodb",
    "zeros": []
   },
@@ -1265,7 +1265,7 @@
     "2026-12-05T17:01+05:30"
    ],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "neo4j",
    "zeros": []
   },
@@ -1274,7 +1274,7 @@
     "2026-12-05T17:01+05:30"
    ],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "netskope",
    "zeros": []
   },
@@ -1283,7 +1283,7 @@
     "2026-12-05T17:01+05:30"
    ],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "newrelic",
    "zeros": []
   },
@@ -1292,7 +1292,7 @@
     "2026-12-05T17:01+05:30"
    ],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Nira Energy",
    "zeros": []
   },
@@ -1301,7 +1301,7 @@
     "2026-12-05T17:01+05:30"
    ],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "nirmata",
    "zeros": []
   },
@@ -1310,7 +1310,7 @@
     "2026-12-05T17:01+05:30"
    ],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "observeai",
    "zeros": []
   },
@@ -1319,7 +1319,7 @@
     "2026-12-05T17:01+05:30"
    ],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "okta",
    "zeros": []
   },
@@ -1328,7 +1328,7 @@
     "2026-12-05T17:01+05:30"
    ],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "onetrust",
    "zeros": []
   },
@@ -1337,7 +1337,7 @@
     "2026-12-05T17:01+05:30"
    ],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "oportun",
    "zeros": []
   },
@@ -1346,7 +1346,7 @@
     "2026-12-05T17:01+05:30"
    ],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "optiverus",
    "zeros": []
   },
@@ -1355,7 +1355,7 @@
     "2026-12-05T17:01+05:30"
    ],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "pagerduty",
    "zeros": []
   },
@@ -1364,7 +1364,7 @@
     "2026-12-05T17:01+05:30"
    ],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "payoneer",
    "zeros": []
   },
@@ -1373,7 +1373,7 @@
     "2026-12-05T17:01+05:30"
    ],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "pingidentity",
    "zeros": []
   },
@@ -1382,7 +1382,7 @@
     "2026-12-05T17:01+05:30"
    ],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "pinterest",
    "zeros": []
   },
@@ -1391,7 +1391,7 @@
     "2026-12-05T17:01+05:30"
    ],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "point72",
    "zeros": []
   },
@@ -1400,7 +1400,7 @@
     "2026-12-05T17:01+05:30"
    ],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Prodigal",
    "zeros": []
   },
@@ -1409,7 +1409,7 @@
     "2026-12-05T17:01+05:30"
    ],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "project44",
    "zeros": []
   },
@@ -1418,7 +1418,7 @@
     "2026-12-05T17:01+05:30"
    ],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "pubmatic",
    "zeros": []
   },
@@ -1427,7 +1427,7 @@
     "2026-12-05T17:01+05:30"
    ],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "purestorage",
    "zeros": []
   },
@@ -1436,7 +1436,7 @@
     "2026-12-05T17:01+05:30"
    ],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "quberesearchandtechnologies",
    "zeros": []
   },
@@ -1445,7 +1445,7 @@
     "2026-12-05T17:01+05:30"
    ],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "razorpaysoftwareprivatelimited",
    "zeros": []
   },
@@ -1454,7 +1454,7 @@
     "2026-12-05T17:01+05:30"
    ],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "reddit",
    "zeros": []
   },
@@ -1463,7 +1463,7 @@
     "2026-12-05T17:01+05:30"
    ],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "redwoodsoftware",
    "zeros": []
   },
@@ -1472,7 +1472,7 @@
     "2026-12-05T17:01+05:30"
    ],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "reltio",
    "zeros": []
   },
@@ -1481,7 +1481,7 @@
     "2026-12-05T17:01+05:30"
    ],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "robinhood",
    "zeros": []
   },
@@ -1490,7 +1490,7 @@
     "2026-12-05T17:01+05:30"
    ],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "roblox",
    "zeros": []
   },
@@ -1499,7 +1499,7 @@
     "2026-12-05T17:01+05:30"
    ],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "rubrik",
    "zeros": []
   },
@@ -1508,7 +1508,7 @@
     "2026-12-05T17:01+05:30"
    ],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "sahajsoftware",
    "zeros": []
   },
@@ -1517,7 +1517,7 @@
     "2026-12-05T17:01+05:30"
    ],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "samsara",
    "zeros": []
   },
@@ -1526,7 +1526,7 @@
     "2026-12-05T17:01+05:30"
    ],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "saucelabs",
    "zeros": []
   },
@@ -1535,7 +1535,7 @@
     "2026-12-05T17:01+05:30"
    ],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "scopely",
    "zeros": []
   },
@@ -1544,7 +1544,7 @@
     "2026-12-05T17:01+05:30"
    ],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "showpad",
    "zeros": []
   },
@@ -1553,7 +1553,7 @@
     "2026-12-05T17:01+05:30"
    ],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "sigmoid",
    "zeros": []
   },
@@ -1562,7 +1562,7 @@
     "2026-12-05T17:01+05:30"
    ],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "singlestore",
    "zeros": []
   },
@@ -1571,7 +1571,7 @@
     "2026-12-05T17:01+05:30"
    ],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "smartsheet",
    "zeros": []
   },
@@ -1580,7 +1580,7 @@
     "2026-12-05T17:01+05:30"
    ],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "solarwinds",
    "zeros": []
   },
@@ -1589,7 +1589,7 @@
     "2026-12-05T17:01+05:30"
    ],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "sonicwall",
    "zeros": []
   },
@@ -1598,7 +1598,7 @@
     "2026-12-05T17:01+05:30"
    ],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "squarepointcapital",
    "zeros": []
   },
@@ -1607,7 +1607,7 @@
     "2026-12-05T17:01+05:30"
    ],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "starburst",
    "zeros": []
   },
@@ -1616,7 +1616,7 @@
     "2026-12-05T17:01+05:30"
    ],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "stripe",
    "zeros": []
   },
@@ -1625,7 +1625,7 @@
     "2026-12-05T17:01+05:30"
    ],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "sumologic",
    "zeros": []
   },
@@ -1634,7 +1634,7 @@
     "2026-12-05T17:01+05:30"
    ],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "tenstorrent",
    "zeros": []
   },
@@ -1643,7 +1643,7 @@
     "2026-12-05T17:01+05:30"
    ],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "tide",
    "zeros": []
   },
@@ -1652,7 +1652,7 @@
     "2026-12-05T17:01+05:30"
    ],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Tint",
    "zeros": []
   },
@@ -1661,7 +1661,7 @@
     "2026-12-05T17:01+05:30"
    ],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "toast",
    "zeros": []
   },
@@ -1670,7 +1670,7 @@
     "2026-12-05T17:01+05:30"
    ],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "togetherai",
    "zeros": []
   },
@@ -1679,7 +1679,7 @@
     "2026-12-05T17:01+05:30"
    ],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "towerresearchcapital",
    "zeros": []
   },
@@ -1688,7 +1688,7 @@
     "2026-12-05T17:01+05:30"
    ],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Treasury Prime",
    "zeros": []
   },
@@ -1697,7 +1697,7 @@
     "2026-12-05T17:01+05:30"
    ],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "tripactions",
    "zeros": []
   },
@@ -1706,7 +1706,7 @@
     "2026-12-05T17:01+05:30"
    ],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Truecaller",
    "zeros": []
   },
@@ -1715,7 +1715,7 @@
     "2026-12-05T17:01+05:30"
    ],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "truefoundry",
    "zeros": []
   },
@@ -1724,7 +1724,7 @@
     "2026-12-05T17:01+05:30"
    ],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "truveta",
    "zeros": []
   },
@@ -1733,7 +1733,7 @@
     "2026-12-05T17:01+05:30"
    ],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "turing",
    "zeros": []
   },
@@ -1742,7 +1742,7 @@
     "2026-12-05T17:01+05:30"
    ],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "twilio",
    "zeros": []
   },
@@ -1751,7 +1751,7 @@
     "2026-12-05T17:01+05:30"
    ],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Twin Health",
    "zeros": []
   },
@@ -1760,7 +1760,7 @@
     "2026-12-05T17:01+05:30"
    ],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "vercel",
    "zeros": []
   },
@@ -1769,7 +1769,7 @@
     "2026-12-05T17:01+05:30"
    ],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "verifone",
    "zeros": []
   },
@@ -1778,7 +1778,7 @@
     "2026-12-05T17:01+05:30"
    ],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "wehrtyou",
    "zeros": []
   },
@@ -1787,7 +1787,7 @@
     "2026-12-05T17:01+05:30"
    ],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "wise",
    "zeros": []
   },
@@ -1796,7 +1796,7 @@
     "2026-12-05T17:01+05:30"
    ],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "wizinc",
    "zeros": []
   },
@@ -1805,7 +1805,7 @@
     "2026-12-05T17:01+05:30"
    ],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "workato",
    "zeros": []
   },
@@ -1814,7 +1814,7 @@
     "2026-12-05T17:01+05:30"
    ],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "worldquant",
    "zeros": []
   },
@@ -1823,7 +1823,7 @@
     "2026-12-05T17:01+05:30"
    ],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "wrike",
    "zeros": []
   },
@@ -1832,7 +1832,7 @@
     "2026-12-05T17:01+05:30"
    ],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "xendit",
    "zeros": []
   },
@@ -1841,7 +1841,7 @@
     "2026-12-05T17:01+05:30"
    ],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "yext",
    "zeros": []
   },
@@ -1850,7 +1850,7 @@
     "2026-12-05T17:01+05:30"
    ],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "yugabyte",
    "zeros": []
   },
@@ -1859,7 +1859,7 @@
     "2026-12-05T17:01+05:30"
    ],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "zenoti",
    "zeros": []
   },
@@ -1868,7 +1868,7 @@
     "2026-12-05T17:01+05:30"
    ],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Zinier",
    "zeros": []
   },
@@ -1877,7 +1877,7 @@
     "2026-12-05T17:01+05:30"
    ],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "zoominfo",
    "zeros": []
   },
@@ -1886,7 +1886,7 @@
     "2026-12-05T17:01+05:30"
    ],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "zscaler",
    "zeros": []
   },
@@ -1895,115 +1895,115 @@
     "2026-12-05T17:01+05:30"
    ],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "zuora",
    "zeros": []
   },
   "html:apple": {
    "errors": [],
    "last_error": "TimeoutError: The read operation timed out",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Apple",
    "zeros": []
   },
   "html:arm": {
    "errors": [],
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Arm",
    "zeros": []
   },
   "html:deshawindia": {
    "errors": [],
    "last_error": "TimeoutError: The read operation timed out",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "D. E. Shaw India",
    "zeros": []
   },
   "html:google": {
    "errors": [],
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Google",
    "zeros": []
   },
   "html:intuit": {
    "errors": [],
    "last_error": "TimeoutError: The read operation timed out",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Intuit",
    "zeros": []
   },
   "html:synchrony": {
    "errors": [],
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Synchrony",
    "zeros": []
   },
   "html:synopsys": {
    "errors": [],
    "last_error": "TimeoutError: The read operation timed out",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Synopsys",
    "zeros": []
   },
   "jobvite:nutanix": {
    "errors": [],
    "last_error": "HTTPError: HTTP Error 503: Service Unavailable",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Nutanix",
    "zeros": []
   },
   "juspay:Juspay": {
    "errors": [],
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Juspay",
    "zeros": []
   },
   "keka:attentiveos": {
    "errors": [],
    "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Attentive.ai",
    "zeros": []
   },
   "keka:awfis": {
    "errors": [],
    "last_error": "HTTPError: HTTP Error 500: Internal Server Error",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Awfis",
    "zeros": []
   },
   "keka:gokwik": {
    "errors": [],
    "last_error": "HTTPError: HTTP Error 500: Internal Server Error",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "GoKwik",
    "zeros": []
   },
   "keka:jupiter": {
    "errors": [],
    "last_error": "HTTPError: HTTP Error 504: Gateway Time-out",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Jupiter",
    "zeros": []
   },
   "keka:nurix": {
    "errors": [],
    "last_error": "HTTPError: HTTP Error 500: Internal Server Error",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Nurix Ai",
    "zeros": []
   },
   "keka:onsitego": {
    "errors": [],
    "last_error": "HTTPError: HTTP Error 500: Internal Server Error",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Onsitego",
    "zeros": []
   },
   "keka:procol": {
    "errors": [],
    "last_error": "HTTPError: HTTP Error 500: Internal Server Error",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Procol",
    "zeros": []
   },
@@ -2012,14 +2012,14 @@
     "2026-12-06T11:06+05:30"
    ],
    "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Rigi",
    "zeros": []
   },
   "keka:scimplify": {
    "errors": [],
    "last_error": "HTTPError: HTTP Error 504: Gateway Time-out",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Scimplify",
    "zeros": []
   },
@@ -2028,28 +2028,28 @@
     "2026-12-06T11:06+05:30"
    ],
    "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Spyne",
    "zeros": []
   },
   "keka:toddle": {
    "errors": [],
    "last_error": "HTTPError: HTTP Error 504: Gateway Time-out",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Toddle",
    "zeros": []
   },
   "keka:venwiztechnologies": {
    "errors": [],
    "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Venwiz",
    "zeros": []
   },
   "keka:zanskar": {
    "errors": [],
    "last_error": "HTTPError: HTTP Error 504: Gateway Time-out",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Zanskar Research",
    "zeros": []
   },
@@ -2058,35 +2058,35 @@
     "2026-12-06T11:06+05:30"
    ],
    "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Zuddl",
    "zeros": []
   },
   "keka:zupersoft": {
    "errors": [],
    "last_error": "HTTPError: HTTP Error 500: Internal Server Error",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Zuper",
    "zeros": []
   },
   "lever:100ms": {
    "errors": [],
    "last_error": "TimeoutError: The read operation timed out",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "100ms",
    "zeros": []
   },
   "lever:Sprinto": {
    "errors": [],
    "last_error": "TimeoutError: The read operation timed out",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Sprinto",
    "zeros": []
   },
   "lever:airalo": {
    "errors": [],
    "last_error": "TimeoutError: The read operation timed out",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Airalo",
    "zeros": []
   },
@@ -2095,42 +2095,42 @@
     "2026-12-05T15:31+05:30"
    ],
    "last_error": "TimeoutError: The read operation timed out",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "coupa",
    "zeros": []
   },
   "lever:cred": {
    "errors": [],
    "last_error": "HTTPError: HTTP Error 502: Bad Gateway",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "cred",
    "zeros": []
   },
   "lever:cyderes": {
    "errors": [],
    "last_error": "HTTPError: HTTP Error 502: Bad Gateway",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "cyderes",
    "zeros": []
   },
   "lever:epsilon3": {
    "errors": [],
    "last_error": "HTTPError: HTTP Error 502: Bad Gateway",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Epsilon3",
    "zeros": []
   },
   "lever:fampay": {
    "errors": [],
    "last_error": "TimeoutError: The read operation timed out",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "fampay",
    "zeros": []
   },
   "lever:hevodata": {
    "errors": [],
    "last_error": "TimeoutError: The read operation timed out",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "hevodata",
    "zeros": []
   },
@@ -2140,69 +2140,69 @@
     "2026-12-05T21:36+05:30"
    ],
    "last_error": "TimeoutError: The read operation timed out",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Insider",
    "zeros": []
   },
   "lever:jumpcloud": {
    "errors": [],
    "last_error": "TimeoutError: The read operation timed out",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "jumpcloud",
    "zeros": []
   },
   "lever:levelai": {
    "errors": [],
    "last_error": "TimeoutError: The read operation timed out",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "levelai",
    "zeros": []
   },
   "lever:mactores": {
    "errors": [],
    "last_error": "TimeoutError: The read operation timed out",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "mactores",
    "zeros": []
   },
   "lever:marqvision": {
    "errors": [],
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "MarqVision",
    "zeros": []
   },
   "lever:meesho": {
    "errors": [],
    "last_error": "TimeoutError: The read operation timed out",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "meesho",
    "zeros": []
   },
   "lever:mindtickle": {
    "errors": [],
    "last_error": "TimeoutError: The read operation timed out",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "mindtickle",
    "zeros": []
   },
   "lever:netomi": {
    "errors": [],
    "last_error": "TimeoutError: The read operation timed out",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "netomi",
    "zeros": []
   },
   "lever:nium": {
    "errors": [],
    "last_error": "TimeoutError: The read operation timed out",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "nium",
    "zeros": []
   },
   "lever:outreach": {
    "errors": [],
    "last_error": "TimeoutError: The read operation timed out",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "outreach",
    "zeros": []
   },
@@ -2211,28 +2211,28 @@
     "2026-12-05T20:31+05:30"
    ],
    "last_error": "TimeoutError: The read operation timed out",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "paytm",
    "zeros": []
   },
   "lever:pocketfm": {
    "errors": [],
    "last_error": "HTTPError: HTTP Error 502: Bad Gateway",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "pocketfm",
    "zeros": []
   },
   "lever:saviynt": {
    "errors": [],
    "last_error": "HTTPError: HTTP Error 502: Bad Gateway",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "saviynt",
    "zeros": []
   },
   "lever:shyftlabs": {
    "errors": [],
    "last_error": "TimeoutError: The read operation timed out",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "shyftlabs",
    "zeros": []
   },
@@ -2241,7 +2241,7 @@
     "2026-12-06T12:36+05:30"
    ],
    "last_error": "TimeoutError: The read operation timed out",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "sonatype",
    "zeros": []
   },
@@ -2250,14 +2250,14 @@
     "2026-12-05T16:31+05:30"
    ],
    "last_error": "TimeoutError: The read operation timed out",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "spotify",
    "zeros": []
   },
   "lever:valgenesis": {
    "errors": [],
    "last_error": "TimeoutError: The read operation timed out",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "valgenesis",
    "zeros": []
   },
@@ -2266,53 +2266,53 @@
     "2026-12-05T19:01+05:30"
    ],
    "last_error": "TimeoutError: The read operation timed out",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "veeva",
    "zeros": []
   },
   "lever:zeta": {
    "errors": [],
    "last_error": "TimeoutError: The read operation timed out",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "zeta",
    "zeros": []
   },
   "mynexthire:amagi": {
    "errors": [],
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Amagi",
    "zeros": []
   },
   "mynexthire:sharechat": {
    "errors": [],
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "ShareChat",
    "zeros": []
   },
   "oracle:American Express": {
    "errors": [],
    "last_error": "HTTPError: HTTP Error 302: Moved Temporarily",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "American Express",
    "zeros": []
   },
   "oracle:BNY": {
    "errors": [],
    "last_error": "HTTPError: HTTP Error 302: Moved Temporarily",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "BNY",
    "zeros": []
   },
   "oracle:Cummins": {
    "errors": [],
    "last_error": "HTTPError: HTTP Error 503: Service Unavailable",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Cummins",
    "zeros": []
   },
   "oracle:DTCC": {
    "errors": [],
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "DTCC",
    "zeros": []
   },
@@ -2321,109 +2321,109 @@
     "2026-12-06T08:36+05:30"
    ],
    "last_error": "HTTPError: HTTP Error 503: Service Unavailable",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Dell",
    "zeros": []
   },
   "oracle:Emerson": {
    "errors": [],
    "last_error": "TimeoutError: The read operation timed out",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Emerson",
    "zeros": []
   },
   "oracle:Honeywell": {
    "errors": [],
    "last_error": "HTTPError: HTTP Error 503: Service Unavailable",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Honeywell",
    "zeros": []
   },
   "oracle:JPMorgan Chase": {
    "errors": [],
    "last_error": "HTTPError: HTTP Error 302: Moved Temporarily",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "JPMorgan Chase",
    "zeros": []
   },
   "oracle:Nokia": {
    "errors": [],
    "last_error": "HTTPError: HTTP Error 503: Service Unavailable",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Nokia",
    "zeros": []
   },
   "oracle:Oracle": {
    "errors": [],
    "last_error": "TimeoutError: The read operation timed out",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Oracle",
    "zeros": []
   },
   "oracle:Texas Instruments": {
    "errors": [],
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Texas Instruments",
    "zeros": []
   },
   "oracle:Uber": {
    "errors": [],
    "last_error": "HTTPError: HTTP Error 302: Moved Temporarily",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Uber",
    "zeros": []
   },
   "page_watch:eternal-careers": {
    "errors": [],
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Eternal (Zomato/Blinkit) careers",
    "zeros": []
   },
   "page_watch:nims-internship": {
    "errors": [],
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "NIMS Internship (Japan)",
    "zeros": []
   },
   "page_watch:stoneforge-join": {
    "errors": [],
    "last_error": "TimeoutError: The read operation timed out",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "StoneForge Research careers",
    "zeros": []
   },
   "rippling:community-phone-careers": {
    "errors": [],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Community Phone",
    "zeros": []
   },
   "rippling:delightree": {
    "errors": [],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Delightree",
    "zeros": []
   },
   "rippling:just-appraised-jobs": {
    "errors": [],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Just Appraised",
    "zeros": []
   },
   "rippling:rippling": {
    "errors": [],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Rippling",
    "zeros": []
   },
   "sap:sap": {
    "errors": [],
    "last_error": "TimeoutError: The read operation timed out",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "SAP",
    "zeros": []
   },
@@ -2441,7 +2441,8 @@
     "2026-12-06T12:05+05:30",
     "2026-12-06T12:36+05:30",
     "2026-12-06T13:05+05:30",
-    "2026-12-06T13:36+05:30"
+    "2026-12-06T13:36+05:30",
+    "2026-12-06T14:06+05:30"
    ],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
    "last_ok": "2026-12-05T22:06+05:30",
@@ -2450,116 +2451,115 @@
   },
   "smartrecruiters:AbhiBus": {
    "errors": [],
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "AbhiBus",
    "zeros": []
   },
   "smartrecruiters:AristaNetworks": {
    "errors": [],
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Arista Networks",
    "zeros": []
   },
   "smartrecruiters:BoschGroup": {
    "errors": [],
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Bosch",
    "zeros": []
   },
   "smartrecruiters:Freshworks": {
    "errors": [],
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Freshworks",
    "zeros": []
   },
   "smartrecruiters:Grab": {
    "errors": [],
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Grab",
    "zeros": []
   },
   "smartrecruiters:HackerRank": {
    "errors": [],
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "HackerRank",
    "zeros": []
   },
   "smartrecruiters:Ixigo": {
    "errors": [],
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Ixigo",
    "zeros": []
   },
   "smartrecruiters:Lokal": {
    "errors": [],
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Lokal",
    "zeros": []
   },
   "smartrecruiters:Mindtickle": {
    "errors": [],
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Mindtickle",
    "zeros": []
   },
   "smartrecruiters:Netskope": {
    "errors": [],
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Netskope",
    "zeros": []
   },
   "smartrecruiters:PHONEPELIMITED": {
    "errors": [],
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "PhonePe",
    "zeros": []
   },
   "smartrecruiters:RenesasElectronics": {
    "errors": [],
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Renesas",
    "zeros": []
   },
   "smartrecruiters:ServiceNow": {
    "errors": [],
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "ServiceNow",
    "zeros": []
   },
   "smartrecruiters:Swiggy": {
    "errors": [],
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Swiggy",
    "zeros": []
   },
   "smartrecruiters:Unacademy": {
    "errors": [],
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Unacademy",
    "zeros": []
   },
   "smartrecruiters:WesternDigital": {
    "errors": [],
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Western Digital",
    "zeros": []
   },
   "smartrecruiters:Wise": {
    "errors": [],
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Wise",
    "zeros": []
   },
   "successfactors:Volvo Group": {
    "errors": [],
    "last_error": "HTTPError: HTTP Error 404: Not Found",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Volvo Group",
    "zeros": []
   },
   "teradata:teradata": {
    "errors": [
-    "2026-12-05T14:01+05:30",
     "2026-12-05T14:31+05:30",
     "2026-12-05T15:01+05:30",
     "2026-12-05T15:02+05:30",
@@ -2590,7 +2590,8 @@
     "2026-12-06T12:05+05:30",
     "2026-12-06T12:36+05:30",
     "2026-12-06T13:05+05:30",
-    "2026-12-06T13:36+05:30"
+    "2026-12-06T13:36+05:30",
+    "2026-12-06T14:06+05:30"
    ],
    "last_error": "ValueError: Teradata API: Cannot read properties of undefined (reading 'claims')",
    "last_ok": "2026-11-15T00:31+05:30",
@@ -2600,55 +2601,54 @@
   "trakstar:whatfix101": {
    "errors": [],
    "last_error": "TimeoutError: The read operation timed out",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Whatfix",
    "zeros": []
   },
   "workable:apna": {
    "errors": [],
    "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Apna",
    "zeros": []
   },
   "workable:foodics": {
    "errors": [],
    "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Foodics",
    "zeros": []
   },
   "workable:fundingsocieties": {
    "errors": [],
    "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Funding Societies",
    "zeros": []
   },
   "workable:innovaccer-analytics": {
    "errors": [],
    "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Innovaccer",
    "zeros": []
   },
   "workable:thanks-co": {
    "errors": [],
    "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Thanks",
    "zeros": []
   },
   "workable:turbine-1": {
    "errors": [],
    "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Turbine",
    "zeros": []
   },
   "workday:3m": {
    "errors": [
-    "2026-12-05T14:01+05:30",
     "2026-12-05T14:31+05:30",
     "2026-12-05T15:01+05:30",
     "2026-12-05T15:02+05:30",
@@ -2666,13 +2666,12 @@
     "2026-12-05T21:01+05:30"
    ],
    "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "3M",
    "zeros": []
   },
   "workday:abb": {
    "errors": [
-    "2026-12-05T14:01+05:30",
     "2026-12-05T14:31+05:30",
     "2026-12-05T15:01+05:30",
     "2026-12-05T15:02+05:30",
@@ -2690,13 +2689,12 @@
     "2026-12-05T21:01+05:30"
    ],
    "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "ABB",
    "zeros": []
   },
   "workday:abbott": {
    "errors": [
-    "2026-12-05T14:01+05:30",
     "2026-12-05T14:31+05:30",
     "2026-12-05T15:01+05:30",
     "2026-12-05T15:02+05:30",
@@ -2714,13 +2712,12 @@
     "2026-12-05T21:01+05:30"
    ],
    "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Abbott",
    "zeros": []
   },
   "workday:accenture": {
    "errors": [
-    "2026-12-05T14:01+05:30",
     "2026-12-05T14:31+05:30",
     "2026-12-05T15:01+05:30",
     "2026-12-05T15:02+05:30",
@@ -2738,13 +2735,12 @@
     "2026-12-05T21:01+05:30"
    ],
    "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Accenture",
    "zeros": []
   },
   "workday:adobe": {
    "errors": [
-    "2026-12-05T14:01+05:30",
     "2026-12-05T14:31+05:30",
     "2026-12-05T15:01+05:30",
     "2026-12-05T15:02+05:30",
@@ -2762,13 +2758,12 @@
     "2026-12-05T21:01+05:30"
    ],
    "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Adobe",
    "zeros": []
   },
   "workday:ag": {
    "errors": [
-    "2026-12-05T14:01+05:30",
     "2026-12-05T14:31+05:30",
     "2026-12-05T15:01+05:30",
     "2026-12-05T15:02+05:30",
@@ -2786,13 +2781,12 @@
     "2026-12-05T21:01+05:30"
    ],
    "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Airbus",
    "zeros": []
   },
   "workday:agilent": {
    "errors": [
-    "2026-12-05T14:01+05:30",
     "2026-12-05T14:31+05:30",
     "2026-12-05T15:01+05:30",
     "2026-12-05T15:02+05:30",
@@ -2810,13 +2804,12 @@
     "2026-12-05T21:01+05:30"
    ],
    "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Agilent",
    "zeros": []
   },
   "workday:alcon": {
    "errors": [
-    "2026-12-05T14:01+05:30",
     "2026-12-05T14:31+05:30",
     "2026-12-05T15:01+05:30",
     "2026-12-05T15:02+05:30",
@@ -2834,13 +2827,12 @@
     "2026-12-05T21:01+05:30"
    ],
    "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Alcon",
    "zeros": []
   },
   "workday:ameriprise": {
    "errors": [
-    "2026-12-05T14:01+05:30",
     "2026-12-05T14:31+05:30",
     "2026-12-05T15:01+05:30",
     "2026-12-05T15:02+05:30",
@@ -2858,13 +2850,12 @@
     "2026-12-05T21:01+05:30"
    ],
    "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Ameriprise",
    "zeros": []
   },
   "workday:amgen": {
    "errors": [
-    "2026-12-05T14:01+05:30",
     "2026-12-05T14:31+05:30",
     "2026-12-05T15:01+05:30",
     "2026-12-05T15:02+05:30",
@@ -2882,13 +2873,12 @@
     "2026-12-05T21:01+05:30"
    ],
    "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Amgen",
    "zeros": []
   },
   "workday:analogdevices": {
    "errors": [
-    "2026-12-05T14:01+05:30",
     "2026-12-05T14:31+05:30",
     "2026-12-05T15:01+05:30",
     "2026-12-05T15:02+05:30",
@@ -2906,13 +2896,12 @@
     "2026-12-05T21:01+05:30"
    ],
    "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Analog Devices",
    "zeros": []
   },
   "workday:aptiv": {
    "errors": [
-    "2026-12-05T14:01+05:30",
     "2026-12-05T14:31+05:30",
     "2026-12-05T15:01+05:30",
     "2026-12-05T15:02+05:30",
@@ -2930,13 +2919,12 @@
     "2026-12-05T21:01+05:30"
    ],
    "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Aptiv",
    "zeros": []
   },
   "workday:athenahealth": {
    "errors": [
-    "2026-12-05T14:01+05:30",
     "2026-12-05T14:31+05:30",
     "2026-12-05T15:01+05:30",
     "2026-12-05T15:02+05:30",
@@ -2954,13 +2942,12 @@
     "2026-12-05T21:01+05:30"
    ],
    "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "athenahealth",
    "zeros": []
   },
   "workday:autodesk": {
    "errors": [
-    "2026-12-05T14:01+05:30",
     "2026-12-05T14:31+05:30",
     "2026-12-05T15:01+05:30",
     "2026-12-05T15:02+05:30",
@@ -2977,13 +2964,12 @@
     "2026-12-05T21:01+05:30"
    ],
    "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Autodesk",
    "zeros": []
   },
   "workday:bakerhughes": {
    "errors": [
-    "2026-12-05T14:01+05:30",
     "2026-12-05T14:31+05:30",
     "2026-12-05T15:01+05:30",
     "2026-12-05T15:02+05:30",
@@ -3001,13 +2987,12 @@
     "2026-12-05T21:01+05:30"
    ],
    "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Baker Hughes",
    "zeros": []
   },
   "workday:barclays": {
    "errors": [
-    "2026-12-05T14:01+05:30",
     "2026-12-05T14:31+05:30",
     "2026-12-05T15:01+05:30",
     "2026-12-05T15:02+05:30",
@@ -3025,13 +3010,12 @@
     "2026-12-05T21:01+05:30"
    ],
    "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Barclays",
    "zeros": []
   },
   "workday:baxter": {
    "errors": [
-    "2026-12-05T14:01+05:30",
     "2026-12-05T14:31+05:30",
     "2026-12-05T15:01+05:30",
     "2026-12-05T15:02+05:30",
@@ -3049,13 +3033,12 @@
     "2026-12-05T21:01+05:30"
    ],
    "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Baxter",
    "zeros": []
   },
   "workday:bdx": {
    "errors": [
-    "2026-12-05T14:01+05:30",
     "2026-12-05T14:31+05:30",
     "2026-12-05T15:01+05:30",
     "2026-12-05T15:02+05:30",
@@ -3073,13 +3056,12 @@
     "2026-12-05T21:01+05:30"
    ],
    "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Becton Dickinson",
    "zeros": []
   },
   "workday:blackrock": {
    "errors": [
-    "2026-12-05T14:01+05:30",
     "2026-12-05T14:31+05:30",
     "2026-12-05T15:01+05:30",
     "2026-12-05T15:02+05:30",
@@ -3097,13 +3079,12 @@
     "2026-12-05T21:01+05:30"
    ],
    "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "BlackRock",
    "zeros": []
   },
   "workday:boeing": {
    "errors": [
-    "2026-12-05T14:01+05:30",
     "2026-12-05T14:31+05:30",
     "2026-12-05T15:01+05:30",
     "2026-12-05T15:02+05:30",
@@ -3121,13 +3102,12 @@
     "2026-12-05T21:01+05:30"
    ],
    "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Boeing",
    "zeros": []
   },
   "workday:bpinternational": {
    "errors": [
-    "2026-12-05T14:01+05:30",
     "2026-12-05T14:31+05:30",
     "2026-12-05T15:01+05:30",
     "2026-12-05T15:02+05:30",
@@ -3145,13 +3125,12 @@
     "2026-12-05T21:01+05:30"
    ],
    "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "bp",
    "zeros": []
   },
   "workday:bristolmyerssquibb": {
    "errors": [
-    "2026-12-05T14:01+05:30",
     "2026-12-05T14:31+05:30",
     "2026-12-05T15:01+05:30",
     "2026-12-05T15:02+05:30",
@@ -3169,13 +3148,12 @@
     "2026-12-05T21:01+05:30"
    ],
    "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Bristol Myers Squibb",
    "zeros": []
   },
   "workday:broadcom": {
    "errors": [
-    "2026-12-05T14:01+05:30",
     "2026-12-05T14:31+05:30",
     "2026-12-05T15:01+05:30",
     "2026-12-05T15:02+05:30",
@@ -3193,13 +3171,12 @@
     "2026-12-05T21:01+05:30"
    ],
    "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Broadcom",
    "zeros": []
   },
   "workday:broadridge": {
    "errors": [
-    "2026-12-05T14:01+05:30",
     "2026-12-05T14:31+05:30",
     "2026-12-05T15:01+05:30",
     "2026-12-05T15:02+05:30",
@@ -3217,13 +3194,12 @@
     "2026-12-05T21:01+05:30"
    ],
    "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Broadridge",
    "zeros": []
   },
   "workday:browserstack": {
    "errors": [
-    "2026-12-05T14:01+05:30",
     "2026-12-05T14:31+05:30",
     "2026-12-05T15:01+05:30",
     "2026-12-05T15:02+05:30",
@@ -3241,13 +3217,12 @@
     "2026-12-05T21:01+05:30"
    ],
    "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "BrowserStack",
    "zeros": []
   },
   "workday:cadence": {
    "errors": [
-    "2026-12-05T14:01+05:30",
     "2026-12-05T14:31+05:30",
     "2026-12-05T15:01+05:30",
     "2026-12-05T15:02+05:30",
@@ -3265,13 +3240,12 @@
     "2026-12-05T21:01+05:30"
    ],
    "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Cadence",
    "zeros": []
   },
   "workday:capitalone": {
    "errors": [
-    "2026-12-05T14:01+05:30",
     "2026-12-05T14:31+05:30",
     "2026-12-05T15:01+05:30",
     "2026-12-05T15:02+05:30",
@@ -3289,13 +3263,12 @@
     "2026-12-05T21:01+05:30"
    ],
    "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Capital One",
    "zeros": []
   },
   "workday:carrier": {
    "errors": [
-    "2026-12-05T14:01+05:30",
     "2026-12-05T14:31+05:30",
     "2026-12-05T15:01+05:30",
     "2026-12-05T15:02+05:30",
@@ -3313,13 +3286,12 @@
     "2026-12-05T21:01+05:30"
    ],
    "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Carrier",
    "zeros": []
   },
   "workday:cat": {
    "errors": [
-    "2026-12-05T14:01+05:30",
     "2026-12-05T14:31+05:30",
     "2026-12-05T15:01+05:30",
     "2026-12-05T15:02+05:30",
@@ -3337,13 +3309,12 @@
     "2026-12-05T21:01+05:30"
    ],
    "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Caterpillar",
    "zeros": []
   },
   "workday:cba": {
    "errors": [
-    "2026-12-05T14:01+05:30",
     "2026-12-05T14:31+05:30",
     "2026-12-05T15:01+05:30",
     "2026-12-05T15:02+05:30",
@@ -3361,13 +3332,12 @@
     "2026-12-05T21:01+05:30"
    ],
    "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Commonwealth Bank",
    "zeros": []
   },
   "workday:chevron": {
    "errors": [
-    "2026-12-05T14:01+05:30",
     "2026-12-05T14:31+05:30",
     "2026-12-05T15:01+05:30",
     "2026-12-05T15:02+05:30",
@@ -3385,13 +3355,12 @@
     "2026-12-05T21:01+05:30"
    ],
    "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Chevron",
    "zeros": []
   },
   "workday:ciena": {
    "errors": [
-    "2026-12-05T14:01+05:30",
     "2026-12-05T14:31+05:30",
     "2026-12-05T15:01+05:30",
     "2026-12-05T15:02+05:30",
@@ -3409,13 +3378,12 @@
     "2026-12-05T21:01+05:30"
    ],
    "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Ciena",
    "zeros": []
   },
   "workday:cisco": {
    "errors": [
-    "2026-12-05T14:01+05:30",
     "2026-12-05T14:31+05:30",
     "2026-12-05T15:02+05:30",
     "2026-12-05T15:31+05:30",
@@ -3432,13 +3400,12 @@
     "2026-12-05T21:01+05:30"
    ],
    "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Cisco",
    "zeros": []
   },
   "workday:citi": {
    "errors": [
-    "2026-12-05T14:01+05:30",
     "2026-12-05T14:31+05:30",
     "2026-12-05T15:01+05:30",
     "2026-12-05T15:02+05:30",
@@ -3456,13 +3423,12 @@
     "2026-12-05T21:01+05:30"
    ],
    "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Citi",
    "zeros": []
   },
   "workday:clarivate": {
    "errors": [
-    "2026-12-05T14:01+05:30",
     "2026-12-05T14:31+05:30",
     "2026-12-05T15:01+05:30",
     "2026-12-05T15:02+05:30",
@@ -3480,13 +3446,12 @@
     "2026-12-05T21:01+05:30"
    ],
    "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Clarivate",
    "zeros": []
   },
   "workday:cmegroup": {
    "errors": [
-    "2026-12-05T14:01+05:30",
     "2026-12-05T14:31+05:30",
     "2026-12-05T15:01+05:30",
     "2026-12-05T15:02+05:30",
@@ -3504,13 +3469,12 @@
     "2026-12-05T21:01+05:30"
    ],
    "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "CME Group",
    "zeros": []
   },
   "workday:comcast": {
    "errors": [
-    "2026-12-05T14:01+05:30",
     "2026-12-05T14:31+05:30",
     "2026-12-05T15:01+05:30",
     "2026-12-05T15:02+05:30",
@@ -3528,13 +3492,12 @@
     "2026-12-05T21:01+05:30"
    ],
    "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Comcast",
    "zeros": []
   },
   "workday:crowdstrike": {
    "errors": [
-    "2026-12-05T14:01+05:30",
     "2026-12-05T14:31+05:30",
     "2026-12-05T15:01+05:30",
     "2026-12-05T15:02+05:30",
@@ -3552,13 +3515,12 @@
     "2026-12-05T21:01+05:30"
    ],
    "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "CrowdStrike",
    "zeros": []
   },
   "workday:danaher": {
    "errors": [
-    "2026-12-05T14:01+05:30",
     "2026-12-05T14:31+05:30",
     "2026-12-05T15:01+05:30",
     "2026-12-05T15:02+05:30",
@@ -3576,13 +3538,12 @@
     "2026-12-05T21:01+05:30"
    ],
    "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Danaher",
    "zeros": []
   },
   "workday:db": {
    "errors": [
-    "2026-12-05T14:01+05:30",
     "2026-12-05T14:31+05:30",
     "2026-12-05T15:01+05:30",
     "2026-12-05T15:02+05:30",
@@ -3600,13 +3561,12 @@
     "2026-12-05T21:01+05:30"
    ],
    "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Deutsche Bank",
    "zeros": []
   },
   "workday:diageo": {
    "errors": [
-    "2026-12-05T14:01+05:30",
     "2026-12-05T14:31+05:30",
     "2026-12-05T15:01+05:30",
     "2026-12-05T15:02+05:30",
@@ -3624,13 +3584,12 @@
     "2026-12-05T21:01+05:30"
    ],
    "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Diageo",
    "zeros": []
   },
   "workday:dxctechnology": {
    "errors": [
-    "2026-12-05T14:01+05:30",
     "2026-12-05T14:31+05:30",
     "2026-12-05T15:01+05:30",
     "2026-12-05T15:02+05:30",
@@ -3648,13 +3607,12 @@
     "2026-12-05T21:01+05:30"
    ],
    "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "DXC",
    "zeros": []
   },
   "workday:ebay": {
    "errors": [
-    "2026-12-05T14:01+05:30",
     "2026-12-05T14:31+05:30",
     "2026-12-05T15:01+05:30",
     "2026-12-05T15:02+05:30",
@@ -3672,13 +3630,12 @@
     "2026-12-05T21:01+05:30"
    ],
    "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "eBay",
    "zeros": []
   },
   "workday:edwards": {
    "errors": [
-    "2026-12-05T14:01+05:30",
     "2026-12-05T14:31+05:30",
     "2026-12-05T15:01+05:30",
     "2026-12-05T15:02+05:30",
@@ -3696,13 +3653,12 @@
     "2026-12-05T21:01+05:30"
    ],
    "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Edwards Lifesciences",
    "zeros": []
   },
   "workday:elevancehealth": {
    "errors": [
-    "2026-12-05T14:01+05:30",
     "2026-12-05T14:31+05:30",
     "2026-12-05T15:01+05:30",
     "2026-12-05T15:02+05:30",
@@ -3720,13 +3676,12 @@
     "2026-12-05T21:01+05:30"
    ],
    "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Elevance (Carelon)",
    "zeros": []
   },
   "workday:equifax": {
    "errors": [
-    "2026-12-05T14:01+05:30",
     "2026-12-05T14:31+05:30",
     "2026-12-05T15:01+05:30",
     "2026-12-05T15:02+05:30",
@@ -3744,13 +3699,12 @@
     "2026-12-05T21:01+05:30"
    ],
    "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Equifax",
    "zeros": []
   },
   "workday:equinix": {
    "errors": [
-    "2026-12-05T14:01+05:30",
     "2026-12-05T14:31+05:30",
     "2026-12-05T15:02+05:30",
     "2026-12-05T15:31+05:30",
@@ -3767,13 +3721,12 @@
     "2026-12-05T21:01+05:30"
    ],
    "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Equinix",
    "zeros": []
   },
   "workday:expedia": {
    "errors": [
-    "2026-12-05T14:01+05:30",
     "2026-12-05T14:31+05:30",
     "2026-12-05T15:01+05:30",
     "2026-12-05T15:02+05:30",
@@ -3791,13 +3744,12 @@
     "2026-12-05T21:01+05:30"
    ],
    "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Expedia Group",
    "zeros": []
   },
   "workday:factset": {
    "errors": [
-    "2026-12-05T14:01+05:30",
     "2026-12-05T14:31+05:30",
     "2026-12-05T15:01+05:30",
     "2026-12-05T15:02+05:30",
@@ -3815,13 +3767,12 @@
     "2026-12-05T21:01+05:30"
    ],
    "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "FactSet",
    "zeros": []
   },
   "workday:ffive": {
    "errors": [
-    "2026-12-05T14:01+05:30",
     "2026-12-05T14:31+05:30",
     "2026-12-05T15:01+05:30",
     "2026-12-05T15:02+05:30",
@@ -3839,13 +3790,12 @@
     "2026-12-05T21:01+05:30"
    ],
    "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "F5",
    "zeros": []
   },
   "workday:fico": {
    "errors": [
-    "2026-12-05T14:01+05:30",
     "2026-12-05T14:31+05:30",
     "2026-12-05T15:01+05:30",
     "2026-12-05T15:02+05:30",
@@ -3863,13 +3813,12 @@
     "2026-12-05T21:01+05:30"
    ],
    "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "FICO",
    "zeros": []
   },
   "workday:fil": {
    "errors": [
-    "2026-12-05T14:01+05:30",
     "2026-12-05T14:31+05:30",
     "2026-12-05T15:01+05:30",
     "2026-12-05T15:02+05:30",
@@ -3887,13 +3836,12 @@
     "2026-12-05T21:01+05:30"
    ],
    "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Fidelity International",
    "zeros": []
   },
   "workday:fis": {
    "errors": [
-    "2026-12-05T14:01+05:30",
     "2026-12-05T14:31+05:30",
     "2026-12-05T15:01+05:30",
     "2026-12-05T15:02+05:30",
@@ -3911,13 +3859,12 @@
     "2026-12-05T21:01+05:30"
    ],
    "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "FIS",
    "zeros": []
   },
   "workday:fiserv": {
    "errors": [
-    "2026-12-05T14:01+05:30",
     "2026-12-05T14:31+05:30",
     "2026-12-05T15:01+05:30",
     "2026-12-05T15:02+05:30",
@@ -3935,13 +3882,12 @@
     "2026-12-05T21:01+05:30"
    ],
    "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Fiserv",
    "zeros": []
   },
   "workday:fmr": {
    "errors": [
-    "2026-12-05T14:01+05:30",
     "2026-12-05T14:31+05:30",
     "2026-12-05T15:01+05:30",
     "2026-12-05T15:02+05:30",
@@ -3959,13 +3905,12 @@
     "2026-12-05T21:01+05:30"
    ],
    "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Fidelity",
    "zeros": []
   },
   "workday:gapinc": {
    "errors": [
-    "2026-12-05T14:01+05:30",
     "2026-12-05T14:31+05:30",
     "2026-12-05T15:01+05:30",
     "2026-12-05T15:02+05:30",
@@ -3983,13 +3928,12 @@
     "2026-12-05T21:01+05:30"
    ],
    "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Gap Inc",
    "zeros": []
   },
   "workday:gartner": {
    "errors": [
-    "2026-12-05T14:01+05:30",
     "2026-12-05T14:31+05:30",
     "2026-12-05T15:01+05:30",
     "2026-12-05T15:02+05:30",
@@ -4007,13 +3951,12 @@
     "2026-12-05T21:01+05:30"
    ],
    "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Gartner",
    "zeros": []
   },
   "workday:geaerospace": {
    "errors": [
-    "2026-12-05T14:01+05:30",
     "2026-12-05T14:31+05:30",
     "2026-12-05T15:01+05:30",
     "2026-12-05T15:02+05:30",
@@ -4031,13 +3974,12 @@
     "2026-12-05T21:01+05:30"
    ],
    "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "GE Aerospace",
    "zeros": []
   },
   "workday:gehc": {
    "errors": [
-    "2026-12-05T14:01+05:30",
     "2026-12-05T14:31+05:30",
     "2026-12-05T15:01+05:30",
     "2026-12-05T15:02+05:30",
@@ -4055,13 +3997,12 @@
     "2026-12-05T21:01+05:30"
    ],
    "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "GE HealthCare",
    "zeros": []
   },
   "workday:genesys": {
    "errors": [
-    "2026-12-05T14:01+05:30",
     "2026-12-05T14:31+05:30",
     "2026-12-05T15:01+05:30",
     "2026-12-05T15:02+05:30",
@@ -4079,13 +4020,12 @@
     "2026-12-05T21:01+05:30"
    ],
    "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Genesys",
    "zeros": []
   },
   "workday:gevernova": {
    "errors": [
-    "2026-12-05T14:01+05:30",
     "2026-12-05T14:31+05:30",
     "2026-12-05T15:01+05:30",
     "2026-12-05T15:02+05:30",
@@ -4103,13 +4043,12 @@
     "2026-12-05T21:01+05:30"
    ],
    "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "GE Vernova",
    "zeros": []
   },
   "workday:ghr": {
    "errors": [
-    "2026-12-05T14:01+05:30",
     "2026-12-05T14:31+05:30",
     "2026-12-05T15:01+05:30",
     "2026-12-05T15:02+05:30",
@@ -4127,13 +4066,12 @@
     "2026-12-05T21:01+05:30"
    ],
    "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Bank of America",
    "zeros": []
   },
   "workday:globalfoundries": {
    "errors": [
-    "2026-12-05T14:01+05:30",
     "2026-12-05T14:31+05:30",
     "2026-12-05T15:01+05:30",
     "2026-12-05T15:02+05:30",
@@ -4151,13 +4089,12 @@
     "2026-12-05T21:01+05:30"
    ],
    "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "GlobalFoundries",
    "zeros": []
   },
   "workday:globalhr": {
    "errors": [
-    "2026-12-05T14:01+05:30",
     "2026-12-05T14:31+05:30",
     "2026-12-05T15:01+05:30",
     "2026-12-05T15:02+05:30",
@@ -4175,13 +4112,12 @@
     "2026-12-05T21:01+05:30"
    ],
    "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "RTX (Collins, Pratt & Whitney)",
    "zeros": []
   },
   "workday:gsk": {
    "errors": [
-    "2026-12-05T14:01+05:30",
     "2026-12-05T14:31+05:30",
     "2026-12-05T15:01+05:30",
     "2026-12-05T15:02+05:30",
@@ -4199,13 +4135,12 @@
     "2026-12-05T21:01+05:30"
    ],
    "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "GSK",
    "zeros": []
   },
   "workday:guidewire": {
    "errors": [
-    "2026-12-05T14:01+05:30",
     "2026-12-05T14:31+05:30",
     "2026-12-05T15:01+05:30",
     "2026-12-05T15:02+05:30",
@@ -4223,13 +4158,12 @@
     "2026-12-05T21:01+05:30"
    ],
    "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Guidewire",
    "zeros": []
   },
   "workday:hitachi": {
    "errors": [
-    "2026-12-05T14:01+05:30",
     "2026-12-05T14:31+05:30",
     "2026-12-05T15:01+05:30",
     "2026-12-05T15:02+05:30",
@@ -4247,13 +4181,12 @@
     "2026-12-05T21:01+05:30"
    ],
    "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Hitachi Energy",
    "zeros": []
   },
   "workday:hpe": {
    "errors": [
-    "2026-12-05T14:01+05:30",
     "2026-12-05T14:31+05:30",
     "2026-12-05T15:01+05:30",
     "2026-12-05T15:02+05:30",
@@ -4271,13 +4204,12 @@
     "2026-12-05T21:01+05:30"
    ],
    "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "HPE",
    "zeros": []
   },
   "workday:illumina": {
    "errors": [
-    "2026-12-05T14:01+05:30",
     "2026-12-05T14:31+05:30",
     "2026-12-05T15:01+05:30",
     "2026-12-05T15:02+05:30",
@@ -4295,13 +4227,12 @@
     "2026-12-05T21:01+05:30"
    ],
    "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Illumina",
    "zeros": []
   },
   "workday:intel": {
    "errors": [
-    "2026-12-05T14:01+05:30",
     "2026-12-05T14:31+05:30",
     "2026-12-05T15:02+05:30",
     "2026-12-05T15:31+05:30",
@@ -4316,13 +4247,12 @@
     "2026-12-05T21:01+05:30"
    ],
    "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Intel",
    "zeros": []
   },
   "workday:invesco": {
    "errors": [
-    "2026-12-05T14:01+05:30",
     "2026-12-05T14:31+05:30",
     "2026-12-05T15:01+05:30",
     "2026-12-05T15:02+05:30",
@@ -4340,13 +4270,12 @@
     "2026-12-05T21:01+05:30"
    ],
    "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Invesco",
    "zeros": []
   },
   "workday:iqvia": {
    "errors": [
-    "2026-12-05T14:01+05:30",
     "2026-12-05T14:31+05:30",
     "2026-12-05T15:01+05:30",
     "2026-12-05T15:02+05:30",
@@ -4364,13 +4293,12 @@
     "2026-12-05T21:01+05:30"
    ],
    "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "IQVIA",
    "zeros": []
   },
   "workday:jci": {
    "errors": [
-    "2026-12-05T14:01+05:30",
     "2026-12-05T14:31+05:30",
     "2026-12-05T15:01+05:30",
     "2026-12-05T15:02+05:30",
@@ -4388,13 +4316,12 @@
     "2026-12-05T21:01+05:30"
    ],
    "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Johnson Controls",
    "zeros": []
   },
   "workday:jda": {
    "errors": [
-    "2026-12-05T14:01+05:30",
     "2026-12-05T14:31+05:30",
     "2026-12-05T15:01+05:30",
     "2026-12-05T15:02+05:30",
@@ -4412,13 +4339,12 @@
     "2026-12-05T21:01+05:30"
    ],
    "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Blue Yonder",
    "zeros": []
   },
   "workday:kimberlyclark": {
    "errors": [
-    "2026-12-05T14:01+05:30",
     "2026-12-05T14:31+05:30",
     "2026-12-05T15:01+05:30",
     "2026-12-05T15:02+05:30",
@@ -4436,13 +4362,12 @@
     "2026-12-05T21:01+05:30"
    ],
    "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Kimberly-Clark",
    "zeros": []
   },
   "workday:kla": {
    "errors": [
-    "2026-12-05T14:01+05:30",
     "2026-12-05T14:31+05:30",
     "2026-12-05T15:01+05:30",
     "2026-12-05T15:02+05:30",
@@ -4460,13 +4385,12 @@
     "2026-12-05T21:01+05:30"
    ],
    "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "KLA",
    "zeros": []
   },
   "workday:kyndryl": {
    "errors": [
-    "2026-12-05T14:01+05:30",
     "2026-12-05T14:31+05:30",
     "2026-12-05T15:01+05:30",
     "2026-12-05T15:02+05:30",
@@ -4484,13 +4408,12 @@
     "2026-12-05T21:01+05:30"
    ],
    "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Kyndryl",
    "zeros": []
   },
   "workday:lilly": {
    "errors": [
-    "2026-12-05T14:01+05:30",
     "2026-12-05T14:31+05:30",
     "2026-12-05T15:01+05:30",
     "2026-12-05T15:02+05:30",
@@ -4508,13 +4431,12 @@
     "2026-12-05T21:01+05:30"
    ],
    "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Eli Lilly",
    "zeros": []
   },
   "workday:lowes": {
    "errors": [
-    "2026-12-05T14:01+05:30",
     "2026-12-05T14:31+05:30",
     "2026-12-05T15:01+05:30",
     "2026-12-05T15:02+05:30",
@@ -4532,13 +4454,12 @@
     "2026-12-05T21:01+05:30"
    ],
    "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Lowe's",
    "zeros": []
   },
   "workday:lseg": {
    "errors": [
-    "2026-12-05T14:01+05:30",
     "2026-12-05T14:31+05:30",
     "2026-12-05T15:01+05:30",
     "2026-12-05T15:02+05:30",
@@ -4556,13 +4477,12 @@
     "2026-12-05T21:01+05:30"
    ],
    "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "LSEG",
    "zeros": []
   },
   "workday:maersk": {
    "errors": [
-    "2026-12-05T14:01+05:30",
     "2026-12-05T14:31+05:30",
     "2026-12-05T15:01+05:30",
     "2026-12-05T15:02+05:30",
@@ -4580,13 +4500,12 @@
     "2026-12-05T21:01+05:30"
    ],
    "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Maersk",
    "zeros": []
   },
   "workday:manulife": {
    "errors": [
-    "2026-12-05T14:01+05:30",
     "2026-12-05T14:31+05:30",
     "2026-12-05T15:01+05:30",
     "2026-12-05T15:02+05:30",
@@ -4604,13 +4523,12 @@
     "2026-12-05T21:01+05:30"
    ],
    "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Manulife",
    "zeros": []
   },
   "workday:marvell": {
    "errors": [
-    "2026-12-05T14:01+05:30",
     "2026-12-05T14:31+05:30",
     "2026-12-05T15:01+05:30",
     "2026-12-05T15:02+05:30",
@@ -4628,13 +4546,12 @@
     "2026-12-05T21:01+05:30"
    ],
    "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Marvell",
    "zeros": []
   },
   "workday:mastercard": {
    "errors": [
-    "2026-12-05T14:01+05:30",
     "2026-12-05T14:31+05:30",
     "2026-12-05T15:01+05:30",
     "2026-12-05T15:02+05:30",
@@ -4652,13 +4569,12 @@
     "2026-12-05T21:01+05:30"
    ],
    "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Mastercard",
    "zeros": []
   },
   "workday:mdlz": {
    "errors": [
-    "2026-12-05T14:01+05:30",
     "2026-12-05T14:31+05:30",
     "2026-12-05T15:01+05:30",
     "2026-12-05T15:02+05:30",
@@ -4676,13 +4592,12 @@
     "2026-12-05T21:01+05:30"
    ],
    "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Mondelez",
    "zeros": []
   },
   "workday:medtronic": {
    "errors": [
-    "2026-12-05T14:01+05:30",
     "2026-12-05T14:31+05:30",
     "2026-12-05T15:01+05:30",
     "2026-12-05T15:02+05:30",
@@ -4700,13 +4615,12 @@
     "2026-12-05T21:01+05:30"
    ],
    "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Medtronic",
    "zeros": []
   },
   "workday:microchiphr": {
    "errors": [
-    "2026-12-05T14:01+05:30",
     "2026-12-05T14:31+05:30",
     "2026-12-05T15:01+05:30",
     "2026-12-05T15:02+05:30",
@@ -4724,13 +4638,12 @@
     "2026-12-05T21:01+05:30"
    ],
    "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Microchip",
    "zeros": []
   },
   "workday:micron": {
    "errors": [
-    "2026-12-05T14:01+05:30",
     "2026-12-05T14:31+05:30",
     "2026-12-05T15:01+05:30",
     "2026-12-05T15:02+05:30",
@@ -4748,13 +4661,12 @@
     "2026-12-05T21:01+05:30"
    ],
    "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Micron",
    "zeros": []
   },
   "workday:mmc": {
    "errors": [
-    "2026-12-05T14:01+05:30",
     "2026-12-05T14:31+05:30",
     "2026-12-05T15:01+05:30",
     "2026-12-05T15:02+05:30",
@@ -4772,13 +4684,12 @@
     "2026-12-05T21:01+05:30"
    ],
    "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Marsh McLennan",
    "zeros": []
   },
   "workday:morningstar": {
    "errors": [
-    "2026-12-05T14:01+05:30",
     "2026-12-05T14:31+05:30",
     "2026-12-05T15:01+05:30",
     "2026-12-05T15:02+05:30",
@@ -4796,13 +4707,12 @@
     "2026-12-05T21:01+05:30"
    ],
    "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Morningstar",
    "zeros": []
   },
   "workday:motorolasolutions": {
    "errors": [
-    "2026-12-05T14:01+05:30",
     "2026-12-05T14:31+05:30",
     "2026-12-05T15:01+05:30",
     "2026-12-05T15:02+05:30",
@@ -4820,13 +4730,12 @@
     "2026-12-05T21:01+05:30"
    ],
    "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Motorola Solutions",
    "zeros": []
   },
   "workday:ms": {
    "errors": [
-    "2026-12-05T14:01+05:30",
     "2026-12-05T14:31+05:30",
     "2026-12-05T15:01+05:30",
     "2026-12-05T15:02+05:30",
@@ -4844,13 +4753,12 @@
     "2026-12-05T21:01+05:30"
    ],
    "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Morgan Stanley",
    "zeros": []
   },
   "workday:msd": {
    "errors": [
-    "2026-12-05T14:01+05:30",
     "2026-12-05T14:31+05:30",
     "2026-12-05T15:01+05:30",
     "2026-12-05T15:02+05:30",
@@ -4868,13 +4776,12 @@
     "2026-12-05T21:01+05:30"
    ],
    "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "MSD (Merck)",
    "zeros": []
   },
   "workday:nasdaq": {
    "errors": [
-    "2026-12-05T14:01+05:30",
     "2026-12-05T14:31+05:30",
     "2026-12-05T15:01+05:30",
     "2026-12-05T15:02+05:30",
@@ -4892,13 +4799,12 @@
     "2026-12-05T21:01+05:30"
    ],
    "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Nasdaq",
    "zeros": []
   },
   "workday:netscout": {
    "errors": [
-    "2026-12-05T14:01+05:30",
     "2026-12-05T14:31+05:30",
     "2026-12-05T15:01+05:30",
     "2026-12-05T15:02+05:30",
@@ -4916,13 +4822,12 @@
     "2026-12-05T21:01+05:30"
    ],
    "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "NetScout",
    "zeros": []
   },
   "workday:nike": {
    "errors": [
-    "2026-12-05T14:01+05:30",
     "2026-12-05T14:31+05:30",
     "2026-12-05T15:01+05:30",
     "2026-12-05T15:02+05:30",
@@ -4940,13 +4845,12 @@
     "2026-12-05T21:01+05:30"
    ],
    "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Nike",
    "zeros": []
   },
   "workday:novartis": {
    "errors": [
-    "2026-12-05T14:01+05:30",
     "2026-12-05T14:31+05:30",
     "2026-12-05T15:01+05:30",
     "2026-12-05T15:02+05:30",
@@ -4964,13 +4868,12 @@
     "2026-12-05T21:01+05:30"
    ],
    "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Novartis",
    "zeros": []
   },
   "workday:ntrs": {
    "errors": [
-    "2026-12-05T14:01+05:30",
     "2026-12-05T14:31+05:30",
     "2026-12-05T15:01+05:30",
     "2026-12-05T15:02+05:30",
@@ -4988,13 +4891,12 @@
     "2026-12-05T21:01+05:30"
    ],
    "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Northern Trust",
    "zeros": []
   },
   "workday:nvidia": {
    "errors": [
-    "2026-12-05T14:01+05:30",
     "2026-12-05T14:31+05:30",
     "2026-12-05T15:01+05:30",
     "2026-12-05T15:02+05:30",
@@ -5012,13 +4914,12 @@
     "2026-12-05T21:01+05:30"
    ],
    "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "NVIDIA",
    "zeros": []
   },
   "workday:onehealthineers": {
    "errors": [
-    "2026-12-05T14:01+05:30",
     "2026-12-05T14:31+05:30",
     "2026-12-05T15:01+05:30",
     "2026-12-05T15:02+05:30",
@@ -5036,13 +4937,12 @@
     "2026-12-05T21:01+05:30"
    ],
    "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Siemens Healthineers",
    "zeros": []
   },
   "workday:otis": {
    "errors": [
-    "2026-12-05T14:01+05:30",
     "2026-12-05T14:31+05:30",
     "2026-12-05T15:01+05:30",
     "2026-12-05T15:02+05:30",
@@ -5060,13 +4960,12 @@
     "2026-12-05T21:01+05:30"
    ],
    "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Otis",
    "zeros": []
   },
   "workday:paloaltonetworks": {
    "errors": [
-    "2026-12-05T14:01+05:30",
     "2026-12-05T14:31+05:30",
     "2026-12-05T15:01+05:30",
     "2026-12-05T15:02+05:30",
@@ -5084,13 +4983,12 @@
     "2026-12-05T21:01+05:30"
    ],
    "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Palo Alto Networks",
    "zeros": []
   },
   "workday:paypal": {
    "errors": [
-    "2026-12-05T14:01+05:30",
     "2026-12-05T14:31+05:30",
     "2026-12-05T15:01+05:30",
     "2026-12-05T15:02+05:30",
@@ -5108,13 +5006,12 @@
     "2026-12-05T21:01+05:30"
    ],
    "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "PayPal",
    "zeros": []
   },
   "workday:pfizer": {
    "errors": [
-    "2026-12-05T14:01+05:30",
     "2026-12-05T14:31+05:30",
     "2026-12-05T15:01+05:30",
     "2026-12-05T15:02+05:30",
@@ -5132,13 +5029,12 @@
     "2026-12-05T21:01+05:30"
    ],
    "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Pfizer",
    "zeros": []
   },
   "workday:philips": {
    "errors": [
-    "2026-12-05T14:01+05:30",
     "2026-12-05T14:31+05:30",
     "2026-12-05T15:01+05:30",
     "2026-12-05T15:02+05:30",
@@ -5156,13 +5052,12 @@
     "2026-12-05T21:01+05:30"
    ],
    "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Philips",
    "zeros": []
   },
   "workday:pitneybowes": {
    "errors": [
-    "2026-12-05T14:01+05:30",
     "2026-12-05T14:31+05:30",
     "2026-12-05T15:01+05:30",
     "2026-12-05T15:02+05:30",
@@ -5180,13 +5075,12 @@
     "2026-12-05T21:01+05:30"
    ],
    "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Pitney Bowes",
    "zeros": []
   },
   "workday:postman": {
    "errors": [
-    "2026-12-05T14:01+05:30",
     "2026-12-05T14:31+05:30",
     "2026-12-05T15:01+05:30",
     "2026-12-05T15:02+05:30",
@@ -5204,13 +5098,12 @@
     "2026-12-05T21:01+05:30"
    ],
    "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Postman",
    "zeros": []
   },
   "workday:proofpoint": {
    "errors": [
-    "2026-12-05T14:01+05:30",
     "2026-12-05T14:31+05:30",
     "2026-12-05T15:01+05:30",
     "2026-12-05T15:02+05:30",
@@ -5228,13 +5121,12 @@
     "2026-12-05T21:01+05:30"
    ],
    "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Proofpoint",
    "zeros": []
   },
   "workday:ptc": {
    "errors": [
-    "2026-12-05T14:01+05:30",
     "2026-12-05T14:31+05:30",
     "2026-12-05T15:01+05:30",
     "2026-12-05T15:02+05:30",
@@ -5252,13 +5144,12 @@
     "2026-12-05T21:01+05:30"
    ],
    "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "PTC",
    "zeros": []
   },
   "workday:pwc": {
    "errors": [
-    "2026-12-05T14:01+05:30",
     "2026-12-05T14:31+05:30",
     "2026-12-05T15:01+05:30",
     "2026-12-05T15:02+05:30",
@@ -5276,13 +5167,12 @@
     "2026-12-05T21:01+05:30"
    ],
    "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "PwC",
    "zeros": []
   },
   "workday:qualys": {
    "errors": [
-    "2026-12-05T14:01+05:30",
     "2026-12-05T14:31+05:30",
     "2026-12-05T15:01+05:30",
     "2026-12-05T15:02+05:30",
@@ -5300,13 +5190,12 @@
     "2026-12-05T21:01+05:30"
    ],
    "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Qualys",
    "zeros": []
   },
   "workday:redhat": {
    "errors": [
-    "2026-12-05T14:01+05:30",
     "2026-12-05T14:31+05:30",
     "2026-12-05T15:31+05:30",
     "2026-12-05T16:01+05:30",
@@ -5321,13 +5210,12 @@
     "2026-12-05T21:01+05:30"
    ],
    "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Red Hat",
    "zeros": []
   },
   "workday:regeneron": {
    "errors": [
-    "2026-12-05T14:01+05:30",
     "2026-12-05T14:31+05:30",
     "2026-12-05T15:01+05:30",
     "2026-12-05T15:02+05:30",
@@ -5345,13 +5233,12 @@
     "2026-12-05T21:01+05:30"
    ],
    "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Regeneron",
    "zeros": []
   },
   "workday:relx": {
    "errors": [
-    "2026-12-05T14:01+05:30",
     "2026-12-05T14:31+05:30",
     "2026-12-05T15:01+05:30",
     "2026-12-05T15:02+05:30",
@@ -5369,13 +5256,12 @@
     "2026-12-05T21:01+05:30"
    ],
    "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "RELX (LexisNexis, Elsevier)",
    "zeros": []
   },
   "workday:roche": {
    "errors": [
-    "2026-12-05T14:01+05:30",
     "2026-12-05T14:31+05:30",
     "2026-12-05T15:01+05:30",
     "2026-12-05T15:02+05:30",
@@ -5393,13 +5279,12 @@
     "2026-12-05T21:01+05:30"
    ],
    "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Roche",
    "zeros": []
   },
   "workday:rockwellautomation": {
    "errors": [
-    "2026-12-05T14:01+05:30",
     "2026-12-05T14:31+05:30",
     "2026-12-05T15:01+05:30",
     "2026-12-05T15:02+05:30",
@@ -5417,13 +5302,12 @@
     "2026-12-05T21:01+05:30"
    ],
    "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Rockwell Automation",
    "zeros": []
   },
   "workday:sabre": {
    "errors": [
-    "2026-12-05T14:01+05:30",
     "2026-12-05T14:31+05:30",
     "2026-12-05T15:01+05:30",
     "2026-12-05T15:02+05:30",
@@ -5441,13 +5325,12 @@
     "2026-12-05T21:01+05:30"
    ],
    "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Sabre",
    "zeros": []
   },
   "workday:salesforce": {
    "errors": [
-    "2026-12-05T14:01+05:30",
     "2026-12-05T14:31+05:30",
     "2026-12-05T15:01+05:30",
     "2026-12-05T15:02+05:30",
@@ -5465,13 +5348,12 @@
     "2026-12-05T21:01+05:30"
    ],
    "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Salesforce",
    "zeros": []
   },
   "workday:sanofi": {
    "errors": [
-    "2026-12-05T14:01+05:30",
     "2026-12-05T14:31+05:30",
     "2026-12-05T15:01+05:30",
     "2026-12-05T15:02+05:30",
@@ -5489,13 +5371,12 @@
     "2026-12-05T21:01+05:30"
    ],
    "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Sanofi",
    "zeros": []
   },
   "workday:sec": {
    "errors": [
-    "2026-12-05T14:01+05:30",
     "2026-12-05T14:31+05:30",
     "2026-12-05T15:01+05:30",
     "2026-12-05T15:02+05:30",
@@ -5513,13 +5394,12 @@
     "2026-12-05T21:01+05:30"
    ],
    "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Samsung (incl. SRI-B Bangalore)",
    "zeros": []
   },
   "workday:shell": {
    "errors": [
-    "2026-12-05T14:01+05:30",
     "2026-12-05T14:31+05:30",
     "2026-12-05T15:01+05:30",
     "2026-12-05T15:02+05:30",
@@ -5537,13 +5417,12 @@
     "2026-12-05T21:01+05:30"
    ],
    "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Shell",
    "zeros": []
   },
   "workday:silabs": {
    "errors": [
-    "2026-12-05T14:01+05:30",
     "2026-12-05T14:31+05:30",
     "2026-12-05T15:01+05:30",
     "2026-12-05T15:02+05:30",
@@ -5561,13 +5440,12 @@
     "2026-12-05T21:01+05:30"
    ],
    "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Silicon Labs",
    "zeros": []
   },
   "workday:spgi": {
    "errors": [
-    "2026-12-05T14:01+05:30",
     "2026-12-05T14:31+05:30",
     "2026-12-05T15:01+05:30",
     "2026-12-05T15:02+05:30",
@@ -5585,13 +5463,12 @@
     "2026-12-05T21:01+05:30"
    ],
    "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "S&P Global",
    "zeros": []
   },
   "workday:sprinklr": {
    "errors": [
-    "2026-12-05T14:01+05:30",
     "2026-12-05T14:31+05:30",
     "2026-12-05T15:01+05:30",
     "2026-12-05T15:02+05:30",
@@ -5609,13 +5486,12 @@
     "2026-12-05T21:01+05:30"
    ],
    "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Sprinklr",
    "zeros": []
   },
   "workday:statestreet": {
    "errors": [
-    "2026-12-05T14:01+05:30",
     "2026-12-05T14:31+05:30",
     "2026-12-05T15:01+05:30",
     "2026-12-05T15:02+05:30",
@@ -5633,13 +5509,12 @@
     "2026-12-05T21:01+05:30"
    ],
    "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "State Street",
    "zeros": []
   },
   "workday:stryker": {
    "errors": [
-    "2026-12-05T14:01+05:30",
     "2026-12-05T14:31+05:30",
     "2026-12-05T15:01+05:30",
     "2026-12-05T15:02+05:30",
@@ -5657,13 +5532,12 @@
     "2026-12-05T21:01+05:30"
    ],
    "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Stryker",
    "zeros": []
   },
   "workday:target": {
    "errors": [
-    "2026-12-05T14:01+05:30",
     "2026-12-05T14:31+05:30",
     "2026-12-05T15:01+05:30",
     "2026-12-05T15:02+05:30",
@@ -5681,13 +5555,12 @@
     "2026-12-05T21:01+05:30"
    ],
    "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Target",
    "zeros": []
   },
   "workday:thermofisher": {
    "errors": [
-    "2026-12-05T14:01+05:30",
     "2026-12-05T14:31+05:30",
     "2026-12-05T15:01+05:30",
     "2026-12-05T15:02+05:30",
@@ -5705,13 +5578,12 @@
     "2026-12-05T21:01+05:30"
    ],
    "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Thermo Fisher",
    "zeros": []
   },
   "workday:thomsonreuters": {
    "errors": [
-    "2026-12-05T14:01+05:30",
     "2026-12-05T14:31+05:30",
     "2026-12-05T15:01+05:30",
     "2026-12-05T15:02+05:30",
@@ -5729,13 +5601,12 @@
     "2026-12-05T21:01+05:30"
    ],
    "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Thomson Reuters",
    "zeros": []
   },
   "workday:tiaa": {
    "errors": [
-    "2026-12-05T14:01+05:30",
     "2026-12-05T14:31+05:30",
     "2026-12-05T15:01+05:30",
     "2026-12-05T15:02+05:30",
@@ -5753,13 +5624,12 @@
     "2026-12-05T21:01+05:30"
    ],
    "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "TIAA",
    "zeros": []
   },
   "workday:transunion": {
    "errors": [
-    "2026-12-05T14:01+05:30",
     "2026-12-05T14:31+05:30",
     "2026-12-05T15:01+05:30",
     "2026-12-05T15:02+05:30",
@@ -5777,13 +5647,12 @@
     "2026-12-05T21:01+05:30"
    ],
    "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "TransUnion",
    "zeros": []
   },
   "workday:trendmicro": {
    "errors": [
-    "2026-12-05T14:01+05:30",
     "2026-12-05T14:31+05:30",
     "2026-12-05T15:01+05:30",
     "2026-12-05T15:02+05:30",
@@ -5801,13 +5670,12 @@
     "2026-12-05T21:01+05:30"
    ],
    "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Trend Micro",
    "zeros": []
   },
   "workday:trimble": {
    "errors": [
-    "2026-12-05T14:01+05:30",
     "2026-12-05T14:31+05:30",
     "2026-12-05T15:01+05:30",
     "2026-12-05T15:02+05:30",
@@ -5825,13 +5693,12 @@
     "2026-12-05T21:01+05:30"
    ],
    "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Trimble",
    "zeros": []
   },
   "workday:tsys": {
    "errors": [
-    "2026-12-05T14:01+05:30",
     "2026-12-05T14:31+05:30",
     "2026-12-05T15:01+05:30",
     "2026-12-05T15:02+05:30",
@@ -5849,13 +5716,12 @@
     "2026-12-05T21:01+05:30"
    ],
    "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Global Payments",
    "zeros": []
   },
   "workday:unilever": {
    "errors": [
-    "2026-12-05T14:01+05:30",
     "2026-12-05T14:31+05:30",
     "2026-12-05T15:01+05:30",
     "2026-12-05T15:02+05:30",
@@ -5873,13 +5739,12 @@
     "2026-12-05T21:01+05:30"
    ],
    "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Unilever",
    "zeros": []
   },
   "workday:unisys": {
    "errors": [
-    "2026-12-05T14:01+05:30",
     "2026-12-05T14:31+05:30",
     "2026-12-05T15:01+05:30",
     "2026-12-05T15:02+05:30",
@@ -5897,13 +5762,12 @@
     "2026-12-05T21:01+05:30"
    ],
    "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Unisys",
    "zeros": []
   },
   "workday:visa": {
    "errors": [
-    "2026-12-05T14:01+05:30",
     "2026-12-05T14:31+05:30",
     "2026-12-05T15:01+05:30",
     "2026-12-05T15:02+05:30",
@@ -5921,13 +5785,12 @@
     "2026-12-05T21:01+05:30"
    ],
    "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Visa",
    "zeros": []
   },
   "workday:walmart": {
    "errors": [
-    "2026-12-05T14:01+05:30",
     "2026-12-05T14:31+05:30",
     "2026-12-05T15:01+05:30",
     "2026-12-05T15:02+05:30",
@@ -5945,13 +5808,12 @@
     "2026-12-05T21:01+05:30"
    ],
    "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Walmart Global Tech",
    "zeros": []
   },
   "workday:warnerbros": {
    "errors": [
-    "2026-12-05T14:01+05:30",
     "2026-12-05T14:31+05:30",
     "2026-12-05T15:01+05:30",
     "2026-12-05T15:02+05:30",
@@ -5969,13 +5831,12 @@
     "2026-12-05T21:01+05:30"
    ],
    "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Warner Bros. Discovery",
    "zeros": []
   },
   "workday:wf": {
    "errors": [
-    "2026-12-05T14:01+05:30",
     "2026-12-05T14:31+05:30",
     "2026-12-05T15:01+05:30",
     "2026-12-05T15:02+05:30",
@@ -5993,13 +5854,12 @@
     "2026-12-05T21:01+05:30"
    ],
    "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Wells Fargo",
    "zeros": []
   },
   "workday:wk": {
    "errors": [
-    "2026-12-05T14:01+05:30",
     "2026-12-05T14:31+05:30",
     "2026-12-05T15:01+05:30",
     "2026-12-05T15:02+05:30",
@@ -6017,13 +5877,12 @@
     "2026-12-05T21:01+05:30"
    ],
    "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Wolters Kluwer",
    "zeros": []
   },
   "workday:workday": {
    "errors": [
-    "2026-12-05T14:01+05:30",
     "2026-12-05T14:31+05:30",
     "2026-12-05T15:01+05:30",
     "2026-12-05T15:02+05:30",
@@ -6041,13 +5900,12 @@
     "2026-12-05T21:01+05:30"
    ],
    "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Workday",
    "zeros": []
   },
   "workday:xylem": {
    "errors": [
-    "2026-12-05T14:01+05:30",
     "2026-12-05T14:31+05:30",
     "2026-12-05T15:01+05:30",
     "2026-12-05T15:02+05:30",
@@ -6065,13 +5923,12 @@
     "2026-12-05T21:01+05:30"
    ],
    "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Xylem",
    "zeros": []
   },
   "workday:zebra": {
    "errors": [
-    "2026-12-05T14:01+05:30",
     "2026-12-05T14:31+05:30",
     "2026-12-05T15:01+05:30",
     "2026-12-05T15:02+05:30",
@@ -6089,13 +5946,12 @@
     "2026-12-05T21:01+05:30"
    ],
    "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Zebra Technologies",
    "zeros": []
   },
   "workday:zendesk": {
    "errors": [
-    "2026-12-05T14:01+05:30",
     "2026-12-05T14:31+05:30",
     "2026-12-05T15:01+05:30",
     "2026-12-05T15:02+05:30",
@@ -6113,13 +5969,12 @@
     "2026-12-05T21:01+05:30"
    ],
    "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Zendesk",
    "zeros": []
   },
   "workday:zoom": {
    "errors": [
-    "2026-12-05T14:01+05:30",
     "2026-12-05T14:31+05:30",
     "2026-12-05T15:01+05:30",
     "2026-12-05T15:02+05:30",
@@ -6137,27 +5992,27 @@
     "2026-12-05T21:01+05:30"
    ],
    "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Zoom",
    "zeros": []
   },
   "zoho_recruit:incoresemi": {
    "errors": [],
    "last_error": "URLError: <urlopen error _ssl.c:1063: The handshake operation timed out>",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "InCore Semiconductors",
    "zeros": []
   },
   "zoho_recruit:salarybox": {
    "errors": [],
    "last_error": "ParseError: mismatched tag: line 88, column 36",
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "SalaryBox",
    "zeros": []
   },
   "zoho_rss:zohocorp": {
    "errors": [],
-   "last_ok": "2026-12-06T13:36+05:30",
+   "last_ok": "2026-12-06T14:06+05:30",
    "name": "Zoho",
    "zeros": []
   }
