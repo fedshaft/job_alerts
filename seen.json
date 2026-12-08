@@ -22,6 +22,7 @@
  "canon:arm|interntechnicalwriter": "2026-11-12",
  "canon:arm|softwareinterntoolsinfrastructuregpu": "2026-11-25",
  "canon:attentiveai|marketresearchintern": "2026-11-18",
+ "canon:bakerhughes|internengineeringtechnologyopportunities": "2026-12-08",
  "canon:capitalone|softwareengineeringintern": "2026-11-13",
  "canon:carrier|internmodelingcontrolsengineering": "2026-11-16",
  "canon:celonis|associatedeploymentengineergalaxygraduateprogram": "2026-11-09",
@@ -123,6 +124,7 @@
  "greenhouse:rubrik:8166523": "2026-11-20",
  "greenhouse:rubrik:8166537": "2026-11-09",
  "greenhouse:scopely:5440761008": "2026-11-12",
+ "greenhouse:scopely:5448997008": "2026-12-08",
  "greenhouse:scopely:5448999008": "2026-11-13",
  "greenhouse:sigmoid:8927991002": "2026-11-10",
  "greenhouse:stripe:8031833": "2026-11-09",
@@ -204,6 +206,7 @@
  "workday:ag:JR10449517": "2026-12-05",
  "workday:ag:JR10462020": "2026-12-06",
  "workday:alcon:R-2026-48913": "2026-12-07",
+ "workday:bakerhughes:R164188": "2026-12-08",
  "workday:capitalone:R1004749": "2026-11-13",
  "workday:carrier:30221259": "2026-11-16",
  "workday:ciena:R031854": "2026-11-13",
@@ -237,5 +240,6 @@
  "workday:trimble:R58553": "2026-12-07",
  "workday:xylem:R51256-1": "2026-11-12",
  "workday:xylem:R51298": "2026-11-12",
- "workday:zebra:JR104101": "2026-12-05"
+ "workday:zebra:JR104101": "2026-12-05",
+ "workday:zebra:JR104331": "2026-12-08"
 }
