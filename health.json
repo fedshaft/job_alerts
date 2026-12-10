@@ -1,91 +1,117 @@
 {
  "boards": {
   "amazon:amazon": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Amazon",
    "zeros": []
   },
   "ashby:Anima": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Anima",
    "zeros": []
   },
   "ashby:Blacksmith": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Blacksmith",
    "zeros": []
   },
   "ashby:ClassDojo": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "ClassDojo",
    "zeros": []
   },
   "ashby:Deepgram": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Deepgram",
    "zeros": []
   },
   "ashby:Distyl": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Distyl",
    "zeros": []
   },
   "ashby:Haast": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Haast",
    "zeros": []
   },
   "ashby:Hyperbound": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Hyperbound",
    "zeros": []
   },
   "ashby:Influxdata": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "InfluxData",
    "zeros": []
   },
   "ashby:Junction": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Junction",
    "zeros": []
   },
   "ashby:LeanTech": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Lean Technologies",
    "zeros": []
   },
   "ashby:Nango": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Nango",
    "zeros": []
   },
   "ashby:Rhythms": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Rhythms",
@@ -93,18 +119,20 @@
   },
   "ashby:abnormal.ai": {
    "errors": [],
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "abnormal.ai",
    "zeros": []
   },
   "ashby:airwallex": {
    "errors": [],
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "airwallex",
    "zeros": []
   },
   "ashby:aleph": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Aleph",
@@ -112,25 +140,32 @@
   },
   "ashby:anyscale": {
    "errors": [],
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "anyscale",
    "zeros": []
   },
   "ashby:apollo": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
+   "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Apollo.io",
    "zeros": []
   },
   "ashby:apollo-graphql": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Apollo",
    "zeros": []
   },
   "ashby:arketa": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Arketa",
@@ -138,39 +173,47 @@
   },
   "ashby:aspora": {
    "errors": [],
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "aspora",
    "zeros": []
   },
   "ashby:atlan": {
    "errors": [],
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "atlan",
    "zeros": []
   },
   "ashby:atlys": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Atlys",
    "zeros": []
   },
   "ashby:authzed": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "authzed",
    "zeros": []
   },
   "ashby:biorender-inc": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "BioRender",
    "zeros": []
   },
   "ashby:bolna": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Bolna AI",
@@ -178,12 +221,14 @@
   },
   "ashby:bureau": {
    "errors": [],
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "bureau",
    "zeros": []
   },
   "ashby:cardboard": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Cardboard",
@@ -191,12 +236,14 @@
   },
   "ashby:cerebras": {
    "errors": [],
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "cerebras",
    "zeros": []
   },
   "ashby:claim-health": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Claimhealth",
@@ -204,12 +251,14 @@
   },
   "ashby:clickhouse": {
    "errors": [],
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "clickhouse",
    "zeros": []
   },
   "ashby:clouted": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Clouted",
@@ -217,24 +266,26 @@
   },
   "ashby:cohere": {
    "errors": [],
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "cohere",
    "zeros": []
   },
   "ashby:composio": {
    "errors": [],
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "composio",
    "zeros": []
   },
   "ashby:cyberhaven": {
    "errors": [],
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "cyberhaven",
    "zeros": []
   },
   "ashby:datafold": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Datafold",
@@ -242,19 +293,23 @@
   },
   "ashby:ddn": {
    "errors": [],
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "ddn",
    "zeros": []
   },
   "ashby:double": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Double",
    "zeros": []
   },
   "ashby:eightsleep": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Eight Sleep",
@@ -262,39 +317,47 @@
   },
   "ashby:elevenlabs": {
    "errors": [],
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "elevenlabs",
    "zeros": []
   },
   "ashby:ema": {
    "errors": [],
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "ema",
    "zeros": []
   },
   "ashby:enode": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Enode",
    "zeros": []
   },
   "ashby:every-io": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Every",
    "zeros": []
   },
   "ashby:firstwork": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "FirstWork",
    "zeros": []
   },
   "ashby:freshpaint": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Freshpaint",
@@ -302,26 +365,32 @@
   },
   "ashby:g2": {
    "errors": [],
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "g2",
    "zeros": []
   },
   "ashby:golinks": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "GoLinks",
    "zeros": []
   },
   "ashby:greatquestion": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Great Question",
    "zeros": []
   },
   "ashby:harperinsure": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Harper",
@@ -329,53 +398,65 @@
   },
   "ashby:harvey": {
    "errors": [],
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "harvey",
    "zeros": []
   },
   "ashby:headout": {
    "errors": [],
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "headout",
    "zeros": []
   },
   "ashby:helion": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Helion",
    "zeros": []
   },
   "ashby:higgsfieldai": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Higgsfield",
    "zeros": []
   },
   "ashby:hive.co": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Hive",
    "zeros": []
   },
   "ashby:invert": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Invert",
    "zeros": []
   },
   "ashby:jiga": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Jiga",
    "zeros": []
   },
   "ashby:kodex": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Kodex",
@@ -383,31 +464,35 @@
   },
   "ashby:kong": {
    "errors": [],
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "kong",
    "zeros": []
   },
   "ashby:level-ai": {
    "errors": [],
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "level-ai",
    "zeros": []
   },
   "ashby:linear": {
    "errors": [],
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "linear",
    "zeros": []
   },
   "ashby:luminai": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Luminai",
    "zeros": []
   },
   "ashby:mem0": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Mem0",
@@ -415,31 +500,33 @@
   },
   "ashby:notion": {
    "errors": [],
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "notion",
    "zeros": []
   },
   "ashby:openai": {
    "errors": [],
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "openai",
    "zeros": []
   },
   "ashby:perplexity": {
    "errors": [],
    "last_error": "TimeoutError: The read operation timed out",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "perplexity",
    "zeros": []
   },
   "ashby:plane": {
    "errors": [],
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "plane",
    "zeros": []
   },
   "ashby:popl": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Popl",
@@ -447,40 +534,50 @@
   },
   "ashby:posthog": {
    "errors": [],
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "posthog",
    "zeros": []
   },
   "ashby:pramaana-labs": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Pramaana Labs",
    "zeros": []
   },
   "ashby:primer.io": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Primer",
    "zeros": []
   },
   "ashby:rallyuxr": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Rally",
    "zeros": []
   },
   "ashby:reacher": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Reacher",
    "zeros": []
   },
   "ashby:ready": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Ready",
@@ -488,26 +585,30 @@
   },
   "ashby:redis": {
    "errors": [],
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "redis",
    "zeros": []
   },
   "ashby:replit": {
    "errors": [],
    "last_error": "TimeoutError: The read operation timed out",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "replit",
    "zeros": []
   },
   "ashby:revenuecat": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "RevenueCat",
    "zeros": []
   },
   "ashby:rollstack": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Rollstack",
@@ -516,18 +617,20 @@
   "ashby:sarvam": {
    "errors": [],
    "last_error": "TimeoutError: The read operation timed out",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "sarvam",
    "zeros": []
   },
   "ashby:sentry": {
    "errors": [],
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "sentry",
    "zeros": []
   },
   "ashby:shift": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Shift",
@@ -535,37 +638,39 @@
   },
   "ashby:signoz": {
    "errors": [],
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "signoz",
    "zeros": []
   },
   "ashby:snowflake": {
    "errors": [],
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "snowflake",
    "zeros": []
   },
   "ashby:snyk": {
    "errors": [],
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "snyk",
    "zeros": []
   },
   "ashby:solvd": {
    "errors": [],
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "solvd",
    "zeros": []
   },
   "ashby:spotdraft": {
    "errors": [],
    "last_error": "TimeoutError: The read operation timed out",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "spotdraft",
    "zeros": []
   },
   "ashby:spruceid": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "SpruceID",
@@ -573,30 +678,32 @@
   },
   "ashby:supabase": {
    "errors": [],
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "supabase",
    "zeros": []
   },
   "ashby:tekion": {
    "errors": [],
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "tekion",
    "zeros": []
   },
   "ashby:temporal": {
    "errors": [],
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "temporal",
    "zeros": []
   },
   "ashby:thoughtworks": {
    "errors": [],
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "thoughtworks",
    "zeros": []
   },
   "ashby:trailhq": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Trail",
@@ -604,18 +711,20 @@
   },
   "ashby:uipath": {
    "errors": [],
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "uipath",
    "zeros": []
   },
   "ashby:uptimeai": {
    "errors": [],
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "uptimeai",
    "zeros": []
   },
   "ashby:vapi": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Vapi",
@@ -623,19 +732,21 @@
   },
   "ashby:vultr": {
    "errors": [],
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "vultr",
    "zeros": []
   },
   "ashby:weave": {
    "errors": [],
    "last_error": "TimeoutError: The read operation timed out",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "weave",
    "zeros": []
   },
   "ashby:wispr-flow": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Wispr Flow",
@@ -643,68 +754,86 @@
   },
   "ashby:zapier": {
    "errors": [],
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "zapier",
    "zeros": []
   },
   "darwinbox_json:m2p": {
-   "errors": [],
-   "last_error": "HTTPError: HTTP Error 500: Internal Server Error",
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
+   "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "M2P Fintech",
    "zeros": []
   },
   "darwinbox_json:upstox": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Upstox",
    "zeros": []
   },
   "eightfold:hsbc": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "HSBC",
    "zeros": []
   },
   "eightfold:netflix": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Netflix",
    "zeros": []
   },
   "freshteam:ninjacart": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Ninjacart",
    "zeros": []
   },
   "freshteam:zolve": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Zolve",
    "zeros": []
   },
   "gem:promptql": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "PromptQL (Hasura)",
    "zeros": []
   },
   "gem:rootly": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Rootly",
    "zeros": []
   },
   "goldman:goldmansachs": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Goldman Sachs",
@@ -713,40 +842,42 @@
   "greenhouse:6sense": {
    "errors": [],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "6sense",
    "zeros": []
   },
   "greenhouse:adyen": {
    "errors": [],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "adyen",
    "zeros": []
   },
   "greenhouse:affirm": {
    "errors": [],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "affirm",
    "zeros": []
   },
   "greenhouse:agoda": {
    "errors": [],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "agoda",
    "zeros": []
   },
   "greenhouse:airbnb": {
    "errors": [],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "airbnb",
    "zeros": []
   },
   "greenhouse:alpaca": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Alpaca",
@@ -755,19 +886,21 @@
   "greenhouse:anthropic": {
    "errors": [],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "anthropic",
    "zeros": []
   },
   "greenhouse:appian": {
    "errors": [],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "appian",
    "zeros": []
   },
   "greenhouse:appier": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Appier",
@@ -776,26 +909,28 @@
   "greenhouse:appsflyer": {
    "errors": [],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "appsflyer",
    "zeros": []
   },
   "greenhouse:aqr": {
    "errors": [],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "aqr",
    "zeros": []
   },
   "greenhouse:arcesiumllc": {
    "errors": [],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "arcesiumllc",
    "zeros": []
   },
   "greenhouse:assemblyai": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "AssemblyAI",
@@ -804,173 +939,175 @@
   "greenhouse:asteralabs": {
    "errors": [],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "asteralabs",
    "zeros": []
   },
   "greenhouse:aviatrix": {
    "errors": [],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "aviatrix",
    "zeros": []
   },
   "greenhouse:binance": {
    "errors": [],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "binance",
    "zeros": []
   },
   "greenhouse:bitwarden": {
    "errors": [],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "bitwarden",
    "zeros": []
   },
   "greenhouse:celigo": {
    "errors": [],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "celigo",
    "zeros": []
   },
   "greenhouse:celonis": {
    "errors": [],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "celonis",
    "zeros": []
   },
   "greenhouse:chainguard": {
    "errors": [],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "chainguard",
    "zeros": []
   },
   "greenhouse:cloudsek": {
    "errors": [],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "cloudsek",
    "zeros": []
   },
   "greenhouse:cockroachlabs": {
    "errors": [],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "cockroachlabs",
    "zeros": []
   },
   "greenhouse:coinbase": {
    "errors": [],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "coinbase",
    "zeros": []
   },
   "greenhouse:commerceiq": {
    "errors": [],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "commerceiq",
    "zeros": []
   },
   "greenhouse:commvault": {
    "errors": [],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "commvault",
    "zeros": []
   },
   "greenhouse:contentstack": {
    "errors": [],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "contentstack",
    "zeros": []
   },
   "greenhouse:couchbaseinc": {
    "errors": [],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "couchbaseinc",
    "zeros": []
   },
   "greenhouse:coupang": {
    "errors": [],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "coupang",
    "zeros": []
   },
   "greenhouse:coursera": {
    "errors": [],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "coursera",
    "zeros": []
   },
   "greenhouse:databricks": {
    "errors": [],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "databricks",
    "zeros": []
   },
   "greenhouse:datadog": {
    "errors": [],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "datadog",
    "zeros": []
   },
   "greenhouse:devrev": {
    "errors": [],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "devrev",
    "zeros": []
   },
   "greenhouse:druva": {
    "errors": [],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "druva",
    "zeros": []
   },
   "greenhouse:elastic": {
    "errors": [],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "elastic",
    "zeros": []
   },
   "greenhouse:endorlabs": {
    "errors": [],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "endorlabs",
    "zeros": []
   },
   "greenhouse:enterpret": {
    "errors": [],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "enterpret",
    "zeros": []
   },
   "greenhouse:equalexperts": {
    "errors": [],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "equalexperts",
    "zeros": []
   },
   "greenhouse:falconx": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Falconx",
@@ -979,54 +1116,56 @@
   "greenhouse:fastly": {
    "errors": [],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "fastly",
    "zeros": []
   },
   "greenhouse:figma": {
    "errors": [],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "figma",
    "zeros": []
   },
   "greenhouse:five9": {
    "errors": [],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "five9",
    "zeros": []
   },
   "greenhouse:fivetran": {
    "errors": [],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "fivetran",
    "zeros": []
   },
   "greenhouse:flexport": {
    "errors": [],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "flexport",
    "zeros": []
   },
   "greenhouse:fourkites": {
    "errors": [],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "fourkites",
    "zeros": []
   },
   "greenhouse:gitlab": {
    "errors": [],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "gitlab",
    "zeros": []
   },
   "greenhouse:givecampus": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "GiveCampus",
@@ -1035,61 +1174,63 @@
   "greenhouse:glance": {
    "errors": [],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "glance",
    "zeros": []
   },
   "greenhouse:grafanalabs": {
    "errors": [],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "grafanalabs",
    "zeros": []
   },
   "greenhouse:graphcore": {
    "errors": [],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "graphcore",
    "zeros": []
   },
   "greenhouse:gravitonresearchcapital": {
    "errors": [],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "gravitonresearchcapital",
    "zeros": []
   },
   "greenhouse:groww": {
    "errors": [],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "groww",
    "zeros": []
   },
   "greenhouse:hackerrank": {
    "errors": [],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "hackerrank",
    "zeros": []
   },
   "greenhouse:harnessinc": {
    "errors": [],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "harnessinc",
    "zeros": []
   },
   "greenhouse:highradius": {
    "errors": [],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "highradius",
    "zeros": []
   },
   "greenhouse:humaninterest": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Human Interest",
@@ -1098,68 +1239,70 @@
   "greenhouse:imc": {
    "errors": [],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "imc",
    "zeros": []
   },
   "greenhouse:inmobi": {
    "errors": [],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "inmobi",
    "zeros": []
   },
   "greenhouse:intercom": {
    "errors": [],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "intercom",
    "zeros": []
   },
   "greenhouse:jfrog": {
    "errors": [],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "jfrog",
    "zeros": []
   },
   "greenhouse:jumptrading": {
    "errors": [],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "jumptrading",
    "zeros": []
   },
   "greenhouse:karat": {
    "errors": [],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "karat",
    "zeros": []
   },
   "greenhouse:launchdarkly": {
    "errors": [],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "launchdarkly",
    "zeros": []
   },
   "greenhouse:logicmonitor": {
    "errors": [],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "logicmonitor",
    "zeros": []
   },
   "greenhouse:mixpanel": {
    "errors": [],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "mixpanel",
    "zeros": []
   },
   "greenhouse:modernhealth": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Modern Health",
@@ -1168,40 +1311,42 @@
   "greenhouse:moloco": {
    "errors": [],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "moloco",
    "zeros": []
   },
   "greenhouse:mongodb": {
    "errors": [],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "mongodb",
    "zeros": []
   },
   "greenhouse:neo4j": {
    "errors": [],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "neo4j",
    "zeros": []
   },
   "greenhouse:netskope": {
    "errors": [],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "netskope",
    "zeros": []
   },
   "greenhouse:newrelic": {
    "errors": [],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "newrelic",
    "zeros": []
   },
   "greenhouse:niraenergy": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Nira Energy",
@@ -1210,82 +1355,84 @@
   "greenhouse:nirmata": {
    "errors": [],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "nirmata",
    "zeros": []
   },
   "greenhouse:observeai": {
    "errors": [],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "observeai",
    "zeros": []
   },
   "greenhouse:okta": {
    "errors": [],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "okta",
    "zeros": []
   },
   "greenhouse:onetrust": {
    "errors": [],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "onetrust",
    "zeros": []
   },
   "greenhouse:oportun": {
    "errors": [],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "oportun",
    "zeros": []
   },
   "greenhouse:optiverus": {
    "errors": [],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "optiverus",
    "zeros": []
   },
   "greenhouse:pagerduty": {
    "errors": [],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "pagerduty",
    "zeros": []
   },
   "greenhouse:payoneer": {
    "errors": [],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "payoneer",
    "zeros": []
   },
   "greenhouse:pingidentity": {
    "errors": [],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "pingidentity",
    "zeros": []
   },
   "greenhouse:pinterest": {
    "errors": [],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "pinterest",
    "zeros": []
   },
   "greenhouse:point72": {
    "errors": [],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "point72",
    "zeros": []
   },
   "greenhouse:prodigal": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Prodigal",
@@ -1294,194 +1441,196 @@
   "greenhouse:project44": {
    "errors": [],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "project44",
    "zeros": []
   },
   "greenhouse:pubmatic": {
    "errors": [],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "pubmatic",
    "zeros": []
   },
   "greenhouse:purestorage": {
    "errors": [],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "purestorage",
    "zeros": []
   },
   "greenhouse:quberesearchandtechnologies": {
    "errors": [],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "quberesearchandtechnologies",
    "zeros": []
   },
   "greenhouse:razorpaysoftwareprivatelimited": {
    "errors": [],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "razorpaysoftwareprivatelimited",
    "zeros": []
   },
   "greenhouse:reddit": {
    "errors": [],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "reddit",
    "zeros": []
   },
   "greenhouse:redwoodsoftware": {
    "errors": [],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "redwoodsoftware",
    "zeros": []
   },
   "greenhouse:reltio": {
    "errors": [],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "reltio",
    "zeros": []
   },
   "greenhouse:robinhood": {
    "errors": [],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "robinhood",
    "zeros": []
   },
   "greenhouse:roblox": {
    "errors": [],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "roblox",
    "zeros": []
   },
   "greenhouse:rubrik": {
    "errors": [],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "rubrik",
    "zeros": []
   },
   "greenhouse:sahajsoftware": {
    "errors": [],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "sahajsoftware",
    "zeros": []
   },
   "greenhouse:samsara": {
    "errors": [],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "samsara",
    "zeros": []
   },
   "greenhouse:saucelabs": {
    "errors": [],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "saucelabs",
    "zeros": []
   },
   "greenhouse:scopely": {
    "errors": [],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "scopely",
    "zeros": []
   },
   "greenhouse:showpad": {
    "errors": [],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "showpad",
    "zeros": []
   },
   "greenhouse:sigmoid": {
    "errors": [],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "sigmoid",
    "zeros": []
   },
   "greenhouse:singlestore": {
    "errors": [],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "singlestore",
    "zeros": []
   },
   "greenhouse:smartsheet": {
    "errors": [],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "smartsheet",
    "zeros": []
   },
   "greenhouse:solarwinds": {
    "errors": [],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "solarwinds",
    "zeros": []
   },
   "greenhouse:sonicwall": {
    "errors": [],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "sonicwall",
    "zeros": []
   },
   "greenhouse:squarepointcapital": {
    "errors": [],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "squarepointcapital",
    "zeros": []
   },
   "greenhouse:starburst": {
    "errors": [],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "starburst",
    "zeros": []
   },
   "greenhouse:stripe": {
    "errors": [],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "stripe",
    "zeros": []
   },
   "greenhouse:sumologic": {
    "errors": [],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "sumologic",
    "zeros": []
   },
   "greenhouse:tenstorrent": {
    "errors": [],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "tenstorrent",
    "zeros": []
   },
   "greenhouse:tide": {
    "errors": [],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "tide",
    "zeros": []
   },
   "greenhouse:tintai": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Tint",
@@ -1490,26 +1639,28 @@
   "greenhouse:toast": {
    "errors": [],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "toast",
    "zeros": []
   },
   "greenhouse:togetherai": {
    "errors": [],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "togetherai",
    "zeros": []
   },
   "greenhouse:towerresearchcapital": {
    "errors": [],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "towerresearchcapital",
    "zeros": []
   },
   "greenhouse:treasuryprime": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Treasury Prime",
@@ -1518,12 +1669,14 @@
   "greenhouse:tripactions": {
    "errors": [],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "tripactions",
    "zeros": []
   },
   "greenhouse:truecaller": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Truecaller",
@@ -1532,33 +1685,35 @@
   "greenhouse:truefoundry": {
    "errors": [],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "truefoundry",
    "zeros": []
   },
   "greenhouse:truveta": {
    "errors": [],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "truveta",
    "zeros": []
   },
   "greenhouse:turing": {
    "errors": [],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "turing",
    "zeros": []
   },
   "greenhouse:twilio": {
    "errors": [],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "twilio",
    "zeros": []
   },
   "greenhouse:twinhealth": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Twin Health",
@@ -1567,89 +1722,91 @@
   "greenhouse:vercel": {
    "errors": [],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "vercel",
    "zeros": []
   },
   "greenhouse:verifone": {
    "errors": [],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "verifone",
    "zeros": []
   },
   "greenhouse:wehrtyou": {
    "errors": [],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "wehrtyou",
    "zeros": []
   },
   "greenhouse:wise": {
    "errors": [],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "wise",
    "zeros": []
   },
   "greenhouse:wizinc": {
    "errors": [],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "wizinc",
    "zeros": []
   },
   "greenhouse:workato": {
    "errors": [],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "workato",
    "zeros": []
   },
   "greenhouse:worldquant": {
    "errors": [],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "worldquant",
    "zeros": []
   },
   "greenhouse:wrike": {
    "errors": [],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "wrike",
    "zeros": []
   },
   "greenhouse:xendit": {
    "errors": [],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "xendit",
    "zeros": []
   },
   "greenhouse:yext": {
    "errors": [],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "yext",
    "zeros": []
   },
   "greenhouse:yugabyte": {
    "errors": [],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "yugabyte",
    "zeros": []
   },
   "greenhouse:zenoti": {
    "errors": [],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "zenoti",
    "zeros": []
   },
   "greenhouse:zinier": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Zinier",
@@ -1658,187 +1815,235 @@
   "greenhouse:zoominfo": {
    "errors": [],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "zoominfo",
    "zeros": []
   },
   "greenhouse:zscaler": {
    "errors": [],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "zscaler",
    "zeros": []
   },
   "greenhouse:zuora": {
    "errors": [],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "zuora",
    "zeros": []
   },
   "html:apple": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Apple",
    "zeros": []
   },
   "html:arm": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Arm",
    "zeros": []
   },
   "html:deshawindia": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "D. E. Shaw India",
    "zeros": []
   },
   "html:google": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Google",
    "zeros": []
   },
   "html:intuit": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Intuit",
    "zeros": []
   },
   "html:synchrony": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Synchrony",
    "zeros": []
   },
   "html:synopsys": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Synopsys",
    "zeros": []
   },
   "jobvite:nutanix": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Nutanix",
    "zeros": []
   },
   "juspay:Juspay": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Juspay",
    "zeros": []
   },
   "keka:attentiveos": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Attentive.ai",
    "zeros": []
   },
   "keka:awfis": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Awfis",
    "zeros": []
   },
   "keka:gokwik": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "GoKwik",
    "zeros": []
   },
   "keka:jupiter": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Jupiter",
    "zeros": []
   },
   "keka:nurix": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Nurix Ai",
    "zeros": []
   },
   "keka:onsitego": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Onsitego",
    "zeros": []
   },
   "keka:procol": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Procol",
    "zeros": []
   },
   "keka:rigi": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Rigi",
    "zeros": []
   },
   "keka:scimplify": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Scimplify",
    "zeros": []
   },
   "keka:spyneai": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Spyne",
    "zeros": []
   },
   "keka:toddle": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Toddle",
    "zeros": []
   },
   "keka:venwiztechnologies": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Venwiz",
    "zeros": []
   },
   "keka:zanskar": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Zanskar Research",
    "zeros": []
   },
   "keka:zuddl": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Zuddl",
    "zeros": []
   },
   "keka:zupersoft": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Zuper",
@@ -1847,19 +2052,23 @@
   "lever:100ms": {
    "errors": [],
    "last_error": "TimeoutError: The read operation timed out",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "100ms",
    "zeros": []
   },
   "lever:Sprinto": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Sprinto",
    "zeros": []
   },
   "lever:airalo": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Airalo",
@@ -1868,26 +2077,28 @@
   "lever:coupa": {
    "errors": [],
    "last_error": "TimeoutError: The read operation timed out",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "coupa",
    "zeros": []
   },
   "lever:cred": {
    "errors": [],
    "last_error": "HTTPError: HTTP Error 502: Bad Gateway",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "cred",
    "zeros": []
   },
   "lever:cyderes": {
    "errors": [],
    "last_error": "HTTPError: HTTP Error 502: Bad Gateway",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "cyderes",
    "zeros": []
   },
   "lever:epsilon3": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Epsilon3",
@@ -1896,19 +2107,21 @@
   "lever:fampay": {
    "errors": [],
    "last_error": "TimeoutError: The read operation timed out",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "fampay",
    "zeros": []
   },
   "lever:hevodata": {
    "errors": [],
    "last_error": "TimeoutError: The read operation timed out",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "hevodata",
    "zeros": []
   },
   "lever:insiderone": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Insider",
@@ -1917,26 +2130,28 @@
   "lever:jumpcloud": {
    "errors": [],
    "last_error": "TimeoutError: The read operation timed out",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "jumpcloud",
    "zeros": []
   },
   "lever:levelai": {
    "errors": [],
    "last_error": "TimeoutError: The read operation timed out",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "levelai",
    "zeros": []
   },
   "lever:mactores": {
    "errors": [],
    "last_error": "TimeoutError: The read operation timed out",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "mactores",
    "zeros": []
   },
   "lever:marqvision": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "MarqVision",
@@ -1945,70 +2160,70 @@
   "lever:meesho": {
    "errors": [],
    "last_error": "TimeoutError: The read operation timed out",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "meesho",
    "zeros": []
   },
   "lever:mindtickle": {
    "errors": [],
    "last_error": "TimeoutError: The read operation timed out",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "mindtickle",
    "zeros": []
   },
   "lever:netomi": {
    "errors": [],
    "last_error": "TimeoutError: The read operation timed out",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "netomi",
    "zeros": []
   },
   "lever:nium": {
    "errors": [],
    "last_error": "TimeoutError: The read operation timed out",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "nium",
    "zeros": []
   },
   "lever:outreach": {
    "errors": [],
    "last_error": "TimeoutError: The read operation timed out",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "outreach",
    "zeros": []
   },
   "lever:paytm": {
    "errors": [],
    "last_error": "TimeoutError: The read operation timed out",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "paytm",
    "zeros": []
   },
   "lever:pocketfm": {
    "errors": [],
    "last_error": "HTTPError: HTTP Error 502: Bad Gateway",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "pocketfm",
    "zeros": []
   },
   "lever:saviynt": {
    "errors": [],
    "last_error": "HTTPError: HTTP Error 502: Bad Gateway",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "saviynt",
    "zeros": []
   },
   "lever:shyftlabs": {
    "errors": [],
    "last_error": "TimeoutError: The read operation timed out",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "shyftlabs",
    "zeros": []
   },
   "lever:sonatype": {
    "errors": [],
    "last_error": "TimeoutError: The read operation timed out",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "sonatype",
    "zeros": []
   },
@@ -2020,179 +2235,224 @@
    "zeros": [
     "2026-12-10T20:13+05:30",
     "2026-12-10T20:36+05:30",
-    "2026-12-10T21:16+05:30"
+    "2026-12-10T21:16+05:30",
+    "2026-12-10T21:33+05:30"
    ]
   },
   "lever:valgenesis": {
    "errors": [],
    "last_error": "TimeoutError: The read operation timed out",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "valgenesis",
    "zeros": []
   },
   "lever:veeva": {
    "errors": [],
    "last_error": "TimeoutError: The read operation timed out",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "veeva",
    "zeros": []
   },
   "lever:zeta": {
    "errors": [],
    "last_error": "TimeoutError: The read operation timed out",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "zeta",
    "zeros": []
   },
   "mynexthire:amagi": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Amagi",
    "zeros": []
   },
   "mynexthire:sharechat": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "ShareChat",
    "zeros": []
   },
   "oracle:American Express": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "American Express",
    "zeros": []
   },
   "oracle:BNY": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "BNY",
    "zeros": []
   },
   "oracle:Cummins": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Cummins",
    "zeros": []
   },
   "oracle:DTCC": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "DTCC",
    "zeros": []
   },
   "oracle:Dell": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Dell",
    "zeros": []
   },
   "oracle:Emerson": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Emerson",
    "zeros": []
   },
   "oracle:Honeywell": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Honeywell",
    "zeros": []
   },
   "oracle:JPMorgan Chase": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "JPMorgan Chase",
    "zeros": []
   },
   "oracle:Nokia": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Nokia",
    "zeros": []
   },
   "oracle:Oracle": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Oracle",
    "zeros": []
   },
   "oracle:Texas Instruments": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Texas Instruments",
    "zeros": []
   },
   "oracle:Uber": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Uber",
    "zeros": []
   },
   "page_watch:eternal-careers": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Eternal (Zomato/Blinkit) careers",
    "zeros": []
   },
   "page_watch:nims-internship": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "NIMS Internship (Japan)",
    "zeros": []
   },
   "page_watch:stoneforge-join": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "StoneForge Research careers",
    "zeros": []
   },
   "rippling:community-phone-careers": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Community Phone",
    "zeros": []
   },
   "rippling:delightree": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Delightree",
    "zeros": []
   },
   "rippling:just-appraised-jobs": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Just Appraised",
    "zeros": []
   },
   "rippling:rippling": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Rippling",
    "zeros": []
   },
   "sap:sap": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "SAP",
@@ -2202,117 +2462,120 @@
    "errors": [
     "2026-12-10T20:13+05:30",
     "2026-12-10T20:36+05:30",
-    "2026-12-10T21:16+05:30"
+    "2026-12-10T21:16+05:30",
+    "2026-12-10T21:33+05:30"
    ],
-   "last_error": "HTTPError: HTTP Error 403: Forbidden",
+   "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-05T22:06+05:30",
    "name": "Zetwerk",
    "zeros": []
   },
   "smartrecruiters:AbhiBus": {
    "errors": [],
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "AbhiBus",
    "zeros": []
   },
   "smartrecruiters:AristaNetworks": {
    "errors": [],
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "Arista Networks",
    "zeros": []
   },
   "smartrecruiters:BoschGroup": {
    "errors": [],
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "Bosch",
    "zeros": []
   },
   "smartrecruiters:Freshworks": {
    "errors": [],
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "Freshworks",
    "zeros": []
   },
   "smartrecruiters:Grab": {
    "errors": [],
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "Grab",
    "zeros": []
   },
   "smartrecruiters:HackerRank": {
    "errors": [],
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "HackerRank",
    "zeros": []
   },
   "smartrecruiters:Ixigo": {
    "errors": [],
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "Ixigo",
    "zeros": []
   },
   "smartrecruiters:Lokal": {
    "errors": [],
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "Lokal",
    "zeros": []
   },
   "smartrecruiters:Mindtickle": {
    "errors": [],
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "Mindtickle",
    "zeros": []
   },
   "smartrecruiters:Netskope": {
    "errors": [],
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "Netskope",
    "zeros": []
   },
   "smartrecruiters:PHONEPELIMITED": {
    "errors": [],
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "PhonePe",
    "zeros": []
   },
   "smartrecruiters:RenesasElectronics": {
    "errors": [],
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "Renesas",
    "zeros": []
   },
   "smartrecruiters:ServiceNow": {
    "errors": [],
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "ServiceNow",
    "zeros": []
   },
   "smartrecruiters:Swiggy": {
    "errors": [],
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "Swiggy",
    "zeros": []
   },
   "smartrecruiters:Unacademy": {
    "errors": [],
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "Unacademy",
    "zeros": []
   },
   "smartrecruiters:WesternDigital": {
    "errors": [],
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "Western Digital",
    "zeros": []
   },
   "smartrecruiters:Wise": {
    "errors": [],
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "Wise",
    "zeros": []
   },
   "successfactors:Volvo Group": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Volvo Group",
@@ -2322,65 +2585,82 @@
    "errors": [
     "2026-12-10T20:13+05:30",
     "2026-12-10T20:36+05:30",
-    "2026-12-10T21:16+05:30"
+    "2026-12-10T21:16+05:30",
+    "2026-12-10T21:33+05:30"
    ],
-   "last_error": "ValueError: Teradata API: Cannot read properties of undefined (reading 'claims')",
+   "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-11-15T00:31+05:30",
    "name": "Teradata",
    "zeros": []
   },
   "trakstar:whatfix101": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Whatfix",
    "zeros": []
   },
   "workable:apna": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Apna",
    "zeros": []
   },
   "workable:foodics": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Foodics",
    "zeros": []
   },
   "workable:fundingsocieties": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Funding Societies",
    "zeros": []
   },
   "workable:innovaccer-analytics": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Innovaccer",
    "zeros": []
   },
   "workable:thanks-co": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Thanks",
    "zeros": []
   },
   "workable:turbine-1": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Turbine",
    "zeros": []
   },
   "workday:3m": {
-   "errors": [],
-   "last_error": "TimeoutError: The read operation timed out",
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
+   "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "3M",
    "zeros": []
@@ -2388,89 +2668,109 @@
   "workday:abb": {
    "errors": [],
    "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "ABB",
    "zeros": []
   },
   "workday:abbott": {
    "errors": [],
    "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "Abbott",
    "zeros": []
   },
   "workday:accenture": {
    "errors": [],
    "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "Accenture",
    "zeros": []
   },
   "workday:adobe": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Adobe",
    "zeros": []
   },
   "workday:ag": {
-   "errors": [],
-   "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
+   "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Airbus",
    "zeros": []
   },
   "workday:agilent": {
-   "errors": [],
-   "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
+   "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Agilent",
    "zeros": []
   },
   "workday:alcon": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Alcon",
    "zeros": []
   },
   "workday:ameriprise": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Ameriprise",
    "zeros": []
   },
   "workday:amgen": {
-   "errors": [],
-   "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
+   "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Amgen",
    "zeros": []
   },
   "workday:analogdevices": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Analog Devices",
    "zeros": []
   },
   "workday:aptiv": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Aptiv",
    "zeros": []
   },
   "workday:athenahealth": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "athenahealth",
    "zeros": []
   },
   "workday:autodesk": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Autodesk",
@@ -2479,34 +2779,40 @@
   "workday:bakerhughes": {
    "errors": [],
    "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "Baker Hughes",
    "zeros": []
   },
   "workday:barclays": {
    "errors": [],
    "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "Barclays",
    "zeros": []
   },
   "workday:baxter": {
-   "errors": [],
-   "last_error": "TimeoutError: The read operation timed out",
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
+   "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Baxter",
    "zeros": []
   },
   "workday:bdx": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Becton Dickinson",
    "zeros": []
   },
   "workday:blackrock": {
-   "errors": [],
-   "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
+   "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "BlackRock",
    "zeros": []
@@ -2514,13 +2820,15 @@
   "workday:boeing": {
    "errors": [],
    "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "Boeing",
    "zeros": []
   },
   "workday:bpinternational": {
-   "errors": [],
-   "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
+   "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "bp",
    "zeros": []
@@ -2528,12 +2836,14 @@
   "workday:bristolmyerssquibb": {
    "errors": [],
    "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "Bristol Myers Squibb",
    "zeros": []
   },
   "workday:broadcom": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Broadcom",
@@ -2542,13 +2852,15 @@
   "workday:broadridge": {
    "errors": [],
    "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "Broadridge",
    "zeros": []
   },
   "workday:browserstack": {
-   "errors": [],
-   "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
+   "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "BrowserStack",
    "zeros": []
@@ -2556,48 +2868,60 @@
   "workday:cadence": {
    "errors": [],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "Cadence",
    "zeros": []
   },
   "workday:capitalone": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Capital One",
    "zeros": []
   },
   "workday:carrier": {
-   "errors": [],
-   "last_error": "TimeoutError: The read operation timed out",
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
+   "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Carrier",
    "zeros": []
   },
   "workday:cat": {
-   "errors": [],
-   "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
+   "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Caterpillar",
    "zeros": []
   },
   "workday:cba": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Commonwealth Bank",
    "zeros": []
   },
   "workday:chevron": {
-   "errors": [],
-   "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
+   "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Chevron",
    "zeros": []
   },
   "workday:ciena": {
-   "errors": [],
-   "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
+   "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Ciena",
    "zeros": []
@@ -2605,26 +2929,30 @@
   "workday:cisco": {
    "errors": [],
    "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "Cisco",
    "zeros": []
   },
   "workday:citi": {
    "errors": [],
    "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "Citi",
    "zeros": []
   },
   "workday:clarivate": {
-   "errors": [],
-   "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
+   "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Clarivate",
    "zeros": []
   },
   "workday:cmegroup": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "CME Group",
@@ -2633,69 +2961,85 @@
   "workday:comcast": {
    "errors": [],
    "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "Comcast",
    "zeros": []
   },
   "workday:crowdstrike": {
    "errors": [],
    "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "CrowdStrike",
    "zeros": []
   },
   "workday:danaher": {
-   "errors": [],
-   "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
+   "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Danaher",
    "zeros": []
   },
   "workday:db": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Deutsche Bank",
    "zeros": []
   },
   "workday:diageo": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Diageo",
    "zeros": []
   },
   "workday:dxctechnology": {
-   "errors": [],
-   "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
+   "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "DXC",
    "zeros": []
   },
   "workday:ebay": {
-   "errors": [],
-   "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
+   "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "eBay",
    "zeros": []
   },
   "workday:edwards": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Edwards Lifesciences",
    "zeros": []
   },
   "workday:elevancehealth": {
-   "errors": [],
-   "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
+   "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Elevance (Carelon)",
    "zeros": []
   },
   "workday:equifax": {
-   "errors": [],
-   "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
+   "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Equifax",
    "zeros": []
@@ -2703,19 +3047,21 @@
   "workday:equinix": {
    "errors": [],
    "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "Equinix",
    "zeros": []
   },
   "workday:expedia": {
    "errors": [],
    "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "Expedia Group",
    "zeros": []
   },
   "workday:factset": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "FactSet",
@@ -2724,27 +3070,33 @@
   "workday:ffive": {
    "errors": [],
    "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "F5",
    "zeros": []
   },
   "workday:fico": {
-   "errors": [],
-   "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
+   "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "FICO",
    "zeros": []
   },
   "workday:fil": {
-   "errors": [],
-   "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
+   "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Fidelity International",
    "zeros": []
   },
   "workday:fis": {
-   "errors": [],
-   "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
+   "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "FIS",
    "zeros": []
@@ -2752,34 +3104,42 @@
   "workday:fiserv": {
    "errors": [],
    "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "Fiserv",
    "zeros": []
   },
   "workday:fmr": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Fidelity",
    "zeros": []
   },
   "workday:gapinc": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Gap Inc",
    "zeros": []
   },
   "workday:gartner": {
-   "errors": [],
-   "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
+   "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Gartner",
    "zeros": []
   },
   "workday:geaerospace": {
-   "errors": [],
-   "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
+   "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "GE Aerospace",
    "zeros": []
@@ -2787,20 +3147,24 @@
   "workday:gehc": {
    "errors": [],
    "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "GE HealthCare",
    "zeros": []
   },
   "workday:genesys": {
-   "errors": [],
-   "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
+   "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Genesys",
    "zeros": []
   },
   "workday:gevernova": {
-   "errors": [],
-   "last_error": "KeyError: 'title'",
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
+   "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "GE Vernova",
    "zeros": []
@@ -2808,20 +3172,24 @@
   "workday:ghr": {
    "errors": [],
    "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "Bank of America",
    "zeros": []
   },
   "workday:globalfoundries": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "GlobalFoundries",
    "zeros": []
   },
   "workday:globalhr": {
-   "errors": [],
-   "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
+   "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "RTX (Collins, Pratt & Whitney)",
    "zeros": []
@@ -2829,34 +3197,42 @@
   "workday:gsk": {
    "errors": [],
    "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "GSK",
    "zeros": []
   },
   "workday:guidewire": {
-   "errors": [],
-   "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
+   "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Guidewire",
    "zeros": []
   },
   "workday:hitachi": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Hitachi Energy",
    "zeros": []
   },
   "workday:hpe": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "HPE",
    "zeros": []
   },
   "workday:illumina": {
-   "errors": [],
-   "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
+   "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Illumina",
    "zeros": []
@@ -2864,40 +3240,50 @@
   "workday:intel": {
    "errors": [],
    "last_error": "KeyError: 'title'",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "Intel",
    "zeros": []
   },
   "workday:invesco": {
-   "errors": [],
-   "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
+   "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Invesco",
    "zeros": []
   },
   "workday:iqvia": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "IQVIA",
    "zeros": []
   },
   "workday:jci": {
-   "errors": [],
-   "last_error": "URLError: <urlopen error timed out>",
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
+   "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Johnson Controls",
    "zeros": []
   },
   "workday:jda": {
-   "errors": [],
-   "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
+   "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Blue Yonder",
    "zeros": []
   },
   "workday:kimberlyclark": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Kimberly-Clark",
@@ -2906,19 +3292,23 @@
   "workday:kla": {
    "errors": [],
    "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "KLA",
    "zeros": []
   },
   "workday:kyndryl": {
-   "errors": [],
-   "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
+   "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Kyndryl",
    "zeros": []
   },
   "workday:lilly": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Eli Lilly",
@@ -2927,47 +3317,57 @@
   "workday:lowes": {
    "errors": [],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "Lowe's",
    "zeros": []
   },
   "workday:lseg": {
    "errors": [],
    "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "LSEG",
    "zeros": []
   },
   "workday:maersk": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Maersk",
    "zeros": []
   },
   "workday:manulife": {
-   "errors": [],
-   "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
+   "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Manulife",
    "zeros": []
   },
   "workday:marvell": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Marvell",
    "zeros": []
   },
   "workday:mastercard": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Mastercard",
    "zeros": []
   },
   "workday:mdlz": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Mondelez",
@@ -2976,41 +3376,51 @@
   "workday:medtronic": {
    "errors": [],
    "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "Medtronic",
    "zeros": []
   },
   "workday:microchiphr": {
-   "errors": [],
-   "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
+   "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Microchip",
    "zeros": []
   },
   "workday:micron": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Micron",
    "zeros": []
   },
   "workday:mmc": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Marsh McLennan",
    "zeros": []
   },
   "workday:morningstar": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Morningstar",
    "zeros": []
   },
   "workday:motorolasolutions": {
-   "errors": [],
-   "last_error": "URLError: <urlopen error timed out>",
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
+   "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Motorola Solutions",
    "zeros": []
@@ -3018,13 +3428,15 @@
   "workday:ms": {
    "errors": [],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "Morgan Stanley",
    "zeros": []
   },
   "workday:msd": {
-   "errors": [],
-   "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
+   "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "MSD (Merck)",
    "zeros": []
@@ -3032,19 +3444,23 @@
   "workday:nasdaq": {
    "errors": [],
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "Nasdaq",
    "zeros": []
   },
   "workday:netscout": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "NetScout",
    "zeros": []
   },
   "workday:nike": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Nike",
@@ -3053,33 +3469,35 @@
   "workday:novartis": {
    "errors": [],
    "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "Novartis",
    "zeros": []
   },
   "workday:ntrs": {
    "errors": [],
    "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "Northern Trust",
    "zeros": []
   },
   "workday:nvidia": {
    "errors": [],
    "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "NVIDIA",
    "zeros": []
   },
   "workday:onehealthineers": {
    "errors": [],
    "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "Siemens Healthineers",
    "zeros": []
   },
   "workday:otis": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Otis",
@@ -3088,12 +3506,14 @@
   "workday:paloaltonetworks": {
    "errors": [],
    "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "Palo Alto Networks",
    "zeros": []
   },
   "workday:paypal": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "PayPal",
@@ -3102,20 +3522,22 @@
   "workday:pfizer": {
    "errors": [],
    "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "Pfizer",
    "zeros": []
   },
   "workday:philips": {
    "errors": [],
    "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "Philips",
    "zeros": []
   },
   "workday:pitneybowes": {
-   "errors": [],
-   "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
+   "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Pitney Bowes",
    "zeros": []
@@ -3123,12 +3545,14 @@
   "workday:postman": {
    "errors": [],
    "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "Postman",
    "zeros": []
   },
   "workday:proofpoint": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Proofpoint",
@@ -3137,19 +3561,23 @@
   "workday:ptc": {
    "errors": [],
    "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "PTC",
    "zeros": []
   },
   "workday:pwc": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "PwC",
    "zeros": []
   },
   "workday:qualys": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Qualys",
@@ -3158,20 +3586,24 @@
   "workday:redhat": {
    "errors": [],
    "last_error": "HTTPError: HTTP Error 429: Too Many Requests",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "Red Hat",
    "zeros": []
   },
   "workday:regeneron": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Regeneron",
    "zeros": []
   },
   "workday:relx": {
-   "errors": [],
-   "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
+   "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "RELX (LexisNexis, Elsevier)",
    "zeros": []
@@ -3179,26 +3611,32 @@
   "workday:roche": {
    "errors": [],
    "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "Roche",
    "zeros": []
   },
   "workday:rockwellautomation": {
-   "errors": [],
-   "last_error": "TimeoutError: The read operation timed out",
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
+   "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Rockwell Automation",
    "zeros": []
   },
   "workday:sabre": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Sabre",
    "zeros": []
   },
   "workday:salesforce": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Salesforce",
@@ -3207,27 +3645,31 @@
   "workday:sanofi": {
    "errors": [],
    "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "Sanofi",
    "zeros": []
   },
   "workday:sec": {
    "errors": [],
    "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "Samsung (incl. SRI-B Bangalore)",
    "zeros": []
   },
   "workday:shell": {
-   "errors": [],
-   "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
+   "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Shell",
    "zeros": []
   },
   "workday:silabs": {
-   "errors": [],
-   "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
+   "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Silicon Labs",
    "zeros": []
@@ -3235,19 +3677,23 @@
   "workday:spgi": {
    "errors": [],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "S&P Global",
    "zeros": []
   },
   "workday:sprinklr": {
-   "errors": [],
-   "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
+   "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Sprinklr",
    "zeros": []
   },
   "workday:statestreet": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "State Street",
@@ -3256,20 +3702,24 @@
   "workday:stryker": {
    "errors": [],
    "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "Stryker",
    "zeros": []
   },
   "workday:target": {
-   "errors": [],
-   "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
+   "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Target",
    "zeros": []
   },
   "workday:thermofisher": {
-   "errors": [],
-   "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
+   "last_error": "TimeoutError: The read operation timed out",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Thermo Fisher",
    "zeros": []
@@ -3277,12 +3727,14 @@
   "workday:thomsonreuters": {
    "errors": [],
    "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "Thomson Reuters",
    "zeros": []
   },
   "workday:tiaa": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "TIAA",
@@ -3291,33 +3743,41 @@
   "workday:transunion": {
    "errors": [],
    "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "TransUnion",
    "zeros": []
   },
   "workday:trendmicro": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Trend Micro",
    "zeros": []
   },
   "workday:trimble": {
-   "errors": [],
-   "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
+   "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Trimble",
    "zeros": []
   },
   "workday:tsys": {
-   "errors": [],
-   "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
+   "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Global Payments",
    "zeros": []
   },
   "workday:unilever": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Unilever",
@@ -3325,9 +3785,10 @@
   },
   "workday:unisys": {
    "errors": [
-    "2026-12-10T21:16+05:30"
+    "2026-12-10T21:16+05:30",
+    "2026-12-10T21:33+05:30"
    ],
-   "last_error": "KeyError: 'title'",
+   "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T20:36+05:30",
    "name": "Unisys",
    "zeros": []
@@ -3335,47 +3796,55 @@
   "workday:visa": {
    "errors": [],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "Visa",
    "zeros": []
   },
   "workday:walmart": {
    "errors": [],
    "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "Walmart Global Tech",
    "zeros": []
   },
   "workday:warnerbros": {
    "errors": [],
    "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "Warner Bros. Discovery",
    "zeros": []
   },
   "workday:wf": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Wells Fargo",
    "zeros": []
   },
   "workday:wk": {
-   "errors": [],
-   "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
+   "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Wolters Kluwer",
    "zeros": []
   },
   "workday:workday": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Workday",
    "zeros": []
   },
   "workday:xylem": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Xylem",
@@ -3384,40 +3853,50 @@
   "workday:zebra": {
    "errors": [],
    "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
-   "last_ok": "2026-12-10T21:16+05:30",
+   "last_ok": "2026-12-10T21:33+05:30",
    "name": "Zebra Technologies",
    "zeros": []
   },
   "workday:zendesk": {
-   "errors": [],
-   "last_error": "RuntimeError: skipped: Workday is rate-limiting this run (429)",
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
+   "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Zendesk",
    "zeros": []
   },
   "workday:zoom": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Zoom",
    "zeros": []
   },
   "zoho_recruit:incoresemi": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "InCore Semiconductors",
    "zeros": []
   },
   "zoho_recruit:salarybox": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "SalaryBox",
    "zeros": []
   },
   "zoho_rss:zohocorp": {
-   "errors": [],
+   "errors": [
+    "2026-12-10T21:33+05:30"
+   ],
    "last_error": "URLError: <urlopen error [Errno -2] Name or service not known>",
    "last_ok": "2026-12-10T21:16+05:30",
    "name": "Zoho",
