@@ -1795,7 +1795,7 @@
     }
   ],
   "yc_auto": {
-    "last_run": "2026-12-10",
+    "last_run": "2026-12-11",
     "boards": {
       "ashby": [
         {
@@ -1941,6 +1941,10 @@
         {
           "name": "Apollo.io",
           "id": "apollo"
+        },
+        {
+          "name": "Lightdash",
+          "id": "lightdash"
         }
       ],
       "greenhouse": [
@@ -1983,6 +1987,10 @@
         {
           "name": "Treasury Prime",
           "id": "treasuryprime"
+        },
+        {
+          "name": "Pair Team",
+          "id": "pairteam"
         }
       ],
       "lever": [
@@ -2396,7 +2404,7 @@
         "status": "no ATS link on site"
       },
       "inito": {
-        "date": "2026-11-09",
+        "date": "2026-12-11",
         "website": "https://www.inito.com/",
         "ats": "keka",
         "slug": "inito",
@@ -2404,42 +2412,45 @@
         "status": "no readable board"
       },
       "first": {
-        "date": "2026-11-09",
+        "date": "2026-12-11",
         "website": "https://firstdelivery.com/",
         "status": "no ATS link on site"
       },
       "pair-team": {
-        "date": "2026-11-09",
+        "date": "2026-12-11",
         "website": "https://pairteam.com/",
-        "status": "no ATS link on site"
+        "ats": "greenhouse",
+        "slug": "pairteam",
+        "evidence": "https://pairteam.com/careers",
+        "status": "added"
       },
       "trm-labs": {
-        "date": "2026-11-09",
+        "date": "2026-12-11",
         "website": "https://trmlabs.com/",
         "status": "no ATS link on site"
       },
       "directshifts": {
-        "date": "2026-11-09",
+        "date": "2026-12-11",
         "website": "https://directshifts.com",
         "status": "no ATS link on site"
       },
       "wasmer": {
-        "date": "2026-11-09",
+        "date": "2026-12-11",
         "website": "https://wasmer.io",
         "status": "no ATS link on site"
       },
       "binks": {
-        "date": "2026-11-09",
+        "date": "2026-12-11",
         "website": "https://getbinks.com/",
         "status": "no ATS link on site"
       },
       "vahan": {
-        "date": "2026-11-09",
+        "date": "2026-12-11",
         "website": "https://vahan.ai",
         "status": "no ATS link on site"
       },
       "fampay": {
-        "date": "2026-11-09",
+        "date": "2026-12-11",
         "website": "https://fampay.in",
         "ats": "lever",
         "slug": "fampay",
@@ -2447,12 +2458,12 @@
         "status": "added"
       },
       "inevent": {
-        "date": "2026-11-09",
+        "date": "2026-12-11",
         "website": "https://inevent.com",
         "status": "no ATS link on site"
       },
       "freshpaint": {
-        "date": "2026-11-09",
+        "date": "2026-12-11",
         "website": "https://freshpaint.io",
         "ats": "ashby",
         "slug": "freshpaint",
@@ -2460,27 +2471,27 @@
         "status": "added"
       },
       "wonderly": {
-        "date": "2026-11-09",
+        "date": "2026-12-11",
         "website": "https://www.wonderly.com/",
         "status": "no ATS link on site"
       },
       "openunit": {
-        "date": "2026-11-09",
+        "date": "2026-12-11",
         "website": "https://www.openunit.com/",
         "status": "no ATS link on site"
       },
       "ditto": {
-        "date": "2026-11-09",
+        "date": "2026-12-11",
         "website": "http://dittowords.com",
         "status": "no ATS link on site"
       },
       "haven": {
-        "date": "2026-11-09",
+        "date": "2026-12-11",
         "website": "http://www.havenservicing.com",
         "status": "no ATS link on site"
       },
       "whatnot": {
-        "date": "2026-11-09",
+        "date": "2026-12-11",
         "website": "https://www.whatnot.com/careers/discover",
         "ats": "ashby",
         "slug": "whatnot",
@@ -2488,22 +2499,22 @@
         "status": "no readable board"
       },
       "buildbuddy": {
-        "date": "2026-11-09",
+        "date": "2026-12-11",
         "website": "https://buildbuddy.io",
         "status": "no ATS link on site"
       },
       "posthog": {
-        "date": "2026-11-09",
+        "date": "2026-12-11",
         "website": "https://www.posthog.com",
         "status": "no ATS link on site"
       },
       "aios": {
-        "date": "2026-11-09",
+        "date": "2026-12-11",
         "website": "https://aiosmedical.notion.site/",
         "status": "no ATS link on site"
       },
       "junction": {
-        "date": "2026-11-09",
+        "date": "2026-12-11",
         "website": "https://www.junction.com/",
         "ats": "ashby",
         "slug": "Junction",
@@ -2511,17 +2522,17 @@
         "status": "added"
       },
       "morphle-labs": {
-        "date": "2026-11-09",
+        "date": "2026-12-11",
         "website": "https://morphlelabs.com",
         "status": "no ATS link on site"
       },
       "adyn": {
-        "date": "2026-11-09",
+        "date": "2026-12-11",
         "website": "https://adyn.com",
         "status": "no ATS link on site"
       },
       "datafold": {
-        "date": "2026-11-09",
+        "date": "2026-12-11",
         "website": "https://datafold.com",
         "ats": "ashby",
         "slug": "datafold",
@@ -2529,27 +2540,30 @@
         "status": "added"
       },
       "hubble": {
-        "date": "2026-11-09",
+        "date": "2026-12-11",
         "website": "http://lightdash.com/",
-        "status": "no ATS link on site"
+        "ats": "ashby",
+        "slug": "lightdash",
+        "evidence": "http://lightdash.com/",
+        "status": "added"
       },
       "safepay": {
-        "date": "2026-11-09",
+        "date": "2026-12-11",
         "website": "https://getsafepay.pk/",
         "status": "no ATS link on site"
       },
       "explorex": {
-        "date": "2026-11-09",
+        "date": "2026-12-11",
         "website": "https://explorex.co",
         "status": "no ATS link on site"
       },
       "atomic": {
-        "date": "2026-11-09",
+        "date": "2026-12-11",
         "website": "https://www.atomicvest.com/",
         "status": "no ATS link on site"
       },
       "vitable-health": {
-        "date": "2026-11-09",
+        "date": "2026-12-11",
         "website": "https://vitablehealth.com",
         "ats": "greenhouse",
         "slug": "webflow",
@@ -2557,12 +2571,12 @@
         "status": "needs review: board name doesn't match the company"
       },
       "bik": {
-        "date": "2026-11-09",
+        "date": "2026-12-11",
         "website": "https://bik.ai/",
         "status": "no ATS link on site"
       },
       "flint": {
-        "date": "2026-11-09",
+        "date": "2026-12-11",
         "website": "https://withflint.com",
         "status": "no ATS link on site"
       },
@@ -2572,12 +2586,12 @@
         "status": "no ATS link on site"
       },
       "laylo": {
-        "date": "2026-11-09",
+        "date": "2026-12-11",
         "website": "https://laylo.com",
         "status": "no ATS link on site"
       },
       "arketa": {
-        "date": "2026-11-09",
+        "date": "2026-12-11",
         "website": "https://arketa.com",
         "ats": "ashby",
         "slug": "arketa",
@@ -2593,12 +2607,12 @@
         "status": "added"
       },
       "rally": {
-        "date": "2026-11-09",
+        "date": "2026-12-11",
         "website": null,
         "status": "no ATS link on site"
       },
       "zuddl": {
-        "date": "2026-11-09",
+        "date": "2026-12-11",
         "website": "http://www.zuddl.com",
         "ats": "keka",
         "slug": "zuddl",
@@ -2606,7 +2620,7 @@
         "status": "added"
       },
       "matter": {
-        "date": "2026-11-09",
+        "date": "2026-12-11",
         "website": "https://getmatter.app",
         "status": "no ATS link on site"
       },
@@ -2624,7 +2638,7 @@
         "status": "no ATS link on site"
       },
       "authzed": {
-        "date": "2026-11-09",
+        "date": "2026-12-11",
         "website": "https://authzed.com",
         "ats": "ashby",
         "slug": "authzed",
@@ -2632,17 +2646,17 @@
         "status": "added"
       },
       "rocketsdr": {
-        "date": "2026-11-09",
+        "date": "2026-12-11",
         "website": "https://rocketsdr.ai",
         "status": "no ATS link on site"
       },
       "hapi": {
-        "date": "2026-11-09",
+        "date": "2026-12-11",
         "website": "https://hapi.trade/",
         "status": "no ATS link on site"
       },
       "signoz": {
-        "date": "2026-11-09",
+        "date": "2026-12-11",
         "website": "https://signoz.io",
         "ats": "ashby",
         "slug": "SigNoz",
@@ -2658,7 +2672,7 @@
         "status": "no readable board"
       },
       "spruceid": {
-        "date": "2026-11-09",
+        "date": "2026-12-11",
         "website": "https://www.spruceid.com",
         "ats": "ashby",
         "slug": "spruceid",
@@ -2666,42 +2680,42 @@
         "status": "added"
       },
       "smartcuts": {
-        "date": "2026-11-09",
+        "date": "2026-12-11",
         "website": "https://trysmartcuts.com/",
         "status": "no ATS link on site"
       },
       "fractional": {
-        "date": "2026-11-09",
+        "date": "2026-12-11",
         "website": "https://fractional.app",
         "status": "no ATS link on site"
       },
       "firstbase-io": {
-        "date": "2026-11-09",
+        "date": "2026-12-11",
         "website": "https://firstbase.io/",
         "status": "no ATS link on site"
       },
       "per-diem": {
-        "date": "2026-11-09",
+        "date": "2026-12-11",
         "website": "https://tryperdiem.com",
         "status": "no ATS link on site"
       },
       "kodo": {
-        "date": "2026-11-09",
+        "date": "2026-12-11",
         "website": "https://www.kodo.com",
         "status": "no ATS link on site"
       },
       "quadrant-health": {
-        "date": "2026-11-09",
+        "date": "2026-12-11",
         "website": "https://quadrant.health",
         "status": "no ATS link on site"
       },
       "pangea-app": {
-        "date": "2026-11-09",
+        "date": "2026-12-11",
         "website": "https://www.pangea.app",
         "status": "no ATS link on site"
       },
       "anima": {
-        "date": "2026-11-09",
+        "date": "2026-12-11",
         "website": "http://www.animahealth.com",
         "ats": "ashby",
         "slug": "Anima",
@@ -2709,7 +2723,7 @@
         "status": "added"
       },
       "popl": {
-        "date": "2026-11-09",
+        "date": "2026-12-11",
         "website": "https://popl.co/",
         "ats": "ashby",
         "slug": "popl",
@@ -2717,7 +2731,7 @@
         "status": "added"
       },
       "great-question": {
-        "date": "2026-11-09",
+        "date": "2026-12-11",
         "website": "https://greatquestion.co",
         "ats": "ashby",
         "slug": "greatquestion",
@@ -2725,12 +2739,12 @@
         "status": "added"
       },
       "datrics": {
-        "date": "2026-11-09",
+        "date": "2026-12-11",
         "website": "https://datrics.ai",
         "status": "no ATS link on site"
       },
       "enode": {
-        "date": "2026-11-09",
+        "date": "2026-12-11",
         "website": "http://www.enode.com",
         "ats": "ashby",
         "slug": "enode",
@@ -2738,45 +2752,45 @@
         "status": "added"
       },
       "text-blaze": {
-        "date": "2026-11-09",
+        "date": "2026-12-11",
         "website": "https://blaze.today",
         "status": "no ATS link on site"
       },
       "resquared": {
-        "date": "2026-11-09",
+        "date": "2026-12-11",
         "website": "http://re2.ai",
         "status": "no ATS link on site"
       },
       "codingal": {
-        "date": "2026-11-09",
+        "date": "2026-12-11",
         "website": "https://www.codingal.com/?utm_source=yc",
         "status": "no ATS link on site"
       },
       "solo": {
-        "date": "2026-11-09",
+        "date": "2026-12-11",
         "website": "https://www.solosuit.com/",
         "status": "no ATS link on site"
       },
       "tint": {
-        "date": "2026-11-09",
+        "date": "2026-12-11",
         "website": "http://www.tint.ai",
         "ats": "greenhouse",
         "slug": "tintai",
         "evidence": "http://www.tint.ai/careers",
-        "status": "added"
+        "status": "no readable board"
       },
       "betterhalf": {
-        "date": "2026-11-09",
+        "date": "2026-12-11",
         "website": "https://betterhalf.ai",
         "status": "no ATS link on site"
       },
       "venu-ai": {
-        "date": "2026-11-09",
+        "date": "2026-12-11",
         "website": "https://www.venu3d.com",
         "status": "no ATS link on site"
       },
       "compose-ai": {
-        "date": "2026-11-09",
+        "date": "2026-12-11",
         "website": "https://compose.ai",
         "status": "no ATS link on site"
       },
