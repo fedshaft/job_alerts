@@ -1795,7 +1795,7 @@
     }
   ],
   "yc_auto": {
-    "last_run": "2026-12-11",
+    "last_run": "2026-12-12",
     "boards": {
       "ashby": [
         {
@@ -2800,17 +2800,17 @@
         "status": "no ATS link on site"
       },
       "infracost": {
-        "date": "2026-11-09",
+        "date": "2026-12-12",
         "website": "https://infracost.io",
         "status": "no ATS link on site"
       },
       "businessonbot": {
-        "date": "2026-11-09",
+        "date": "2026-12-12",
         "website": "https://www.businessonbot.com/",
         "status": "no ATS link on site"
       },
       "jiga": {
-        "date": "2026-11-09",
+        "date": "2026-12-12",
         "website": "https://jiga.io",
         "ats": "ashby",
         "slug": "jiga",
@@ -2818,17 +2818,17 @@
         "status": "added"
       },
       "waydev": {
-        "date": "2026-11-09",
+        "date": "2026-12-12",
         "website": "https://waydev.co/",
         "status": "no ATS link on site"
       },
       "authologic": {
-        "date": "2026-11-09",
+        "date": "2026-12-12",
         "website": "https://authologic.com",
         "status": "no ATS link on site"
       },
       "swiftsku": {
-        "date": "2026-11-09",
+        "date": "2026-12-12",
         "website": "https://swiftsku.com",
         "ats": "zoho_recruit",
         "slug": "swiftsku",
@@ -2841,7 +2841,7 @@
         "status": "no ATS link on site"
       },
       "epsilon3-inc": {
-        "date": "2026-11-09",
+        "date": "2026-12-12",
         "website": "https://www.epsilon3.io/",
         "ats": "lever",
         "slug": "epsilon3",
@@ -2849,55 +2849,55 @@
         "status": "added"
       },
       "agape": {
-        "date": "2026-11-09",
+        "date": "2026-12-12",
         "website": "https://www.getdailyagape.com",
         "status": "no ATS link on site"
       },
       "serif-health": {
-        "date": "2026-11-09",
+        "date": "2026-12-12",
         "website": "https://www.serifhealth.com",
         "status": "no ATS link on site"
       },
       "rootly": {
-        "date": "2026-11-09",
+        "date": "2026-12-12",
         "website": "https://rootly.com",
-        "status": "added",
         "ats": "gem",
         "slug": "rootly",
-        "evidence": "https://rootly.com/careers"
+        "evidence": "https://rootly.com/careers",
+        "status": "added"
       },
       "kalam-labs": {
-        "date": "2026-11-09",
+        "date": "2026-12-12",
         "website": "http://www.kalamlabs.in",
         "status": "no ATS link on site"
       },
       "coulomb-ai": {
-        "date": "2026-11-09",
+        "date": "2026-12-12",
         "website": "https://coulomb.ai/",
         "status": "no ATS link on site"
       },
       "rivia-ai": {
-        "date": "2026-11-09",
+        "date": "2026-12-12",
         "website": "https://rivia.ai",
         "status": "no ATS link on site"
       },
       "algouniversity": {
-        "date": "2026-11-09",
+        "date": "2026-12-12",
         "website": "http://algouniversity.com/",
         "status": "no ATS link on site"
       },
       "neodocs": {
-        "date": "2026-11-09",
+        "date": "2026-12-12",
         "website": "https://www.neodocs.in",
         "status": "no ATS link on site"
       },
       "strive-math": {
-        "date": "2026-11-09",
+        "date": "2026-12-12",
         "website": "https://www.strivemath.com/",
         "status": "no ATS link on site"
       },
       "doublehq": {
-        "date": "2026-11-09",
+        "date": "2026-12-12",
         "website": "https://www.doublehq.com",
         "ats": "ashby",
         "slug": "double",
@@ -2905,7 +2905,7 @@
         "status": "added"
       },
       "kodex": {
-        "date": "2026-11-09",
+        "date": "2026-12-12",
         "website": "https://www.kodexglobal.com",
         "ats": "ashby",
         "slug": "kodex",
@@ -2921,12 +2921,12 @@
         "status": "added"
       },
       "enerjazz": {
-        "date": "2026-11-09",
+        "date": "2026-12-12",
         "website": "https://www.enerjazz.tech/",
         "status": "no ATS link on site"
       },
       "testrigor": {
-        "date": "2026-11-09",
+        "date": "2026-12-12",
         "website": "https://testrigor.com",
         "ats": "workable",
         "slug": "testrigor",
@@ -2934,7 +2934,7 @@
         "status": "no readable board"
       },
       "nira-energy": {
-        "date": "2026-11-09",
+        "date": "2026-12-12",
         "website": "https://www.niraenergy.com/",
         "ats": "greenhouse",
         "slug": "niraenergy",
@@ -2942,17 +2942,17 @@
         "status": "added"
       },
       "lootrush": {
-        "date": "2026-11-09",
+        "date": "2026-12-12",
         "website": "https://www.lootrush.com",
         "status": "no ATS link on site"
       },
       "getdot": {
-        "date": "2026-11-09",
+        "date": "2026-12-12",
         "website": "https://getdot.ai",
         "status": "no ATS link on site"
       },
       "aleph": {
-        "date": "2026-11-09",
+        "date": "2026-12-12",
         "website": "https://getaleph.com/",
         "ats": "ashby",
         "slug": "aleph",
@@ -2960,57 +2960,57 @@
         "status": "added"
       },
       "akute-health": {
-        "date": "2026-11-09",
+        "date": "2026-12-12",
         "website": "https://www.akutehealth.com",
         "status": "no ATS link on site"
       },
       "telmai": {
-        "date": "2026-11-09",
+        "date": "2026-12-12",
         "website": "https://www.telm.ai/",
         "status": "no ATS link on site"
       },
       "infer": {
-        "date": "2026-11-09",
+        "date": "2026-12-12",
         "website": "https://www.infer.so/",
         "status": "no ATS link on site"
       },
       "crew": {
-        "date": "2026-11-09",
+        "date": "2026-12-12",
         "website": "https://crew.work/",
         "status": "no ATS link on site"
       },
       "evidence": {
-        "date": "2026-11-09",
+        "date": "2026-12-12",
         "website": "https://www.evidence.dev",
         "status": "no ATS link on site"
       },
       "apollo-3": {
-        "date": "2026-11-09",
+        "date": "2026-12-12",
         "website": "https://www.apollofirst.xyz/",
         "status": "no ATS link on site"
       },
       "growthbook": {
-        "date": "2026-11-09",
+        "date": "2026-12-12",
         "website": "https://www.growthbook.io",
         "status": "no ATS link on site"
       },
       "silkchart": {
-        "date": "2026-11-09",
+        "date": "2026-12-12",
         "website": "https://www.silkchart.com",
         "status": "no ATS link on site"
       },
       "nest-genomics": {
-        "date": "2026-11-09",
+        "date": "2026-12-12",
         "website": "https://nestgenomics.com",
         "status": "no ATS link on site"
       },
       "gym-class": {
-        "date": "2026-11-09",
+        "date": "2026-12-12",
         "website": "https://gymclass.com",
         "status": "no ATS link on site"
       },
       "teamout": {
-        "date": "2026-11-09",
+        "date": "2026-12-12",
         "website": "https://www.teamout.com/",
         "status": "no ATS link on site"
       },
@@ -3020,7 +3020,7 @@
         "status": "no ATS link on site"
       },
       "invert": {
-        "date": "2026-11-09",
+        "date": "2026-12-12",
         "website": "http://www.invertbio.com/",
         "ats": "ashby",
         "slug": "invert",
@@ -3028,33 +3028,33 @@
         "status": "added"
       },
       "ankr-health": {
-        "date": "2026-11-09",
+        "date": "2026-12-12",
         "website": "https://ankr.us",
         "status": "no ATS link on site"
       },
       "versable": {
-        "date": "2026-11-09",
+        "date": "2026-12-12",
         "website": "https://www.versableai.com/",
         "status": "no ATS link on site"
       },
       "iomete": {
-        "date": "2026-11-09",
+        "date": "2026-12-12",
         "website": "https://www.iomete.com/",
         "status": "no ATS link on site"
       },
       "imt-care": {
-        "date": "2026-11-09",
+        "date": "2026-12-12",
         "website": "https://www.imt.care",
         "status": "no ATS link on site"
       },
       "prembly": {
-        "date": "2026-11-09",
+        "date": "2026-12-12",
         "website": "https://prembly.com/",
         "status": "no ATS link on site"
       },
       "material-depot": {
-        "date": "2026-11-09",
-        "website": "https://materialdepot.in/",
+        "date": "2026-12-12",
+        "website": "https://materialdepot.com",
         "status": "no ATS link on site"
       },
       "propelauth": {
@@ -3063,7 +3063,7 @@
         "status": "no ATS link on site"
       },
       "rallyuxr": {
-        "date": "2026-11-09",
+        "date": "2026-12-12",
         "website": "https://www.rallyuxr.com/",
         "ats": "ashby",
         "slug": "rallyuxr",
@@ -3071,32 +3071,32 @@
         "status": "added"
       },
       "reviving-mind": {
-        "date": "2026-11-09",
+        "date": "2026-12-12",
         "website": "https://www.revivingmind.com/",
         "status": "no ATS link on site"
       },
       "darsel": {
-        "date": "2026-11-09",
+        "date": "2026-12-12",
         "website": "http://darsel.tech",
         "status": "no ATS link on site"
       },
       "gosats": {
-        "date": "2026-11-09",
+        "date": "2026-12-12",
         "website": "https://gosats.io",
         "status": "no ATS link on site"
       },
       "mspilot": {
-        "date": "2026-11-09",
+        "date": "2026-12-12",
         "website": "https://mspilot.io",
         "status": "no ATS link on site"
       },
       "clinikally": {
-        "date": "2026-11-09",
+        "date": "2026-12-12",
         "website": "https://www.clinikally.com/",
         "status": "no ATS link on site"
       },
       "star": {
-        "date": "2026-11-09",
+        "date": "2026-12-12",
         "website": "https://buildwithstar.com",
         "status": "no ATS link on site"
       },
@@ -3106,12 +3106,12 @@
         "status": "no ATS link on site"
       },
       "pasito": {
-        "date": "2026-11-09",
+        "date": "2026-12-12",
         "website": "https://pasito.ai",
         "status": "no ATS link on site"
       },
       "truebiz": {
-        "date": "2026-11-09",
+        "date": "2026-12-12",
         "website": "https://truebiz.io/",
         "status": "no ATS link on site"
       },
@@ -3121,7 +3121,7 @@
         "status": "no ATS link on site"
       },
       "voltic": {
-        "date": "2026-11-09",
+        "date": "2026-12-12",
         "website": "https://volticshipping.com/",
         "status": "no ATS link on site"
       },
@@ -3131,12 +3131,12 @@
         "status": "no ATS link on site"
       },
       "vinci-games": {
-        "date": "2026-11-09",
+        "date": "2026-12-12",
         "website": "https://ruffnauts.com/",
         "status": "no ATS link on site"
       },
       "primevault": {
-        "date": "2026-11-09",
+        "date": "2026-12-12",
         "website": "https://www.primevault.com",
         "status": "no ATS link on site"
       },
@@ -3146,22 +3146,22 @@
         "status": "no ATS link on site"
       },
       "delfino-ai": {
-        "date": "2026-11-09",
+        "date": "2026-12-12",
         "website": "https://www.delfino.ai/",
         "status": "no ATS link on site"
       },
       "landeed": {
-        "date": "2026-11-09",
+        "date": "2026-12-12",
         "website": "https://www.landeed.com/",
         "status": "no ATS link on site"
       },
       "coverage-cat": {
-        "date": "2026-11-09",
+        "date": "2026-12-12",
         "website": "https://www.coveragecat.com/",
         "status": "no ATS link on site"
       },
       "rollstack-2": {
-        "date": "2026-11-09",
+        "date": "2026-12-12",
         "website": "https://www.rollstack.com",
         "ats": "ashby",
         "slug": "rollstack",
@@ -3169,12 +3169,12 @@
         "status": "added"
       },
       "flexdesk": {
-        "date": "2026-11-09",
+        "date": "2026-12-12",
         "website": "https://www.flexdesk.com/",
         "status": "no ATS link on site"
       },
       "nango": {
-        "date": "2026-11-09",
+        "date": "2026-12-12",
         "website": "https://nango.dev",
         "ats": "ashby",
         "slug": "Nango",
