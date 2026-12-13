@@ -1795,7 +1795,7 @@
     }
   ],
   "yc_auto": {
-    "last_run": "2026-12-13",
+    "last_run": "2026-12-14",
     "boards": {
       "ashby": [
         {
@@ -3479,7 +3479,7 @@
     "note": "Gmail search is limited to these sender domains; only job links are kept."
   },
   "vc_auto": {
-    "last_run": "2026-12-07",
+    "last_run": "2026-12-14",
     "boards": {
       "lever": [
         {
@@ -3761,396 +3761,453 @@
     },
     "checked": {
       "Peak XV:10-minute-school": {
-        "date": "2026-11-09",
+        "date": "2026-12-14",
         "name": "10 Minute School",
         "website": "https://10minuteschool.com/",
+        "india": true,
         "status": "no ATS link on site"
       },
       "Peak XV:1mg": {
-        "date": "2026-11-09",
+        "date": "2026-12-14",
         "name": "1Mg",
         "website": "https://www.1mg.com/",
+        "india": true,
         "status": "no ATS link on site"
       },
       "Peak XV:aampe": {
-        "date": "2026-11-09",
+        "date": "2026-12-14",
         "name": "Aampe",
         "website": "https://www.aampe.com/",
+        "india": true,
         "status": "no ATS link on site"
       },
       "Peak XV:absolute-foods": {
-        "date": "2026-11-09",
+        "date": "2026-12-14",
         "name": "Absolute Foods",
         "website": "https://www.absolute.bio/",
+        "india": true,
         "status": "no ATS link on site"
       },
       "Peak XV:adplist": {
-        "date": "2026-11-09",
+        "date": "2026-12-14",
         "name": "Adplist",
         "website": "https://adplist.org/",
+        "india": true,
         "status": "no ATS link on site"
       },
       "Peak XV:agrani": {
-        "date": "2026-11-09",
+        "date": "2026-12-14",
         "name": "Agrani",
         "website": "https://www.agranilabs.com",
+        "india": true,
         "status": "no ATS link on site"
       },
       "Peak XV:ai-rudder": {
-        "date": "2026-11-09",
+        "date": "2026-12-14",
         "name": "Ai Rudder",
         "website": "https://www.airudder.com",
+        "india": true,
         "status": "no ATS link on site"
       },
       "Peak XV:air-trading": {
-        "date": "2026-11-09",
+        "date": "2026-12-14",
         "name": "Air Trading",
         "website": "https://www.airtrading.com",
+        "india": true,
         "status": "no ATS link on site"
       },
       "Peak XV:airalo": {
-        "date": "2026-11-09",
+        "date": "2026-12-14",
         "name": "Airalo",
         "website": "https://www.airalo.com/",
-        "ats": "lever",
-        "slug": "airalo",
-        "evidence": "https://www.airalo.com/airalo-careers/job-vacancies",
-        "status": "added"
+        "india": true,
+        "status": "no ATS link on site"
       },
       "Peak XV:alaanpay": {
-        "date": "2026-11-09",
+        "date": "2026-12-14",
         "name": "Alaanpay",
         "website": "https://www.alaan.com/",
+        "india": true,
         "status": "no ATS link on site"
       },
       "Peak XV:alma": {
-        "date": "2026-11-09",
+        "date": "2026-12-14",
         "name": "Alma",
         "website": "https://alma.inc/",
+        "india": true,
         "status": "no ATS link on site"
       },
       "Peak XV:alpaca": {
-        "date": "2026-11-09",
+        "date": "2026-12-14",
         "name": "Alpaca",
         "website": "https://alpaca.markets/",
+        "india": true,
         "ats": "greenhouse",
         "slug": "alpaca",
         "evidence": "https://alpaca.markets/hiring",
         "status": "already tracked"
       },
       "Peak XV:amaani": {
-        "date": "2026-11-09",
+        "date": "2026-12-14",
         "name": "Amaani",
         "website": "https://www.amaani.me/",
+        "india": true,
         "status": "no ATS link on site"
       },
       "Peak XV:amara-raja": {
-        "date": "2026-11-09",
+        "date": "2026-12-14",
         "name": "Amara Raja",
         "website": "https://www.amararaja.com/",
+        "india": true,
         "status": "no ATS link on site"
       },
       "Peak XV:ambak": {
-        "date": "2026-11-09",
+        "date": "2026-12-14",
         "name": "Ambak",
         "website": "https://ambak.com/",
+        "india": true,
         "status": "no ATS link on site"
       },
       "Peak XV:amica": {
-        "date": "2026-11-09",
+        "date": "2026-12-14",
         "name": "Jupiter",
         "website": "https://www.jupiter.money",
+        "india": true,
         "ats": "keka",
         "slug": "jupiter",
         "evidence": "https://www.jupiter.money/careers",
         "status": "added"
       },
       "Peak XV:amnic": {
-        "date": "2026-11-09",
+        "date": "2026-12-14",
         "name": "Amnic",
         "website": "https://www.amnic.com",
+        "india": true,
         "status": "no ATS link on site"
       },
       "Peak XV:animall": {
-        "date": "2026-11-09",
+        "date": "2026-12-14",
         "name": "Animall",
         "website": "https://www.animall.in",
+        "india": true,
         "status": "no ATS link on site"
       },
       "Peak XV:anon-coin": {
-        "date": "2026-11-09",
+        "date": "2026-12-14",
         "name": "Anon Coin",
         "website": "https://anoncoin.it/",
+        "india": true,
         "status": "no ATS link on site"
       },
       "Peak XV:apna": {
-        "date": "2026-11-09",
+        "date": "2026-12-14",
         "name": "Apna",
         "website": "https://www.apna.co",
+        "india": true,
         "ats": "workable",
         "slug": "apna",
         "evidence": "https://www.apna.co/careers",
         "status": "added"
       },
       "Peak XV:apnaklub": {
-        "date": "2026-11-09",
+        "date": "2026-12-14",
         "name": "Apnaklub",
         "website": "https://apnaklub.com/",
+        "india": true,
         "status": "no ATS link on site"
       },
       "Peak XV:apnamart": {
-        "date": "2026-11-09",
+        "date": "2026-12-14",
         "name": "Apnamart",
         "website": "https://www.apnamart.in",
+        "india": true,
         "status": "no ATS link on site"
       },
       "Peak XV:appier": {
-        "date": "2026-11-09",
+        "date": "2026-12-14",
         "name": "Appier",
         "website": "https://www.appier.com",
+        "india": true,
         "ats": "greenhouse",
         "slug": "appier",
         "evidence": "https://www.appier.com/en/about/career/?hsLang=en",
         "status": "added"
       },
       "Peak XV:aptus-housing-finance": {
-        "date": "2026-11-09",
+        "date": "2026-12-14",
         "name": "Aptus Housing Finance",
         "website": "http://www.aptusindia.com",
+        "india": true,
         "status": "no ATS link on site"
       },
       "Peak XV:aretto": {
-        "date": "2026-11-09",
+        "date": "2026-12-14",
         "name": "Aretto",
         "website": "https://wearetto.com/",
+        "india": true,
         "status": "no ATS link on site"
       },
       "Peak XV:aricent": {
-        "date": "2026-11-09",
+        "date": "2026-12-14",
         "name": "Aricent",
         "website": "https://www.aricent.com",
+        "india": true,
         "status": "no ATS link on site"
       },
       "Peak XV:arintra": {
-        "date": "2026-11-09",
+        "date": "2026-12-14",
         "name": "Arintra",
         "website": "https://arintra.com/",
+        "india": true,
         "status": "no ATS link on site"
       },
       "Peak XV:arta": {
-        "date": "2026-11-09",
+        "date": "2026-12-14",
         "name": "Arta",
         "website": "https://www.artafinance.com",
+        "india": true,
         "status": "no ATS link on site"
       },
       "Peak XV:asg-hospital": {
-        "date": "2026-11-09",
+        "date": "2026-12-14",
         "name": "Asg Hospital",
         "website": "https://asgeyehospital.com/",
+        "india": true,
         "status": "no ATS link on site"
       },
       "Peak XV:aspire": {
-        "date": "2026-11-09",
+        "date": "2026-12-14",
         "name": "Aspire",
         "website": "https://aspireapp.com/",
+        "india": true,
         "status": "no ATS link on site"
       },
       "Peak XV:astro": {
-        "date": "2026-11-09",
+        "date": "2026-12-14",
         "name": "Astro",
         "website": "https://www.astronauts.id",
+        "india": true,
         "status": "no ATS link on site"
       },
       "Peak XV:atlan": {
-        "date": "2026-11-09",
+        "date": "2026-12-14",
         "name": "Atlan",
         "website": "https://atlan.com/",
+        "india": true,
         "ats": "ashby",
         "slug": "atlan",
         "evidence": "board named 'Atlan' with India jobs (no link on site)",
         "status": "already tracked"
       },
       "Peak XV:atlys": {
-        "date": "2026-11-09",
+        "date": "2026-12-14",
         "name": "Atlys",
         "website": "https://www.atlys.com",
+        "india": true,
         "ats": "ashby",
         "slug": "atlys",
         "evidence": "https://careers.atlys.com/",
         "status": "added"
       },
       "Peak XV:atomicwork": {
-        "date": "2026-11-09",
+        "date": "2026-12-14",
         "name": "Atomicwork",
         "website": "https://www.atomicwork.com",
+        "india": true,
         "status": "no ATS link on site"
       },
       "Peak XV:attentive-ai": {
-        "date": "2026-11-09",
+        "date": "2026-12-14",
         "name": "Attentive.ai",
         "website": "https://attentive.ai/",
+        "india": true,
         "ats": "keka",
         "slug": "attentiveos",
         "evidence": "https://www.attentive.ai/careers",
         "status": "added"
       },
       "Peak XV:august-ai": {
-        "date": "2026-11-09",
+        "date": "2026-12-14",
         "name": "August Ai",
         "website": "https://www.meetaugust.ai/",
+        "india": true,
         "status": "no ATS link on site"
       },
       "Peak XV:aukera": {
-        "date": "2026-11-09",
+        "date": "2026-12-14",
         "name": "Aukera",
         "website": "https://www.aukerajewellery.com",
+        "india": true,
         "status": "no ATS link on site"
       },
       "Peak XV:auquan": {
-        "date": "2026-11-09",
+        "date": "2026-12-14",
         "name": "Auquan",
         "website": "https://www.auquan.com/",
+        "india": true,
         "status": "no ATS link on site"
       },
       "Peak XV:avataar": {
-        "date": "2026-11-09",
+        "date": "2026-12-14",
         "name": "Avataar",
         "website": "https://www.avataar.ai",
+        "india": true,
         "status": "no ATS link on site"
       },
       "Peak XV:awfis": {
-        "date": "2026-11-09",
+        "date": "2026-12-14",
         "name": "Awfis",
         "website": "https://www.awfis.com",
+        "india": true,
         "ats": "keka",
         "slug": "awfis",
         "evidence": "https://www.awfis.com",
         "status": "added"
       },
       "Peak XV:bajaj-holdings": {
-        "date": "2026-11-09",
+        "date": "2026-12-14",
         "name": "Bajaj Holdings",
         "website": "https://www.bhil.in/",
+        "india": true,
         "status": "no ATS link on site"
       },
       "Peak XV:bamboobox": {
-        "date": "2026-11-09",
+        "date": "2026-12-14",
         "name": "Bamboobox",
         "website": "https://bamboobox.ai/",
+        "india": true,
         "status": "no ATS link on site"
       },
       "Peak XV:bankbazaar": {
-        "date": "2026-11-09",
+        "date": "2026-12-14",
         "name": "Bankbazaar",
         "website": "https://www.bankbazaar.com",
+        "india": true,
         "status": "no ATS link on site"
       },
       "Peak XV:bazaar-now": {
-        "date": "2026-11-09",
+        "date": "2026-12-14",
         "name": "Bazaar Now",
         "website": "https://www.bazaarnow.in/",
+        "india": true,
         "status": "no ATS link on site"
       },
       "Peak XV:beam": {
-        "date": "2026-11-09",
+        "date": "2026-12-14",
         "name": "Beam",
         "website": "https://www.ridebeam.com/",
+        "india": true,
         "status": "no ATS link on site"
       },
       "Peak XV:beam-check-out": {
-        "date": "2026-11-09",
+        "date": "2026-12-14",
         "name": "Beam Check Out",
         "website": "https://www.beamcheckout.com/",
+        "india": true,
         "status": "no ATS link on site"
       },
       "Peak XV:beautyhaul": {
-        "date": "2026-11-09",
+        "date": "2026-12-14",
         "name": "Beautyhaul",
         "website": "https://www.beautyhaul.com",
+        "india": true,
         "status": "no ATS link on site"
       },
       "Peak XV:better-auth": {
-        "date": "2026-11-09",
+        "date": "2026-12-14",
         "name": "Better Auth",
         "website": "https://www.better-auth.com",
+        "india": true,
         "status": "no ATS link on site"
       },
       "Peak XV:bharatpe": {
-        "date": "2026-11-09",
+        "date": "2026-12-14",
         "name": "Bharatpe",
         "website": "https://www.bharatpe.com",
+        "india": true,
         "status": "no ATS link on site"
       },
       "Peak XV:bibit": {
-        "date": "2026-11-09",
+        "date": "2026-12-14",
         "name": "Bibit",
         "website": "https://bibit.id/",
+        "india": true,
         "status": "no ATS link on site"
       },
       "Peak XV:bifrost": {
-        "date": "2026-11-09",
+        "date": "2026-12-14",
         "name": "Bifrost",
         "website": "https://www.bifrost.ai/",
+        "india": true,
         "ats": "ashby",
         "slug": "bifrost",
         "evidence": "https://www.bifrost.ai/",
         "status": "no readable board"
       },
       "Peak XV:bitespeed": {
-        "date": "2026-11-09",
+        "date": "2026-12-14",
         "name": "Bitespeed",
         "website": "https://bitespeed.co/",
+        "india": true,
         "status": "no ATS link on site"
       },
       "Peak XV:blackbuck": {
-        "date": "2026-11-09",
+        "date": "2026-12-14",
         "name": "Blackbuck",
         "website": "https://www.blackbuck.com",
+        "india": true,
         "status": "no ATS link on site"
       },
       "Peak XV:blacksmith": {
-        "date": "2026-11-09",
+        "date": "2026-12-14",
         "name": "Blacksmith",
         "website": "https://www.blacksmith.sh",
+        "india": true,
         "ats": "ashby",
         "slug": "Blacksmith",
         "evidence": "https://www.blacksmith.sh/careers",
         "status": "added"
       },
       "Peak XV:blendit-studios": {
-        "date": "2026-11-09",
+        "date": "2026-12-14",
         "name": "Blendit Studios",
         "website": "https://www.blendnow.com/",
+        "india": true,
         "status": "no ATS link on site"
       },
       "Peak XV:blinkit-formerly-grofers": {
-        "date": "2026-11-09",
+        "date": "2026-12-14",
         "name": "Blinkit Formerly Grofers",
         "website": "https://www.blinkit.com",
+        "india": true,
         "status": "no ATS link on site"
       },
       "Peak XV:bluejay": {
-        "date": "2026-11-09",
+        "date": "2026-12-14",
         "name": "Bluejay",
         "website": "https://getbluejay.ai/",
+        "india": true,
         "status": "no ATS link on site"
       },
       "Peak XV:bluestone": {
-        "date": "2026-11-09",
+        "date": "2026-12-14",
         "name": "Bluestone",
         "website": "https://www.bluestone.com",
+        "india": true,
         "status": "no ATS link on site"
       },
       "Peak XV:bounce": {
-        "date": "2026-11-09",
+        "date": "2026-12-14",
         "name": "Bounce",
         "website": "https://bounceinfinity.com/",
+        "india": true,
         "status": "no ATS link on site"
       },
       "Peak XV:boxs": {
-        "date": "2026-11-09",
+        "date": "2026-12-14",
         "name": "Boxs",
         "website": "https://www.boxs.in/home",
+        "india": true,
         "status": "no ATS link on site"
       },
       "Peak XV:brainfish": {
@@ -9874,7 +9931,7 @@
         "status": "not India"
       },
       "Accel:100ms": {
-        "date": "2026-11-09",
+        "date": "2026-12-14",
         "name": "100Ms",
         "website": "https://www.100ms.live/",
         "india": true,
@@ -9884,395 +9941,395 @@
         "status": "already tracked"
       },
       "Accel:1balance": {
-        "date": "2026-11-09",
+        "date": "2026-12-14",
         "name": "1Balance",
         "website": "http://www.1balance.com",
         "india": true,
         "status": "no ATS link on site"
       },
       "Accel:aavenir": {
-        "date": "2026-11-09",
+        "date": "2026-12-14",
         "name": "Aavenir",
         "website": "http://www.aavenir.com",
         "india": true,
         "status": "no ATS link on site"
       },
       "Accel:acko": {
-        "date": "2026-11-09",
+        "date": "2026-12-14",
         "name": "Acko",
         "website": "http://www.acko.com",
         "india": true,
         "status": "no ATS link on site"
       },
       "Accel:agrostar": {
-        "date": "2026-11-09",
+        "date": "2026-12-14",
         "name": "Agrostar",
         "website": "http://corporate.agrostar.in",
         "india": true,
         "status": "no ATS link on site"
       },
       "Accel:airmeet": {
-        "date": "2026-11-09",
+        "date": "2026-12-14",
         "name": "Airmeet",
         "website": "http://www.airmeet.com",
         "india": true,
         "status": "no ATS link on site"
       },
       "Accel:akridata": {
-        "date": "2026-11-09",
+        "date": "2026-12-14",
         "name": "Akridata",
         "website": "https://www.akridata.com/",
         "india": true,
         "status": "no ATS link on site"
       },
       "Accel:akto": {
-        "date": "2026-11-09",
+        "date": "2026-12-14",
         "name": "Akto",
         "website": "https://www.akto.io/",
         "india": true,
         "status": "no ATS link on site"
       },
       "Accel:aktoria-robotics": {
-        "date": "2026-11-09",
+        "date": "2026-12-14",
         "name": "Aktoria Robotics",
         "website": "https://aktoria.com/",
         "india": true,
         "status": "no ATS link on site"
       },
       "Accel:ally": {
-        "date": "2026-11-09",
+        "date": "2026-12-14",
         "name": "Ally",
         "website": "http://www.ally.io",
         "india": true,
         "status": "no ATS link on site"
       },
       "Accel:amagi": {
-        "date": "2026-11-09",
+        "date": "2026-12-14",
         "name": "Amagi",
         "website": "https://www.amagi.com/",
         "india": true,
         "status": "no ATS link on site"
       },
       "Accel:ampool": {
-        "date": "2026-11-09",
+        "date": "2026-12-14",
         "name": "Ampool",
         "website": "http://www.ampool-inc.com",
         "india": true,
         "status": "no ATS link on site"
       },
       "Accel:anar": {
-        "date": "2026-11-09",
+        "date": "2026-12-14",
         "name": "Anar",
         "website": "https://anar.biz/",
         "india": true,
         "status": "no ATS link on site"
       },
       "Accel:ansr": {
-        "date": "2026-11-09",
+        "date": "2026-12-14",
         "name": "Ansr",
         "website": "http://www.ansr.com",
         "india": true,
         "status": "no ATS link on site"
       },
       "Accel:apnamart": {
-        "date": "2026-11-09",
+        "date": "2026-12-14",
         "name": "Apnamart",
         "website": "https://apnamart.in/",
         "india": true,
         "status": "no ATS link on site"
       },
       "Accel:appbrew": {
-        "date": "2026-11-09",
+        "date": "2026-12-14",
         "name": "Appbrew",
         "website": "https://appbrew.tech/",
         "india": true,
         "status": "no ATS link on site"
       },
       "Accel:appsmith": {
-        "date": "2026-11-09",
+        "date": "2026-12-14",
         "name": "Appsmith",
         "website": "https://www.appsmith.com/",
         "india": true,
         "status": "no ATS link on site"
       },
       "Accel:aramya": {
-        "date": "2026-11-09",
+        "date": "2026-12-14",
         "name": "Aramya",
         "website": "https://aramya.in/",
         "india": true,
         "status": "no ATS link on site"
       },
       "Accel:arivihan": {
-        "date": "2026-11-09",
+        "date": "2026-12-14",
         "name": "Arivihan",
         "website": "https://arivihan.com/about",
         "india": true,
         "status": "no ATS link on site"
       },
       "Accel:astro": {
-        "date": "2026-11-09",
+        "date": "2026-12-14",
         "name": "Astro",
         "website": "https://www.astronauts.id/",
         "india": true,
         "status": "no ATS link on site"
       },
       "Accel:atlas": {
-        "date": "2026-11-09",
+        "date": "2026-12-14",
         "name": "Atlas",
         "website": "https://theatlas.ai/",
         "india": true,
         "status": "no ATS link on site"
       },
       "Accel:august-ai": {
-        "date": "2026-11-09",
+        "date": "2026-12-14",
         "name": "August Ai",
         "website": "https://www.meetaugust.ai/",
         "india": true,
         "status": "no ATS link on site"
       },
       "Accel:axio": {
-        "date": "2026-11-09",
+        "date": "2026-12-14",
         "name": "Axio",
         "website": "http://www.axiobio.com",
         "india": true,
         "status": "no ATS link on site"
       },
       "Accel:bachatt": {
-        "date": "2026-11-09",
+        "date": "2026-12-14",
         "name": "Bachatt",
         "website": "https://www.bachatt.app/",
         "india": true,
         "status": "no ATS link on site"
       },
       "Accel:bestdoc": {
-        "date": "2026-11-09",
+        "date": "2026-12-14",
         "name": "Bestdoc",
         "website": "https://www.bestdocapp.com/",
         "india": true,
         "status": "no ATS link on site"
       },
       "Accel:binocs": {
-        "date": "2026-11-09",
+        "date": "2026-12-14",
         "name": "Binocs",
         "website": "https://binocs.co/",
         "india": true,
         "status": "no ATS link on site"
       },
       "Accel:biostate-ai": {
-        "date": "2026-11-09",
+        "date": "2026-12-14",
         "name": "Biostate Ai",
         "website": "https://biostate.ai/",
         "india": true,
         "status": "no ATS link on site"
       },
       "Accel:bizongo": {
-        "date": "2026-11-09",
+        "date": "2026-12-14",
         "name": "Bizongo",
         "website": "http://www.bizongo.com",
         "india": true,
         "status": "no ATS link on site"
       },
       "Accel:blackbuck": {
-        "date": "2026-11-09",
+        "date": "2026-12-14",
         "name": "Blackbuck",
         "website": "http://www.blackbuck.com",
         "india": true,
         "status": "no ATS link on site"
       },
       "Accel:bluestone": {
-        "date": "2026-11-09",
+        "date": "2026-12-14",
         "name": "Bluestone",
         "website": "http://www.bluestone.com",
         "india": true,
         "status": "no ATS link on site"
       },
       "Accel:book-my-show": {
-        "date": "2026-11-09",
+        "date": "2026-12-14",
         "name": "Book My Show",
         "website": "http://www.bookmyshow.com",
         "india": true,
         "status": "no ATS link on site"
       },
       "Accel:bounce": {
-        "date": "2026-11-09",
+        "date": "2026-12-14",
         "name": "Bounce",
         "website": "https://bounceinfinity.com/",
         "india": true,
         "status": "no ATS link on site"
       },
       "Accel:breathe-well-being": {
-        "date": "2026-11-09",
+        "date": "2026-12-14",
         "name": "Breathe Well Being",
         "website": "https://www.breathewellbeing.in/",
         "india": true,
         "status": "no ATS link on site"
       },
       "Accel:brick-bolt": {
-        "date": "2026-11-09",
+        "date": "2026-12-14",
         "name": "Brick Bolt",
         "website": "https://www.bricknbolt.com/",
         "india": true,
         "status": "no ATS link on site"
       },
       "Accel:bridgetown-research": {
-        "date": "2026-11-09",
+        "date": "2026-12-14",
         "name": "Bridgetown Research",
         "website": "https://www.bridgetownresearch.com/",
         "india": true,
         "status": "no ATS link on site"
       },
       "Accel:brik": {
-        "date": "2026-11-09",
+        "date": "2026-12-14",
         "name": "Brik",
         "website": "https://brik.id/",
         "india": true,
         "status": "no ATS link on site"
       },
       "Accel:browserstack": {
-        "date": "2026-11-09",
+        "date": "2026-12-14",
         "name": "Browserstack",
         "website": "http://www.browserstack.com",
         "india": true,
         "status": "no ATS link on site"
       },
       "Accel:captain-fresh": {
-        "date": "2026-11-09",
+        "date": "2026-12-14",
         "name": "Captain Fresh",
         "website": "https://www.captainfresh.in/",
         "india": true,
         "status": "no ATS link on site"
       },
       "Accel:carestack": {
-        "date": "2026-11-09",
+        "date": "2026-12-14",
         "name": "Carestack",
         "website": "http://www.carestack.com",
         "india": true,
         "status": "no ATS link on site"
       },
       "Accel:casaone": {
-        "date": "2026-11-09",
+        "date": "2026-12-14",
         "name": "Casaone",
         "website": "http://www.casaone.com",
         "india": true,
         "status": "no ATS link on site"
       },
       "Accel:chargebee": {
-        "date": "2026-11-09",
+        "date": "2026-12-14",
         "name": "Chargebee",
         "website": "http://www.chargebee.com",
         "india": true,
         "status": "no ATS link on site"
       },
       "Accel:chronicle": {
-        "date": "2026-11-09",
+        "date": "2026-12-14",
         "name": "Chronicle",
         "website": "https://chroniclehq.com/",
         "india": true,
         "status": "no ATS link on site"
       },
       "Accel:citymall": {
-        "date": "2026-11-09",
+        "date": "2026-12-14",
         "name": "Citymall",
         "website": "https://citymall.live/",
         "india": true,
         "status": "no ATS link on site"
       },
       "Accel:clevertap": {
-        "date": "2026-11-09",
+        "date": "2026-12-14",
         "name": "Clevertap",
         "website": "http://www.clevertap.com",
         "india": true,
         "status": "no ATS link on site"
       },
       "Accel:cogoport": {
-        "date": "2026-11-09",
+        "date": "2026-12-14",
         "name": "Cogoport",
         "website": "http://www.cogoport.com",
         "india": true,
         "status": "no ATS link on site"
       },
       "Accel:consure-medical": {
-        "date": "2026-11-09",
+        "date": "2026-12-14",
         "name": "Consure Medical",
         "website": "http://www.consuremedical.com",
         "india": true,
         "status": "no ATS link on site"
       },
       "Accel:creator-stack": {
-        "date": "2026-11-09",
+        "date": "2026-12-14",
         "name": "Creator Stack",
         "website": "https://www.creatorstack.com/",
         "india": true,
         "status": "no ATS link on site"
       },
       "Accel:credgenics": {
-        "date": "2026-11-09",
+        "date": "2026-12-14",
         "name": "Credgenics",
         "website": "https://www.credgenics.com/",
         "india": true,
         "status": "no ATS link on site"
       },
       "Accel:crownit": {
-        "date": "2026-11-09",
+        "date": "2026-12-14",
         "name": "Crownit",
         "website": "https://crownit.in/",
         "india": true,
         "status": "no ATS link on site"
       },
       "Accel:curefoods": {
-        "date": "2026-11-09",
+        "date": "2026-12-14",
         "name": "Curefoods",
         "website": "https://curefoods.in/",
         "india": true,
         "status": "no ATS link on site"
       },
       "Accel:curejoy": {
-        "date": "2026-11-09",
+        "date": "2026-12-14",
         "name": "Curejoy",
         "website": "http://www.curejoy.com",
         "india": true,
         "status": "no ATS link on site"
       },
       "Accel:delightree": {
-        "date": "2026-11-09",
+        "date": "2026-12-14",
         "name": "Delightree",
         "website": "https://www.delightree.com/",
         "india": true,
-        "status": "added",
         "ats": "rippling",
         "slug": "delightree",
-        "evidence": "https://www.delightree.com/"
+        "evidence": "https://www.delightree.com/",
+        "status": "added"
       },
       "Accel:detect": {
-        "date": "2026-11-09",
+        "date": "2026-12-14",
         "name": "Detect",
         "website": "https://detecttechnologies.com/",
         "india": true,
         "status": "no ATS link on site"
       },
       "Accel:dezerv": {
-        "date": "2026-11-09",
+        "date": "2026-12-14",
         "name": "Dezerv",
         "website": "https://www.dezerv.in/",
         "india": true,
         "status": "no ATS link on site"
       },
       "Accel:digbi-health": {
-        "date": "2026-11-09",
+        "date": "2026-12-14",
         "name": "Digbi Health",
         "website": "https://digbihealth.com/",
         "india": true,
         "status": "no ATS link on site"
       },
       "Accel:drip-capital": {
-        "date": "2026-11-09",
+        "date": "2026-12-14",
         "name": "Drip Capital",
         "website": "http://www.dripcapital.com",
         "india": true,
         "status": "no ATS link on site"
       },
       "Accel:e6data": {
-        "date": "2026-11-09",
+        "date": "2026-12-14",
         "name": "E6Data",
         "website": "https://www.e6data.com/",
         "india": true,
@@ -10282,14 +10339,14 @@
         "status": "no readable board"
       },
       "Accel:ecosoul": {
-        "date": "2026-11-09",
+        "date": "2026-12-14",
         "name": "Ecosoul",
         "website": "https://www.ecosoulhome.com/",
         "india": true,
         "status": "no ATS link on site"
       },
       "Accel:edupristine": {
-        "date": "2026-11-09",
+        "date": "2026-12-14",
         "name": "Edupristine",
         "website": "http://www.edupristine.com/",
         "india": true,
@@ -11502,6 +11559,20 @@
         "date": "2026-11-30",
         "name": "Dreamteam",
         "website": "https://www.dreamteam.ai/",
+        "india": true,
+        "status": "no ATS link on site"
+      },
+      "Accel:blue-origin": {
+        "date": "9999-12-31",
+        "name": "Blue Origin",
+        "website": "https://www.blueorigin.com/",
+        "india": false,
+        "status": "not India"
+      },
+      "Accel:travelplus": {
+        "date": "2026-12-14",
+        "name": "Travelplus",
+        "website": "https://www.travelplusapp.com/",
         "india": true,
         "status": "no ATS link on site"
       }
