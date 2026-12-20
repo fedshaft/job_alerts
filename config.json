@@ -1795,7 +1795,7 @@
     }
   ],
   "yc_auto": {
-    "last_run": "2026-12-18",
+    "last_run": "2026-12-20",
     "boards": {
       "ashby": [
         {
@@ -2034,6 +2034,12 @@
         {
           "name": "Rootly",
           "id": "rootly"
+        }
+      ],
+      "workable": [
+        {
+          "name": "Open",
+          "id": "open-252"
         }
       ]
     },
@@ -3413,7 +3419,7 @@
         "status": "no ATS link on site"
       },
       "treasury-prime": {
-        "date": "2026-11-18",
+        "date": "2026-12-20",
         "website": "https://treasuryprime.com",
         "ats": "greenhouse",
         "slug": "treasuryprime",
@@ -3426,12 +3432,12 @@
         "status": "no ATS link on site"
       },
       "trainy": {
-        "date": "2026-11-18",
+        "date": "2026-12-20",
         "website": "https://trainy.ai/",
         "status": "no ATS link on site"
       },
       "surebright": {
-        "date": "2026-11-18",
+        "date": "2026-12-20",
         "website": "https://surebright.com/",
         "status": "no ATS link on site"
       },
@@ -3472,6 +3478,24 @@
         "date": "2026-12-17",
         "website": "https://www.novelcare.com",
         "status": "no ATS link on site"
+      },
+      "whalesync": {
+        "date": "2026-12-20",
+        "website": "https://www.whalesync.com/?utm_source=ycombinator&utm_medium=directory&utm_campaign=listing&utm_content=website",
+        "status": "no ATS link on site"
+      },
+      "loops": {
+        "date": "2026-12-20",
+        "website": "https://loops.so",
+        "status": "no ATS link on site"
+      },
+      "open": {
+        "date": "2026-12-20",
+        "website": "https://open.cx",
+        "ats": "workable",
+        "slug": "open-252",
+        "evidence": "https://careers.open.cx",
+        "status": "added"
       }
     }
   },
